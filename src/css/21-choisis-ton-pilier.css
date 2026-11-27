@@ -1,0 +1,12 @@
+/* Choisis ton pilier (113:331) : même habillage que « Cours, tutos, ressources » (.ct-bandeau) : fond de page, 4 cartes papier ; celle du pilier en cours en encre */
+.choisis{color:var(--encre);padding:clamp(3.5rem,6*var(--vw),4rem) 0;border-top:.0625rem solid var(--encre)}
+.choisis h2{margin:.875rem 0 clamp(1.5rem,3*var(--vw),2rem)}
+.choisis-cartes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.pil-carte{position:relative;display:grid;gap:.625rem;align-content:start;padding:1.375rem 1.25rem 1.25rem;border:.125rem solid var(--encre);text-decoration:none;background:var(--papier);color:var(--encre);transition:transform var(--vite) var(--ease),box-shadow var(--vite) var(--ease)}
+.pil-n{font:500 .75rem/1 var(--mono)}
+.pil-fl{width:1.625rem;height:.875rem;position:absolute;top:1.375rem;right:1.25rem;transition:transform var(--moyen) var(--ease)}
+.pil-carte b{font-size:clamp(1.625rem,2.4*var(--vw),2.125rem);margin-top:1.125rem}
+.pil-carte small{font:500 .6875rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.pil-carte:hover{transform:translate(-.1875rem,-.1875rem);box-shadow:.375rem .375rem 0 var(--orange)}.pil-carte:hover .pil-fl{transform:translateX(.3125rem)}
+.pil-carte.en-cours{background:var(--encre);color:var(--creme)}
+@media (max-width:900px){.choisis-cartes{grid-template-columns:1fr 1fr}}

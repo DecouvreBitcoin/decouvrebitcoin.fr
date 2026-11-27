@@ -1,0 +1,660 @@
+{
+ "meta": {
+  "recupere_le": "2026-11-27",
+  "site": "https://planb.network",
+  "note": "Chiffres « annoncé » = écrits tels quels sur la page. Chiffres « compté » = nombre d’éléments d’une liste affichée, comptés par nous, pas annoncés par le site. Les pages Wayback sont des captures passées : à dater dans tout texte."
+ },
+ "identite": [
+  {
+   "quoi": "Fondation",
+   "valeur": "2024",
+   "type": "annoncé",
+   "source": "https://planb.network/about",
+   "citation": "Founded in 2024 by passionate Bitcoiners, the Plan ₿ Network initiative aims to provide tools that support the Bitcoin ecosystem in its growth toward mass adoption."
+  },
+  {
+   "quoi": "Initiative conjointe",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://planb.network/about",
+   "citation": "Plan ₿ Network is a joint initiative between Tether, Fulgur Ventures and DécouvreBitcoin led by Rogzy & Giacomo Zucco."
+  },
+  {
+   "quoi": "Trois axes",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://planb.network/about",
+   "citation": "Academic resources to spread knowledge • Community building to stay decentralized • Start-up support to drive innovation"
+  },
+  {
+   "quoi": "Trois piliers du site (oct. 2025)",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://planb.network/news/article/plan-network-monthly-roundup-october-2025-17c68705-7533-4a64-9368-5b03cc603839",
+   "citation": "Plan ₿ Academy – We’re building a world where anyone can learn Bitcoin. Plan ₿ Hubs – Connecting Bitcoin builders through events, meetups, and shared spaces in local communities. Plan ₿ Funds – Supporting Bitcoin’s future with the CypherTank pitch competition, our VC fund, and the Plan ₿ Incubator."
+  },
+  {
+   "quoi": "Entité juridique (page contact)",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://planb.network/legal/contact",
+   "citation": "Plan B Network SA is a Swiss incorporated company registered at CHE-377.443.316. … Address: Contrada di Sassello 10, 6900 Lugano, Switzerland"
+  },
+  {
+   "quoi": "Éditeur du site (mentions légales)",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://planb.network/legal/legal-notice",
+   "citation": "The site https://planb.network is published by DecouvreBitcoin SAS",
+   "note": "Contradiction apparente avec la page contact (Plan B Network SA) : mentions légales datées « February 16, 2024 », probablement non mises à jour."
+  },
+  {
+   "quoi": "Manifeste (2024)",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://web.archive.org/web/20241201170600/https://planb.network/en/manifesto",
+   "citation": "Our mission is to introduce Bitcoin to a billion people within a decade, and our tools are education and information. We support local communities of Bitcoiners by providing open-source educational content and offering a network of Bitcoin mentors.",
+   "note": "Capture Wayback du 2024-12-01"
+  },
+  {
+   "quoi": "Équipe cœur (page about de l’académie)",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://planb.academy/en/about",
+   "citation": "GIACOMO Director and Co-founder · ASI0 Educational coordinator · ROGZY Product manager & Co-founder"
+  },
+  {
+   "quoi": "Collectif",
+   "valeur": null,
+   "type": "annoncé",
+   "source": "https://planb.academy/en/about",
+   "citation": "Plan ₿ Network is a collective of hundreds of contributors, teachers, community leaders, designers, developers, and organizers."
+  }
+ ],
+ "chiffres": {
+  "actuels_live_2026_11_27": [
+   {
+    "quoi": "Cours certifiés en ligne",
+    "valeur": "34+",
+    "type": "annoncé",
+    "source": "https://planb.network/academy",
+    "citation": "+34 online certified courses"
+   },
+   {
+    "quoi": "Professeurs",
+    "valeur": "40+",
+    "type": "annoncé",
+    "source": "https://planb.network/academy",
+    "citation": "+40 professors"
+   },
+   {
+    "quoi": "Part de cours gratuits",
+    "valeur": "90 %",
+    "type": "annoncé",
+    "source": "https://planb.network/academy",
+    "citation": "90% courses for free"
+   },
+   {
+    "quoi": "Apprenants actifs",
+    "valeur": ">10 000",
+    "type": "annoncé",
+    "source": "https://planb.academy/en/become-teacher",
+    "citation": ">10,000 Active Bitcoin learners"
+   },
+   {
+    "quoi": "Langues de l’académie",
+    "valeur": 28,
+    "type": "compté",
+    "source": "https://planb.network/academy",
+    "citation": "(liste LANGUAGES de 28 langues, de Български à 繁體中文)"
+   },
+   {
+    "quoi": "Partenaires listés sur /about",
+    "valeur": 21,
+    "type": "compté",
+    "source": "https://planb.network/about",
+    "citation": "(section « Partners »)"
+   },
+   {
+    "quoi": "Communautés listées sur /about",
+    "valeur": 35,
+    "type": "compté",
+    "source": "https://planb.network/about",
+    "citation": "(section « Communities »)"
+   },
+   {
+    "quoi": "Professeurs listés sur /about",
+    "valeur": 143,
+    "type": "compté",
+    "source": "https://planb.network/about",
+    "citation": "(section « Professors »)"
+   },
+   {
+    "quoi": "Contributeurs GitHub listés sur /about",
+    "valeur": 120,
+    "type": "compté",
+    "source": "https://planb.network/about",
+    "citation": "(section « Contributors », liens GitHub)"
+   },
+   {
+    "quoi": "Fiches professeurs sur planb.academy",
+    "valeur": 129,
+    "type": "compté",
+    "source": "https://planb.academy/en/professors/all",
+    "citation": "(cartes /professor/…)",
+    "note": "Écart avec les 143 noms de planb.network/about : listes différentes ou chargement partiel."
+   },
+   {
+    "quoi": "Cours dans le catalogue",
+    "valeur": 42,
+    "type": "compté",
+    "source": "https://planb.academy/en/learn-anytime",
+    "citation": "(liens /courses/… du catalogue)"
+   },
+   {
+    "quoi": "Hubs de coworking mis en avant",
+    "valeur": 3,
+    "type": "compté",
+    "source": "https://planb.network/hubs",
+    "citation": "Tokyo Bitcoin Base / PoW.space / Tempo House"
+   },
+   {
+    "quoi": "Ateliers et événements autour du Forum",
+    "valeur": "50+ ateliers, 40 événements",
+    "type": "annoncé",
+    "source": "https://planb.network/hubs",
+    "citation": "Leveraging the Forum impact, our team expands the agenda with an addition of more than 50 workshops and 40 events, notably via the Plan ₿ Week, Spazio 21, and the Masterclasses."
+   },
+   {
+    "quoi": "Communautés Bitcoin dans le monde",
+    "valeur": " >100 pays",
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/bitcoin-education-just-got-a-shared-library-7e5788c2-7dec-4444-9393-5ea25149f726",
+    "citation": "Bitcoin education is growing fast, with communities popping up in over 100 countries.",
+    "note": "Constat général sur l’éducation Bitcoin, pas un chiffre du réseau Plan ₿."
+   },
+   {
+    "quoi": "Bibliothèque Educator Content",
+    "valeur": "52 ressources, 4 langues, 370+ téléchargements",
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/bitcoin-education-just-got-a-shared-library-7e5788c2-7dec-4444-9393-5ea25149f726",
+    "citation": "In just three months since launch, the community has already contributed 52 resources across 4 languages, with over 370 downloads.",
+    "note": "Article du 31 mars 2026"
+   }
+  ],
+  "wayback_2025_09_05": [
+   {
+    "quoi": "Communautés",
+    "valeur": "20+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "20+ Communities"
+   },
+   {
+    "quoi": "Cours",
+    "valeur": "30+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "30+ Courses"
+   },
+   {
+    "quoi": "Événements",
+    "valeur": "215+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "215+ Events"
+   },
+   {
+    "quoi": "Étudiants",
+    "valeur": "2675+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "2675+ Students"
+   },
+   {
+    "quoi": "Professeurs",
+    "valeur": "95+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "95+ Professors"
+   },
+   {
+    "quoi": "Tutoriels",
+    "valeur": "160+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "160+ Tutorials"
+   },
+   {
+    "quoi": "Ressources",
+    "valeur": "2370+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "2370+ Resources"
+   },
+   {
+    "quoi": "Langues",
+    "valeur": "24",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20250905160827/https://planb.network/en",
+    "citation": "The platform currently supports 24 languages"
+   }
+  ],
+  "wayback_2024_05_22": [
+   {
+    "quoi": "Membres du réseau",
+    "valeur": "13+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20240522140113/https://planb.network/en/",
+    "citation": "13+ Network Member"
+   },
+   {
+    "quoi": "Professeurs",
+    "valeur": "18+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20240522140113/https://planb.network/en/",
+    "citation": "18+ Professors"
+   },
+   {
+    "quoi": "Cours",
+    "valeur": "12+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20240522140113/https://planb.network/en/",
+    "citation": "12+ Courses"
+   },
+   {
+    "quoi": "Tutoriels",
+    "valeur": "60+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20240522140113/https://planb.network/en/",
+    "citation": "60+ Tutorials"
+   },
+   {
+    "quoi": "Membres",
+    "valeur": "694+",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20240522140113/https://planb.network/en/",
+    "citation": "694+ Members"
+   },
+   {
+    "quoi": "Langues",
+    "valeur": "7",
+    "type": "annoncé",
+    "source": "https://web.archive.org/web/20240522140113/https://planb.network/en/",
+    "citation": "The platform currently supports 7 languages"
+   }
+  ],
+  "evenements_et_programmes": [
+   {
+    "quoi": "B-CERT Lugano 2024 : participants",
+    "valeur": 68,
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/certificate-exam-results-are-out-a1773b52-3725-48c7-a5c0-6e76681a45d1",
+    "citation": "Total participants: 68 … Passing grades: 22% of the participants. Average Score 70.5 Passing grade requirement 80."
+   },
+   {
+    "quoi": "B-CERT Forum 2025 : participants",
+    "valeur": "environ 40",
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/plan-network-monthly-roundup-october-2025-17c68705-7533-4a64-9368-5b03cc603839",
+    "citation": "₿-CERTS: Around 40 participants joined two sessions to test their Bitcoin knowledge (psst… only one scored above 80%)."
+   },
+   {
+    "quoi": "Cypher Tank 2025 : équipes",
+    "valeur": 11,
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/plan-network-monthly-roundup-october-2025-17c68705-7533-4a64-9368-5b03cc603839",
+    "citation": "with 11 teams pitching to top investors like Adam Back, Jack Mallers, and Paolo Ardoino"
+   },
+   {
+    "quoi": "Cypher Tank : prix",
+    "valeur": "jusqu’à 100 000 $",
+    "type": "annoncé",
+    "source": "https://planb.network/funds",
+    "citation": "Win up to $100,000"
+   },
+   {
+    "quoi": "Spazio 21 (2025) : participants",
+    "valeur": "800+",
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/plan-network-monthly-roundup-october-2025-17c68705-7533-4a64-9368-5b03cc603839",
+    "citation": "With over 800 attendees this year (double last year!)"
+   },
+   {
+    "quoi": "Contributions octobre 2025",
+    "valeur": "316+ commits, 42 contributeurs, 50+ tutoriels",
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/plan-network-monthly-roundup-october-2025-17c68705-7533-4a64-9368-5b03cc603839",
+    "citation": "We saw over 316 commits from 42 contributors … Over 50 new tutorials were added"
+   },
+   {
+    "quoi": "Node Nation (Salvador) : lycées",
+    "valeur": "30+",
+    "type": "annoncé",
+    "source": "https://planb.network/academy",
+    "citation": "this initiative has already been implemented in more than 30 high schools across the country and aims to scale to 5,000 public schools."
+   },
+   {
+    "quoi": "Node Nation : élèves",
+    "valeur": "1500+",
+    "type": "annoncé",
+    "source": "https://planb.network/academy",
+    "citation": "+1500 students"
+   },
+   {
+    "quoi": "NTUT Taipei : étudiants",
+    "valeur": "100+",
+    "type": "annoncé",
+    "source": "https://planb.network/academy",
+    "citation": "Bachelor Degree +100 students Bitcoin Economics Fall 2025"
+   },
+   {
+    "quoi": "Politecnico di Torino : étudiants",
+    "valeur": "50+",
+    "type": "annoncé",
+    "source": "https://planb.network/academy",
+    "citation": "The programs successfully trained more than 50 students."
+   },
+   {
+    "quoi": "Meetups français (projet Ambassadeurs)",
+    "valeur": "environ 40",
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/pack4communities-are-here-2a520542-b32a-4140-86ed-61e12549c65b",
+    "citation": "The push by Rogzy and the “Ambassadors” project led to the creation of around 40 meetups nationwide."
+   },
+   {
+    "quoi": "Liquid Bootcamp Taipei (nov. 2024) : participants",
+    "valeur": "environ 50",
+    "type": "annoncé",
+    "source": "https://planb.network/news/article/from-taipei-to-the-world-a-bitcoin-story-on-how-plan-network-and-adam-back-spent-a-full-week-orange-pilling-taipei-f4f3a721-55fe-4bd0-8f41-516c11d3ea90",
+    "citation": "With around 50 participants, including tech enthusiasts from leading companies and students from various Taipei universities"
+   }
+  ]
+ },
+ "universites": [
+  {
+   "nom": "National Taipei University of Technology (NTUT)",
+   "pays": "Taïwan",
+   "programme": "« Blockchain & Digital Asset » Micro Program, licence, 3e-4e année, Bitcoin Economics, automne 2025",
+   "source": "https://planb.network/academy",
+   "citation": "The “Blockchain & Digital Asset” Micro Program is the first in a series of educational programs to be launched at the National Taipei University of Technology (NTUT). … the curriculum and content have been developed in collaboration with Plan ₿ Network."
+  },
+  {
+   "nom": "Politecnico di Torino",
+   "pays": "Italie",
+   "programme": "programme de 5 mois (2024), master / executive course « Bitcoin, Lightning Network and Distributed Systems »",
+   "url": "https://www.polito.it/en/education/specializing-master-s-programmes-and-lifelong-learning/executive-courses/executive-courses-catalogue/bitcoin-lightning-network-and-distributed-systems",
+   "source": "https://planb.network/academy",
+   "citation": "In 2024, we collaborated with the University of Politecnico Torino to provide a 5-month course program that offers an in-depth exploration of Bitcoin technologies."
+  },
+  {
+   "nom": "Node Nation (lycées publics, avec le ministère de l’Éducation)",
+   "pays": "Salvador",
+   "programme": "programme national lycées depuis 2023, avec Pupusas G, le Bitcoin Office et DécouvreBitcoin",
+   "source": "https://planb.network/academy",
+   "citation": "The Node Nation initiative is a high school program launched in 2023 in El Salvador. In collaboration with local educator Pupusas G, the Bitcoin Office, and DécouvreBitcoin…",
+   "note": "Pas une université ; listé sous « Partnerships with institutions »."
+  }
+ ],
+ "universites_note": "Aucune liste « university partners » dédiée n’existe sur planb.network ; seules ces trois institutions sont présentées (section « Partnerships with institutions »). BitPolito et MIT Bitcoin Club apparaissent dans les listes Communities/Professors de /about.",
+ "partenaires": {
+  "source": "https://planb.network/about",
+  "section": "Partners",
+  "liste": [
+   "Tether",
+   "Fulgur Ventures",
+   "Holepunch",
+   "JAN3",
+   "Debifi",
+   "Bitshala",
+   "Galoy",
+   "Wizard Sardine",
+   "Breez",
+   "Bitfinex",
+   "Próspera",
+   "TwentyTwo Devices",
+   "be-BOP",
+   "Blockstream",
+   "Echox",
+   "Thalex",
+   "CUBO+",
+   "LN Markets",
+   "Lugano's Plan ₿",
+   "Base58 school",
+   "Btrust"
+  ]
+ },
+ "partenaires_autres_mentions": [
+  {
+   "nom": "Tether",
+   "role": "co-initiateur ; Plan ₿ Lugano lancé par la Ville de Lugano et Tether",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Ville de Lugano",
+   "role": "Plan ₿ Lugano",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Fulgur Ventures",
+   "role": "co-initiateur ; partenaire financement",
+   "source": "https://planb.network/funds"
+  },
+  {
+   "nom": "Plan ₿ VC Fund",
+   "url": "https://planbvc.fund/",
+   "source": "https://planb.network/funds"
+  },
+  {
+   "nom": "ArkLabs, Boltz",
+   "role": "paiements Ark à Lugano",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Le Cercle du Coin",
+   "role": "#pack4communities (France)",
+   "source": "https://planb.network/news/article/pack4communities-are-here-2a520542-b32a-4140-86ed-61e12549c65b"
+  },
+  {
+   "nom": "Bitcoin Office (Salvador), Pupusas G, DécouvreBitcoin",
+   "role": "Node Nation",
+   "source": "https://planb.network/academy"
+  },
+  {
+   "nom": "TABEI, Blockstream, Liquid Network, BSOS",
+   "role": "Taipei, nov. 2024",
+   "source": "https://planb.network/news/article/from-taipei-to-the-world-a-bitcoin-story-on-how-plan-network-and-adam-back-spent-a-full-week-orange-pilling-taipei-f4f3a721-55fe-4bd0-8f41-516c11d3ea90"
+  },
+  {
+   "nom": "Kiveclair (Congo), Bitcoin Benin, Bitcoin Dakar",
+   "role": "soutien en Afrique francophone (2024)",
+   "source": "https://planb.network/news/article/supporting-africas-bitcoin-adoption-from-a-bottom-up-approach-eaa70960-8e9b-4c64-8632-29ced08bb2d2"
+  }
+ ],
+ "hubs": [
+  {
+   "nom": "Tokyo Bitcoin Base",
+   "ville": "Tokyo",
+   "pays": "Japon",
+   "url": "https://tokyobitcoin.space/",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "PoW.space",
+   "ville": "Lugano",
+   "pays": "Suisse",
+   "url": "https://pow.space/",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Tempo House",
+   "ville": "Taipei",
+   "pays": "Taïwan",
+   "url": "https://x.com/TempoHouseHQ",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Satoshi Spritz (meetup hebdomadaire)",
+   "ville": "Lugano",
+   "pays": "Suisse",
+   "url": "https://satoshispritzlugano.planb.network/",
+   "source": "https://planb.network/hubs",
+   "note": "sous-domaine en 404 le 2026-11-27"
+  },
+  {
+   "nom": "Plan ₿ Network Taipei (nœud local)",
+   "ville": "Taipei",
+   "pays": "Taïwan",
+   "source": "https://planb.network/news/article/from-taipei-to-the-world-a-bitcoin-story-on-how-plan-network-and-adam-back-spent-a-full-week-orange-pilling-taipei-f4f3a721-55fe-4bd0-8f41-516c11d3ea90"
+  }
+ ],
+ "communautes": {
+  "source": "https://planb.network/about",
+  "section": "Communities",
+  "note": "Noms seuls : la page ne donne ni ville, ni pays, ni lien. Ne pas déduire de localisation du nom.",
+  "liste": [
+   "2140Art/2140Music",
+   "4NK Academy",
+   "Africa Free Routing",
+   "AmityAge",
+   "Antidote",
+   "Asia Bitcoin Squad",
+   "Bitcoin Arusha",
+   "Bitcoin Beach",
+   "Bitcoin Beach Goa",
+   "Bitcoin Benin",
+   "Bitcoin Berlin SV",
+   "Bitcoin Chiang Mai",
+   "Bitcoin District Próspera",
+   "Bitcoin House Bali",
+   "Bitcoin Ikorodu",
+   "Bitcoin Saigon",
+   "Bitcoin Victoria Falls",
+   "Bitcoin4India",
+   "Bitcoinchama",
+   "BitPolito",
+   "Bitshala",
+   "Blox Space",
+   "BOB Space",
+   "Consensus21",
+   "CUBO+",
+   "Diamond Hands",
+   "Givers",
+   "Hub 21",
+   "Island Bitcoin Community",
+   "Kiveclair",
+   "La Isla BTC",
+   "PlanB Network Taipei",
+   "PlebLab",
+   "PoW Space",
+   "Villaggio Bitcoin"
+  ]
+ },
+ "programmes": [
+  {
+   "nom": "Plan ₿ Academy",
+   "description": "Plateforme e-learning open source, cours certifiés, base de données éducative, multilingue.",
+   "url": "https://planb.academy",
+   "source": "https://planb.network/academy"
+  },
+  {
+   "nom": "Plan ₿ Program (Business Program / Developer Program)",
+   "description": "De février à juillet, en ligne et à Lugano : cours en direct, projets d’entreprises, summer school pour les meilleurs ; anciennement Biz School et Tech School ; à partir de 250 $.",
+   "url": "https://planb.academy/en/courses/plan-business-program-2026-a54c48c0-9b90-11f0-bee7-dbbaea825cda",
+   "source": "https://planb.network/academy"
+  },
+  {
+   "nom": "₿-CERT",
+   "description": "« The ultimate Bitcoin test » ; seuil 80 % ; sessions pouvant être organisées par des communautés.",
+   "url": "https://planb.academy/en/certifications/b-cert",
+   "source": "https://planb.network/academy"
+  },
+  {
+   "nom": "Plan ₿ Forum",
+   "description": "Conférence annuelle à Lugano chaque octobre ; prolongée par la Plan ₿ Week, Spazio 21 et les Masterclasses.",
+   "url": "https://planb.lugano.ch/planb-forum/",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Plan ₿ Lugano",
+   "description": "Initiative lancée par la Ville de Lugano et Tether : adoption, éducation, innovation.",
+   "url": "https://planb.lugano.ch/",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Spazio 21",
+   "description": "Conférence en italien à côté du Forum ; agenda et logistique pris en charge par l’équipe.",
+   "source": "https://planb.network/news/article/plan-network-monthly-roundup-october-2025-17c68705-7533-4a64-9368-5b03cc603839"
+  },
+  {
+   "nom": "Événements (base ouverte)",
+   "description": "Toute communauté ou organisation peut ajouter ses événements (conférences, meetups, examens, ateliers).",
+   "url": "https://planb.academy/en/events",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "Educator Content",
+   "description": "Bibliothèque partagée de supports d’enseignement (présentations, ateliers, cursus, flyers, jeux…), CC-BY-SA par défaut.",
+   "url": "https://planb.academy/en/educator-content",
+   "source": "https://planb.network/news/article/bitcoin-education-just-got-a-shared-library-7e5788c2-7dec-4444-9393-5ea25149f726"
+  },
+  {
+   "nom": "Cours « How to Create a Bitcoin Community »",
+   "description": "Cours pour créer et animer une communauté ou un meetup.",
+   "url": "https://planb.academy/en/courses/create-a-bitcoin-community-or-meet-up-1c643dc9-a15f-4f9e-93b6-cb3c58b4ee35",
+   "source": "https://planb.network/hubs"
+  },
+  {
+   "nom": "#pack4communities",
+   "description": "Packs Discovery et Education (matériel et livres) gratuits pour les communautés, phase expérimentale en France avec Le Cercle du Coin, contre une « proof of work ».",
+   "url": "https://planb.network/news/article/pack4communities-are-here-2a520542-b32a-4140-86ed-61e12549c65b",
+   "source": "https://planb.network/news/article/pack4communities-are-here-2a520542-b32a-4140-86ed-61e12549c65b"
+  },
+  {
+   "nom": "Node Network (2024)",
+   "description": "Réseau de « nodes » : initiatives éducatives liées à une communauté, idéalement un lieu physique ; but : un réseau de citadelles.",
+   "url": "https://web.archive.org/web/20240914163329/https://planb.network/en/node-network",
+   "source": "Wayback 2024-09-14"
+  },
+  {
+   "nom": "Plan ₿ Labs",
+   "description": "Groupes d’étude Bitcoin en direct, en commençant par Lightning (mars 2025).",
+   "source": "https://planb.network/news",
+   "note": "Page planb.academy/plan-b-labs/lightning en 404 le 2026-11-27."
+  },
+  {
+   "nom": "Plan ₿ Studio",
+   "description": "Studio de design : chasses au trésor Lightning, installations interactives (BTC Prague 2025, Summer School Lugano, Baltic Honeybadger).",
+   "source": "https://planb.network/news/article/bitcoin-irl-from-the-classroom-to-the-conference-floor-73dee9de-917a-11f0-b67c-379c8aa3722b"
+  },
+  {
+   "nom": "The Cyphertank",
+   "description": "Concours de pitch devant des investisseurs, jusqu’à 100 000 $.",
+   "source": "https://planb.network/funds"
+  },
+  {
+   "nom": "Plan ₿ Incubator",
+   "description": "Programme sélectif : relocalisation à Lugano, formation, accès au vivier d’étudiants, réseau.",
+   "source": "https://planb.network/funds"
+  },
+  {
+   "nom": "Plan ₿ VC Fund",
+   "url": "https://planbvc.fund/",
+   "description": "Fonds de capital-risque centré sur Bitcoin.",
+   "source": "https://planb.network/funds"
+  },
+  {
+   "nom": "Formations entreprises",
+   "description": "Séminaires, création de parcours e-learning, tutoriels à la demande.",
+   "source": "https://planb.network/academy"
+  }
+ ],
+ "non_trouve": [
+  "Nombre total de hubs ou communautés annoncé sur le site live (seulement des listes ; le « 20+ Communities » vient du Wayback 2025-09)",
+  "Nombre de partenaires universitaires annoncé",
+  "Nombre de pays couverts par le réseau",
+  "Nombre total d’événements annoncé sur le site live",
+  "Villes et pays des 35 communautés de /about",
+  "Nombre de nœuds dans la Node Network (la carte ne se charge pas dans Wayback)"
+ ]
+}

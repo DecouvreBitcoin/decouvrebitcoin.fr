@@ -1,0 +1,120 @@
+/* Contenus (ct-) : /cours/, /tutos/, /ressources/ ; les cartes de cours (ct-fcarte) servent aussi à l'accueil et aux communautés. */
+.ct-puces{display:flex;flex-wrap:wrap;gap:.5rem}
+.ct-puces li{font:500 .6875rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:.5625rem .625rem;border:.09375rem solid var(--gris-clair)}
+.ct-depot{display:flex;align-items:center;gap:.625rem;font:500 .6875rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.08em;margin:0}
+.ct-depot svg{flex:none}
+.ct-depot a{text-decoration:none;border-bottom:.0625rem solid currentColor}
+.ct-depot a:hover{color:var(--orange-texte)}
+.sombre .ct-depot a:hover{color:var(--orange)}
+.ct-tag-o{color:var(--orange-texte)}
+.ct-h2{margin:1.125rem 0 clamp(1.75rem,3.4*var(--vw),2.75rem)}
+.ic-gh{display:block;width:1rem;height:1rem}
+
+/* les étiquettes Ici / PBA */
+.ct-tag-ici,.ct-tag-pba{display:inline-block;font:600 .625rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:.3125rem .5rem;white-space:nowrap}
+.ct-tag-ici{background:var(--orange);color:var(--encre);border:.09375rem solid var(--orange)}
+.ct-tag-pba{border:.09375rem solid var(--encre);color:var(--encre)}
+
+/* les cours fondamentaux, en cartes */
+.ct-fonds{background:var(--papier)}
+.ct-fcartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+@media (max-width:900px){.ct-fcartes{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.ct-fcartes{grid-template-columns:1fr}}
+.ct-fcarte{display:grid;grid-template-rows:auto 1fr;border:.125rem solid var(--encre);background:var(--papier);transition:transform var(--vite) var(--ease),box-shadow var(--vite) var(--ease)}
+.ct-fcarte:hover{transform:translate(-.1875rem,-.1875rem);box-shadow:.375rem .375rem 0 var(--orange)}
+.ct-fcarte-img{display:block;aspect-ratio:10/7;overflow:hidden;background:var(--creme-2);border-bottom:.125rem solid var(--encre)}
+.ct-fcarte-img img{width:100%;height:100%;object-fit:cover}
+.ct-fcarte-corps{display:flex;flex-direction:column;gap:.625rem;padding:1.125rem 1rem 1.125rem}
+.ct-fcarte .ct-code{display:flex;align-items:center;gap:.5rem;margin:0}
+.ct-fcarte h3{font-size:1.375rem;line-height:1}
+.ct-fcarte h3 a{text-decoration:none}
+.ct-fcarte-but{margin:0;font-size:.90625rem;line-height:1.45;color:var(--gris);flex:1}
+.ct-meta{margin:0;font:500 .6875rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--gris)}
+.ct-fcarte .btn{align-self:flex-start;margin-top:.375rem}
+.ct-code{font:500 .75rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--orange-texte);white-space:nowrap}
+
+/* le catalogue en liste */
+.ct-note{border-left:.1875rem solid var(--orange);padding:.25rem 0 .25rem 1.25rem;display:grid;gap:.5rem;max-width:52em;margin-bottom:clamp(2.25rem,4*var(--vw),3.5rem)}
+.ct-note p{margin:0}
+.ct-theme{margin-top:clamp(2.25rem,4*var(--vw),3.25rem);scroll-margin-top:6rem}
+.ct-theme:first-of-type{margin-top:0}
+.ct-theme-t{display:flex;align-items:baseline;gap:.875rem;padding-bottom:.75rem;border-bottom:.125rem solid var(--encre)}
+.ct-theme-t .titre{font-size:clamp(1.625rem,2.6*var(--vw),2.125rem)}
+.ct-theme-t small{font:500 .6875rem/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--gris)}
+.ct-liste{display:grid}
+.ct-ligne{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:0 .875rem;border-bottom:.09375rem solid var(--trait);transition:background var(--vite)}
+.ct-ligne:hover{background:var(--papier)}
+.ct-lien{display:grid;grid-template-columns:5.25rem minmax(0,1fr) 3.5rem 2.875rem;align-items:center;gap:.375rem 1.125rem;padding:.875rem .25rem;text-decoration:none;color:var(--encre)}
+.ct-lien::after{content:"";position:absolute;inset:0;z-index:0}
+.ct-lien:focus-visible{outline:none}
+.ct-ligne:has(.ct-lien:focus-visible){outline:.1875rem solid var(--orange);outline-offset:.125rem}
+.ct-txt{display:grid;gap:.1875rem}
+.ct-txt b{font:700 1rem/1.3 var(--texte)}
+.ct-txt small{font-size:.84375rem;line-height:1.4;color:var(--gris)}
+.ct-h{font:500 .75rem/1 var(--mono);color:var(--gris);text-align:right;white-space:nowrap}
+.ct-lien .ct-tag-ici,.ct-lien .ct-tag-pba{justify-self:center}
+.ct-gh{position:relative;z-index:1;display:grid;place-items:center;width:2.125rem;height:2.125rem;color:var(--encre)}
+.ct-gh:hover{color:var(--orange-texte)}
+.ct-fl{color:var(--orange);padding-right:.375rem;transition:transform var(--vite) var(--ease)}
+.ct-ligne:hover .ct-fl{transform:translateX(.25rem)}
+/* 700px et non 640px : une ligne du catalogue a 5 colonnes (code, texte, durée, étiquette, liens) ; entre 640 et 700px
+   le texte n'aurait plus que 250px. C'est l'exception notée au tableau de 01-jetons.css ; elle vaut pour les deux blocs à 700px de ce module. */
+@media (max-width:700px){
+  .ct-lien{grid-template-columns:minmax(0,1fr) auto;gap:.375rem .75rem}
+  .ct-lien .ct-code{grid-column:1/-1}
+  .ct-lien .ct-txt{grid-column:1/-1}
+  .ct-h{text-align:left}
+  .ct-lien .ct-tag-ici,.ct-lien .ct-tag-pba{justify-self:end}
+  .ct-ligne{grid-template-columns:minmax(0,1fr) auto;align-items:end}
+  .ct-ligne .ct-fl{display:none}
+  .ct-ligne .ct-gh{margin-bottom:.5rem}
+}
+
+/* tutos : deux colonnes */
+.ct-tuto .ct-lien{grid-template-columns:2.5rem minmax(0,1fr) auto}
+.ct-logo{display:grid;place-items:center;width:2.5rem;height:2.5rem;background:var(--encre);color:var(--orange);font:850 1.25rem/1 var(--display);overflow:hidden}
+.ct-logo img{width:100%;height:100%;object-fit:contain;background:var(--papier)}
+.ct-tuto .ct-txt small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.ct-voir{display:inline-block;margin-top:.875rem;font:600 .6875rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--orange-texte);text-decoration:none}
+.ct-voir:hover{text-decoration:underline}
+@media (max-width:700px){
+  .ct-tuto .ct-lien{grid-template-columns:2.5rem minmax(0,1fr) auto}.ct-tuto .ct-lien .ct-txt{grid-column:auto}
+}
+
+/* ressources : cartes */
+.ct-rcartes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18.75rem),1fr));gap:1rem}
+.ct-rcarte{display:flex;flex-direction:column;gap:.875rem;padding:1.5rem 1.375rem;border:.125rem solid var(--encre);background:var(--papier);min-height:16.25rem}
+.ct-rcarte h2{display:flex;align-items:baseline;gap:.625rem;flex-wrap:wrap}
+.ct-rn{font:850 2.75rem/1 var(--display);font-stretch:62%;color:var(--orange)}
+.ct-rcarte h2 .titre{font-size:1.625rem}
+.ct-rcarte ul{display:grid;gap:.1875rem;font-size:.9375rem;flex:1}
+.ct-rcarte ul li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ct-rcarte ul li::before{content:"· ";color:var(--gris)}
+.ct-rliens{display:flex;align-items:center;gap:.5rem;margin:0}
+.ct-rliens .ct-voir{margin:0}
+.ct-rliens .ct-gh{width:1.75rem;height:1.75rem}
+
+/* le bandeau Cours, tutos, ressources */
+.ct-bcartes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.ct-bcarte{position:relative;display:grid;gap:.625rem;align-content:start;padding:1.5rem 1.375rem;border:.125rem solid var(--encre);background:var(--papier);color:var(--encre);text-decoration:none;transition:transform var(--vite) var(--ease),box-shadow var(--vite) var(--ease)}
+.ct-bcarte:hover{transform:translate(-.1875rem,-.1875rem);box-shadow:.375rem .375rem 0 var(--orange)}
+.ct-bcarte.sombre{background:var(--encre);color:var(--creme)}
+.ct-bcarte b.titre{font-size:clamp(1.625rem,2.4*var(--vw),2rem)}
+.ct-bcarte-txt{font-size:.9375rem;color:var(--gris)}
+.ct-bcarte.sombre .ct-bcarte-txt{color:var(--gris-clair)}
+@media (max-width:900px){.ct-bcartes{grid-template-columns:minmax(0,1fr)}}
+.ct-sommaire a{padding:.375rem .25rem}
+.ct-sommaire span{font-size:1rem}
+/* Tutos, variante B (Rogzy 20/11) : une catégorie par ligne, 10 tutos en 2 colonnes de 5 ; 5 sur mobile */
+.ct-tutos-b .ct-theme:first-child{margin-top:0}
+.ct-liste-10{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:clamp(2rem,4*var(--vw),4rem)}
+@media (max-width:900px){
+  .ct-liste-10{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}.ct-liste-10>li:nth-child(n+6){display:none}
+}
+/* composant carte cours PBA : vignette entière */
+.ct-fcarte-pba .ct-fcarte-img{aspect-ratio:auto}
+.ct-fcarte-pba .ct-fcarte-img img{height:auto}
+.ct-fcarte-pba .ct-meta{margin:0}
+/* Ressources : la box Contenu éducateur, après les 9 catégories (Rogzy 21/11) */
+.ct-rcarte-edu p:not(.ct-rliens){margin:0;font-size:.9375rem;line-height:1.5;flex:1}
+.ct-rcarte-edu h2 .titre{word-spacing:.12em}

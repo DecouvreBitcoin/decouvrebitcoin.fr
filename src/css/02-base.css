@@ -1,0 +1,24 @@
+/* Base : remise à zéro, html et body, accessibilité (évitement, focus), le conteneur .w, le rythme des sections. */
+*{box-sizing:border-box;margin:0;padding:0}
+/* L'échelle bureau (Rogzy 21/11 : tout était trop gros, il lit à 80 %) : à partir de 1000px, 1rem = 12.8px et l'unité
+   fluide suit (--vw). Comme tout est en rem, la page entière est rendue à 80 %, sans zoom. Les vh/svh ne bougent pas. */
+html{font-size:100%}
+@media (min-width:1000px){
+  html{font-size:80%}
+  :root{--vw:.8vw}
+}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:var(--nav)}
+body{background:var(--creme);color:var(--encre);font:400 1.0625rem/1.6 var(--texte);font-stretch:100%;overflow-x:clip}
+::selection{background:var(--orange);color:var(--encre)}
+a{color:inherit}
+img,svg{display:block}
+ul,ol{list-style:none}
+.w{width:100%;max-width:82.5rem;margin:0 auto;padding:0 var(--gutter)}
+.sr{position:absolute;width:.0625rem;height:.0625rem;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.evitement{position:absolute;left:.75rem;top:-3.75rem;z-index:100;background:var(--orange);color:var(--encre);padding:.75rem 1rem;font:700 .875rem/1 var(--mono)}
+.evitement:focus{top:.75rem}
+:focus-visible{outline:.1875rem solid var(--orange);outline-offset:.1875rem}
+section{padding:clamp(4rem,8*var(--vw),7.5rem) 0}
+@media (max-width:900px){:root{--nav:4rem}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.page-guide section{position:relative}

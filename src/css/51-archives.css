@@ -1,0 +1,46 @@
+/* Les archives (ar-) : recherche et filtres par archives.js ([hidden], .entre, --k). */
+/* les catégories : la rangée de liens sous le titre (pages par type) et les portes du sommaire */
+.ar-cats{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:clamp(1.5rem,3*var(--vw),2.25rem)}
+.ar-cats a{display:inline-flex;align-items:baseline;gap:.5rem;padding:.75rem 1rem;border:.09375rem solid var(--encre-3);font:800 .875rem/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;color:var(--creme);transition:background var(--vite),border-color var(--vite)}
+.ar-cats a small{font:500 .75rem/1 var(--mono);color:var(--gris-clair,var(--gris))}
+.ar-cats a:hover{border-color:var(--orange)}
+.ar-cats a[aria-current]{background:var(--orange);border-color:var(--orange);color:var(--encre)}
+.ar-cats a[aria-current] small{color:var(--encre)}
+.ar-portes{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5rem,1fr));gap:1rem}
+.ar-porte{position:relative;display:grid;gap:.375rem;align-content:start;height:100%;padding:1.75rem 1.5rem 3.25rem;background:var(--papier);border:.0625rem solid var(--trait);border-top:.1875rem solid var(--orange);text-decoration:none;color:var(--encre);transition:background var(--vite)}
+.ar-porte:hover{background:var(--orange-pale)}
+.ar-porte>b{font-size:clamp(2.75rem,5*var(--vw),4.25rem);line-height:.9}
+.ar-porte>.tag{color:var(--orange-texte)}
+.ar-porte>strong{margin-top:1rem;font-size:clamp(1.375rem,2*var(--vw),1.75rem)}
+.ar-porte>p{margin:0;font-size:.9375rem}
+.ar-porte>.fl{position:absolute;left:1.5rem;bottom:1.375rem;color:var(--orange-texte)}
+.ar-titre{max-width:24ch;text-wrap:balance}
+.ar-texte{max-width:46rem}
+.ar-texte figure{margin-inline:0}
+.ar-texte img{max-width:100%;height:auto}
+.ar-retour{max-width:46rem;margin:3rem 0 0;padding-top:1.25rem;border-top:.125rem solid var(--encre);font:800 .8125rem/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em}
+.ar-retour a{color:var(--encre);text-decoration:none}.ar-retour a:hover{color:var(--orange-texte)}
+.ar-ecoute{display:flex;flex-wrap:wrap;gap:.625rem;margin-bottom:1.75rem}
+.ar-outils{display:grid;gap:.875rem;margin-bottom:1.75rem}
+.no-js .ar-outils{display:none}
+.ar-cherche input{width:100%;font:500 1.0625rem/1 var(--mono);padding:1.125rem 1.25rem;border:.125rem solid var(--encre);background:var(--papier);color:var(--encre);border-radius:0}
+.ar-cherche input:focus{outline:none;box-shadow:.375rem .375rem 0 var(--orange)}
+.ar-filtres{display:flex;flex-wrap:wrap;gap:.5rem}
+.ar-filtres button{all:unset;cursor:pointer;font:500 .75rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding:.625rem .75rem;border:.09375rem solid var(--encre);transition:background var(--vite),color var(--vite)}
+.ar-filtres button[aria-pressed="true"]{background:var(--encre);color:var(--creme)}
+.ar-filtres button:hover{background:var(--orange-pale)}
+.ar-filtres button:focus-visible{outline:.1875rem solid var(--orange);outline-offset:.125rem}
+.ar-compte{margin:0;font:500 .8125rem/1 var(--mono)}
+.ar-liste{display:grid;border-top:.125rem solid var(--encre)}
+.ar-item a{display:grid;grid-template-columns:6.875rem minmax(0,1fr) 11.875rem auto;gap:.375rem 1.375rem;align-items:baseline;padding:1rem .25rem;border-bottom:.09375rem solid var(--trait);text-decoration:none;color:var(--encre);transition:background var(--vite),padding var(--vite) var(--ease)}
+.ar-item a:hover{background:var(--papier);padding-left:.875rem}
+.ar-item time{font:500 .8125rem/1.3 var(--mono);color:var(--gris)}
+.ar-item b{font:600 1.0625rem/1.35 var(--texte)}
+.ar-theme{font:500 .6875rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--orange-texte)}
+.ar-item em{font:800 .75rem/1 var(--display);font-style:normal;font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;color:var(--gris);white-space:nowrap}
+.ar-item.entre{animation:apparait .45s var(--ease) both;animation-delay:calc(min(var(--k), 12) * 25ms)}
+@media (max-width:900px){
+  .ar-portes{grid-template-columns:1fr}
+  .ar-item a{grid-template-columns:5.625rem minmax(0,1fr)}.ar-theme,.ar-item em{grid-column:2}
+}
+@media (prefers-reduced-motion:reduce){.ar-item.entre{animation:none}}

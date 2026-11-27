@@ -1,0 +1,86 @@
+/* Têtes de page : la tête sombre commune (g-tete, toutes les pages intérieures : body porte .page-guide), le fil d'Ariane,
+   le sommaire (g-sommaire), les têtes des pages Contenus (ct-tete) et le « Hero · pilier » (hpi, hpi2). */
+/* le fil orange à gauche des têtes sombres, l'étiquette de l'accueil */
+.hero-fil{position:absolute;left:max(.5rem,calc(var(--gutter) - 1.375rem));top:0;bottom:0;width:.1875rem;background:var(--orange);transform-origin:top;animation:descend 1.8s var(--ease) .15s both}
+.hero-tag{margin-bottom:1.625rem;animation:apparait .8s var(--ease) .2s both}
+@keyframes monte{from{transform:translateY(108%)}to{transform:none}}
+@keyframes coin{from{transform:scale(0) rotate(-90deg)}to{transform:none}}
+.page-guide .hero-fil{animation-duration:1.4s}
+
+/* la tête commune (g-tete) et le fil d'Ariane */
+.g-tete{padding:calc(var(--nav) + 2.75rem) 0 clamp(3.5rem,6*var(--vw),5.5rem);overflow:hidden}
+.ariane ol{display:flex;flex-wrap:wrap;gap:.375rem 0;font:500 .75rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--gris-clair);margin-bottom:1.75rem}
+.ariane li+li::before{content:"/";margin:0 .625rem;color:var(--encre-3)}
+.ariane a{text-decoration:none}.ariane a:hover{color:var(--orange)}
+.ariane [aria-current]{color:var(--creme)}
+.g-tete-tag{margin-bottom:1.125rem;animation:apparait .8s var(--ease) .1s both}
+.g-tete-cadre{margin-left:calc(clamp(1.125rem,2.8*var(--vw),2.5rem) * -1);width:fit-content;max-width:100%}
+.g-tete-cadre>i{animation:coin .7s var(--ease) both}
+.g-tete-cadre>i:nth-child(1){animation-delay:.5s}.g-tete-cadre>i:nth-child(2){animation-delay:.6s}.g-tete-cadre>i:nth-child(3){animation-delay:.7s}.g-tete-cadre>i:nth-child(4){animation-delay:.8s}
+.g-tete h1 .mot{display:inline-block;overflow:hidden;vertical-align:top;padding-top:.12em;margin-top:-.12em}
+.g-tete h1 .mot>span{display:inline-block;animation:monte 1s var(--ease) both}
+.g-tete h1 .mot:nth-of-type(2)>span{animation-delay:.12s;color:var(--orange)}
+.g-tete-bas{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:1.75rem 4rem;align-items:start;margin-top:clamp(1.5rem,3*var(--vw),2.5rem);animation:apparait .9s var(--ease) .6s both}
+.g-sommaire{display:grid;border-top:.125rem solid var(--encre-3)}
+.g-sommaire a{display:flex;align-items:center;gap:1.125rem;padding:.875rem .25rem;border-bottom:.125rem solid var(--encre-3);text-decoration:none;transition:background var(--moyen) var(--ease),padding var(--moyen) var(--ease),color var(--moyen)}
+.g-sommaire b{font:600 .75rem/1 var(--mono);color:var(--orange);letter-spacing:.1em}
+.g-sommaire span{font:850 1.375rem/1 var(--display);font-stretch:62%;text-transform:uppercase}
+.g-sommaire a::after{content:"↓";margin-left:auto;color:var(--orange);transition:transform var(--moyen) var(--ease)}
+.g-sommaire a:hover{background:var(--orange);color:var(--encre);padding-left:1rem}
+.g-sommaire a:hover b,.g-sommaire a:hover::after{color:var(--encre)}
+.g-sommaire a:hover::after{transform:translateY(.1875rem)}
+
+/* légende sous un visuel */
+.g-legende{margin-top:1.5rem;font-size:.9375rem;color:var(--gris);max-width:30em}
+.g-legende .tag{display:flex;margin-bottom:.5rem;color:var(--encre)}
+
+@media (max-width:900px){.g-tete-bas{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.g-sommaire span{font-size:1.25rem}}
+.g-tete>.w{position:relative;z-index:1}
+
+/* têtes des pages Contenus */
+.ct-tete .g-tete-tag{color:var(--orange)}
+.ct-tete-bas{display:grid;gap:1.375rem;margin-top:clamp(1.25rem,2.6*var(--vw),2.125rem);max-width:56em;animation:apparait .9s var(--ease) .6s both}
+
+/* Hero · pilier (111:397) : sans courbe, cours en puces, sommaire minimal sans traits */
+.hpi .g-tete-bas{align-items:start}
+.hpi-gauche{display:grid;gap:clamp(1.5rem,3*var(--vw),2.25rem)}
+.hpi-cours .tag{color:var(--orange)}
+.hpi-puces{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}
+.hpi-puces a{display:inline-block;padding:.4375rem .625rem;border:.0625rem solid var(--creme);font:500 .75rem/1.3 var(--mono);text-decoration:none;transition:background var(--vite),color var(--vite)}
+.hpi-puces b{font-weight:500;color:var(--orange)}
+.hpi-puces a:hover{background:var(--orange);color:var(--encre)}.hpi-puces a:hover b{color:var(--encre)}
+.hpi-sommaire{border-top:0;gap:.25rem}
+.hpi-sommaire a{border-bottom:0;padding:.75rem .25rem}
+.hpi-sommaire span{font-size:1.125rem}
+
+/* « Hero · pilier » V2 (Comprendre A2, Figma 136:64, Rogzy 20/11) : sans carrés, sommaire à gauche, un cours à droite sur un trait */
+.hpi2 .g-tete-tag{margin-bottom:clamp(1.25rem,2.4*var(--vw),2rem)}
+.hpi2-titre{margin:0}
+.hpi2-lead{margin-top:clamp(1.25rem,2.4*var(--vw),1.875rem);max-width:calc((100% - clamp(2rem,5*var(--vw),4rem)) / 2)}
+.hpi2-bas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5*var(--vw),4rem);align-items:stretch;margin-top:clamp(2.25rem,4.4*var(--vw),3.5rem)}
+.hpi2-sommaire{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:0}
+.hpi2-sommaire a{padding:.375rem .25rem}
+.hpi2-sommaire span{font-size:1rem}
+.hpi2-cours{border-left:.1875rem solid var(--orange);padding:.125rem 0 .125rem 1.5rem;display:grid;gap:.625rem;align-content:start}
+.hpi2-cours .tag{color:var(--orange)}.hpi2-cours .tag::before{display:none}
+.hpi2-cours-t{font-size:clamp(1.375rem,2.2*var(--vw),1.875rem);line-height:1.05;text-decoration:none;color:var(--creme)}
+.hpi2-cours-t:hover{color:var(--orange)}
+.hpi2-cours p{margin:0;max-width:44ch}
+.hpi2-meta{display:flex;gap:.5rem 1.5rem;font:500 .75rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--gris-clair);flex-wrap:nowrap;justify-content:space-between;align-items:baseline}
+.hpi2-meta span{white-space:nowrap}.hpi2-meta a{color:var(--orange);text-decoration:none;white-space:nowrap}.hpi2-meta a:hover{text-decoration:underline}
+@media (max-width:900px){.hpi2-bas{grid-template-columns:1fr}}
+
+/* Nos cours : texte à gauche, sommaire des 6 catégories à droite (Rogzy 20/11) */
+.ct-tete-bas.ct-tete-som{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);max-width:none;gap:clamp(2rem,5*var(--vw),4.5rem);align-items:start}
+@media (max-width:900px){.ct-tete-bas.ct-tete-som{grid-template-columns:1fr}}
+/* hauts de page Contenus sans carrés : moins d'espace entre le titre et le texte (Rogzy 20/11) */
+.g-tete-cadre.sans-carres{padding-top:0;padding-bottom:0}
+.ct-tete .g-tete-cadre.sans-carres + .ct-tete-bas{margin-top:clamp(.75rem,1.6*var(--vw),1.25rem)}
+.ct-tete-som{grid-template-rows:auto 1fr}
+.ct-tete-som .lead,.ct-tete-som .ct-depot{grid-column:1}
+.ct-tete-som .ct-depot{align-self:start}
+.ct-tete-som .ct-sommaire{grid-column:2;grid-row:1 / span 2}
+@media (max-width:900px){.ct-tete-som .ct-sommaire{grid-column:1;grid-row:auto}}
+/* piliers : l'intro s'arrête à la moitié, au-dessus du sommaire (Rogzy 20/11 : deux blocs) */
+@media (max-width:900px){.hpi2-lead{max-width:none}}

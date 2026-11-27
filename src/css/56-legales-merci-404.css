@@ -1,0 +1,15 @@
+/* Pages légales (lg-), Merci (mc-), 404 (nf-). */
+.lg{display:grid;gap:0;max-width:51.25rem}
+.lg-bloc{padding:1.625rem 0;border-top:.125rem solid var(--trait)}
+.lg-bloc:first-child{border-top:.125rem solid var(--encre)}
+.lg-bloc h2{margin-bottom:.75rem}
+.lg-bloc p{margin:0 0 .625rem;max-width:42em;line-height:1.6}
+.mc-boucle{width:15rem;max-width:100%;height:auto;align-self:center}
+.mc-boucle path{fill:none;stroke:var(--orange);stroke-width:4;stroke-dasharray:1;stroke-dashoffset:1;animation:mcboucle 1.6s var(--ease) .8s forwards}
+@keyframes mcboucle{to{stroke-dashoffset:0}}
+.nf-ligne{position:relative;display:grid;grid-template-rows:repeat(3,3rem) auto;justify-items:start;align-self:center;padding-left:1.25rem}
+.nf-ligne span{width:.1875rem;background:var(--orange);transform-origin:top;animation:descend .5s var(--ease) both}
+.nf-ligne span:nth-child(2){animation-delay:.5s;translate:.875rem 0;rotate:-14deg}
+.nf-ligne span:nth-child(3){animation-delay:1s;translate:-.375rem 0;rotate:22deg;opacity:.6}
+.nf-ligne b{font:850 4rem/1 var(--display);font-stretch:62%;color:var(--orange);animation:apparait .6s var(--ease) 1.5s both}
+@media (prefers-reduced-motion:reduce){.mc-boucle path{animation:none;stroke-dashoffset:0}}

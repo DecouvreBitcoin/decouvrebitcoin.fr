@@ -1,0 +1,12 @@
+question: Quel est le statut du Bitcoin au Salvador ?
+answer: Monnaie légale
+wrong_answers:
+  - Criminalisé
+  - Inconnu
+  - Non réglementé
+explanation: |
+  Certains pays ont interdit et criminalisé l'utilisation du Bitcoin, ajoutant à la
+  complexité de son adoption en fonction des cultures, des époques, et
+  des nations. Cependant, le Salvador a été assez courageux pour l'adopter
+  comme monnaie légale.
+reviewed: true

@@ -1,0 +1,46 @@
+/* Jetons : couleurs, polices, mouvements, mesures. Toute valeur partagée vit ici (voir design-system.md). */
+:root{
+  /* fonds et encres */
+  --creme:#f6efe2; --creme-2:#ede3d0; --papier:#fffaf1;
+  --encre:#16120d; --encre-2:#241e17; --encre-3:#3a3127; --gris:#6f655a; --gris-clair:#b8ab97; --trait:#d9ccb6;
+  /* orange Bitcoin ; --orange-texte = l'orange lisible en petit sur fond clair */
+  --orange:#f7931a; --orange-chaud:#ff7a00; --orange-pale:#fde6c8; --orange-texte:#b85a00;
+  --etat-succes:#2f7a3b;
+  /* polices */
+  --display:"Archivo",system-ui,sans-serif; --texte:"Archivo",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace; --serif:"Fraunces",Georgia,serif;
+  /* mouvements */
+  --ease:cubic-bezier(.2,.8,.2,1); --vite:180ms; --moyen:420ms;
+  /* mesures : la marge latérale, la hauteur de l'en-tête (4rem sous 900px, voir 02-base) */
+  --gutter:clamp(1.25rem,5*var(--vw),4.5rem); --nav:4.5rem;
+  /* l'unité fluide : 1vw, ramenée à .8vw quand l'échelle bureau s'applique (voir 02-base). Toujours var(--vw), jamais vw
+     nu, sauf dans une règle réservée aux petits écrans (media max-width de 900px ou moins). */
+  --vw:1vw;
+}
+
+/* Les unités. Tout est en rem (px du design ÷ 16), traits fins compris : c'est ce qui permet l'échelle bureau de 02-base
+   (html à 80 % à partir de 1000px) sans la propriété zoom. Restent hors rem : les em (relatifs au texte), les % et fr,
+   les vh/svh (hauteurs d'écran, jamais mises à l'échelle), les valeurs des media queries (px), le texte posé DANS un SVG
+   (unités du viewBox), et var(--vw) ci-dessus.
+
+   Fraunces (--serif) a un axe de taille optique : le dessin des lettres change avec le corps. Pour garder le dessin validé
+   sous l'échelle bureau, chaque règle en Fraunces pose son corps dans --corps et règle l'axe sur le corps du design :
+     --corps:1.1875rem; font-size:var(--corps); font-variation-settings:"opsz" calc(var(--corps) / 1rem * 16)
+   (un navigateur sans calcul typé ignore la ligne et choisit seul la taille optique : le texte reste juste, à un cheveu près). */
+
+/* Les points de rupture. Une custom property ne peut pas servir dans une media query : les valeurs sont écrites en dur,
+   et ce tableau fait foi. On raisonne « bureau d'abord » : la règle sans media est le bureau, les media réduisent.
+
+   | media                | nom              | ce qui change                                                          |
+   |----------------------|------------------|------------------------------------------------------------------------|
+   | (max-width:1180px)   | bureau étroit    | menu resserré, grilles de 4 ou 5 colonnes ramenées à 2 ou 3            |
+   | (min-width:1000px)   | échelle bureau   | toute la page à 80 % : html{font-size:80%} et --vw:.8vw (voir 02-base) |
+   | (max-width:1000px)   | sous l'échelle   | page chapitre en une colonne : sans l'échelle, la colonne du programme |
+   |                      |                  | ne tient plus à côté du texte (seule règle à ce seuil)                 |
+   | (max-width:900px)    | tablette         | burger, grilles en une ou deux colonnes, plus de section collée        |
+   | (max-width:700px)    | liste étroite    | exception de 40-contenus.css : les lignes du catalogue (cours, tutos)  |
+   |                      |                  | s'empilent ; à 640px leur texte serait trop serré                      |
+   | (max-width:640px)    | téléphone        | tout en une colonne, carrousels, cibles de 44px                        |
+
+   Pas d'autre seuil sans une raison écrite ici. Les règles qui ne valent qu'en petit écran et qui corrigent plusieurs
+   composants à la fois vivent dans 90-mobile.css, chargé en dernier. */

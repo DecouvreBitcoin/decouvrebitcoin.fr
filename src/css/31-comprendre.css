@@ -1,0 +1,89 @@
+/* Pilier Comprendre (préfixe pb-, historique : « Pourquoi Bitcoin »). États posés par pb.js : .bascule-on, [data-cote]. */
+.pb-couche{padding:clamp(4rem,8*var(--vw),7.5rem) 0;min-height:min(86vh,47.5rem);display:flex;align-items:center}
+.pb-couche>.w{width:100%}
+.pb-chapo{max-width:40em;margin:0}
+.pb-visu{margin:0}
+.pb-visu .g-legende{margin-top:.875rem}
+.pb-masse-cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:1.5rem;background:var(--papier);border:.125rem solid var(--encre);box-shadow:.625rem .625rem 0 var(--orange)}
+.pb-col{display:grid;gap:.625rem}
+.pb-col-nom{font:500 .75rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.1em}
+.pb-col small{color:var(--gris);font-size:.875rem}
+.pb-barres{position:relative;display:flex;align-items:flex-end;gap:.375rem;height:13.75rem;border-bottom:.125rem solid var(--encre);padding-top:1.625rem}
+.pb-barres i{flex:1;height:calc(var(--h) * 10.625rem * min(1, var(--p,1) * 1.6));background:var(--encre-3);transition:height .2s linear}
+.pb-barres-etat i{background:#8e8273}
+.pb-barres-btc i{background:var(--orange)}
+.pb-barres-etat i:last-child{background:#6f655a}
+.pb-plafond{position:absolute;left:0;right:0;top:calc(13.75rem - 1.625rem - 10.625rem);border-top:.125rem dashed var(--encre);font:600 .6875rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;padding-top:.25rem;text-align:right}
+.pb-barres-etat{overflow:visible}
+.pb-compare{max-width:61.25rem}
+.pb-bascule{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;border:.125rem solid var(--orange);margin-bottom:1.375rem}
+.no-js .pb-bascule{display:none}
+.pb-bascule button{all:unset;position:relative;z-index:1;cursor:pointer;padding:.75rem 1.375rem;font:800 .875rem/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;color:var(--creme);text-align:center;transition:color var(--moyen)}
+.pb-bascule button[aria-pressed="true"]{color:var(--encre)}
+.pb-bascule button:focus-visible{outline:.1875rem solid var(--creme);outline-offset:.125rem}
+.pb-bascule-pastille{position:absolute;top:0;bottom:0;left:0;width:50%;background:var(--orange);transition:transform var(--moyen) var(--ease)}
+.pb-compare[data-cote="btc"] .pb-bascule-pastille{transform:translateX(100%)}
+.pb-lignes{display:grid;gap:0;margin:0}
+.pb-lignes>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:.5rem 1.75rem;padding:1.125rem 0;border-top:.125rem solid var(--encre-3)}
+.pb-lignes dt{font:800 clamp(1.1875rem,1.7*var(--vw),1.5rem)/1.05 var(--display);font-stretch:70%;text-transform:uppercase}
+.pb-lignes dd{margin:0;color:var(--gris-clair);line-height:1.5}
+.pb-lignes .c-btc{color:var(--creme)}
+.pb-lignes .c-btc::before,.pb-lignes .c-banque::before{display:block;font:500 .6875rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--gris-clair);margin-bottom:.25rem}
+.pb-lignes .c-banque::before{content:"Ta banque"}.pb-lignes .c-btc::before{content:"Bitcoin";color:var(--orange)}
+.pb-lignes>.pb-tete{padding:0 0 .625rem;border-top:0;font:500 .75rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--gris-clair)}
+.pb-lignes>.pb-tete .c-btc{color:var(--orange)}.pb-tete>span::before{content:none!important}
+.pb-lignes dd.c-btc::before,.pb-lignes dd.c-banque::before{display:none}
+.bascule-on .pb-lignes>div{grid-template-columns:minmax(0,4fr) minmax(0,9fr)}
+.bascule-on .pb-lignes dd{grid-column:2;grid-row:1;transition:opacity var(--moyen) var(--ease),transform var(--moyen) var(--ease);font-size:clamp(1.0625rem,1.4*var(--vw),1.1875rem)}
+.bascule-on .pb-lignes dd::before{display:none}
+.bascule-on[data-cote="banque"] .c-btc,.bascule-on[data-cote="btc"] .c-banque{opacity:0;transform:translateY(.625rem);pointer-events:none}
+.pb-sats-grille{display:grid;grid-template-columns:repeat(10,1fr);gap:.25rem;padding:1.125rem;background:var(--encre);aspect-ratio:1;max-width:26.25rem;box-shadow:.625rem .625rem 0 var(--orange)}
+.pb-sats-grille i{background:var(--orange);transform:scale(calc(1 - max(0, var(--p,1) * 1.4 - .25) * .35));opacity:calc(.35 + min(1, var(--p,1) * 1.6) * .65);transition:transform .2s linear}
+.pb-sats-grille i:nth-child(odd){background:#f8a640}
+.pb-eclair-scene{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.875rem;padding:2rem 1.375rem;border:.125rem solid var(--encre-3);background:var(--encre-2)}
+.pb-tel{display:grid;place-items:center;width:4.875rem;height:7.5rem;border:.125rem solid var(--creme);font:500 .75rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.pb-tel:last-child{border-color:var(--orange);color:var(--orange)}
+.pb-trajet{position:relative;height:.1875rem;background:var(--encre-3)}
+.pb-trajet i{position:absolute;left:0;top:50%;width:.875rem;height:.875rem;margin-top:-.4375rem;background:var(--orange);box-shadow:0 0 1.125rem var(--orange)}
+.js .pb-eclair.vu .pb-trajet i{animation:pbvol 2.4s var(--ease) .3s infinite}
+@keyframes pbvol{0%{left:0;opacity:0}10%{opacity:1}55%{left:calc(100% - .875rem);opacity:1}70%,100%{left:calc(100% - .875rem);opacity:0}}
+.pb-21{padding:clamp(4rem,8*var(--vw),7.5rem) 0}
+.pb-compteur{font-variant-numeric:tabular-nums}
+.pb-courbe{margin:0}
+.pb-courbe svg{width:100%;height:auto;background:var(--papier);border:.125rem solid var(--encre);box-shadow:.625rem .625rem 0 var(--orange)}
+.pb-axe{stroke:var(--encre);stroke-width:2}
+.pb-limite{stroke:var(--orange);stroke-width:2;stroke-dasharray:8 8}
+/* du texte DANS un SVG : en px, ce sont des unités du viewBox (le SVG entier suit déjà l'échelle), jamais des rem */
+.pb-txt{font:500 14px var(--mono);fill:var(--gris)}
+.pb-txt-o{fill:var(--orange-texte)}
+.pb-trace{fill:none;stroke:var(--encre);stroke-width:4;stroke-dasharray:1;stroke-dashoffset:calc(1 - min(1, var(--p,1) * 1.35))}
+.pb-halvings circle{fill:var(--orange);stroke:var(--encre);stroke-width:2;opacity:min(1, var(--p,1) * 1.5)}
+.pb-prix{padding:clamp(4rem,8*var(--vw),7.5rem) 0}
+.pb-cycles svg{width:100%;height:auto;background:var(--encre-2);border:.125rem solid var(--encre-3)}
+.pb-tendance{fill:none;stroke:var(--orange);stroke-width:3;stroke-dasharray:6 8;opacity:.8}
+.pb-vague{fill:none;stroke:var(--creme);stroke-width:3;stroke-dasharray:1;stroke-dashoffset:calc(1 - min(1, var(--p,1) * 1.35))}
+.pb-hv line{stroke:var(--encre-3);stroke-width:2;stroke-dasharray:4 6}
+.pb-cours{margin-bottom:.5rem}
+@media (max-width:900px){
+  .pb-couche{min-height:0}.pb-lignes>div,.bascule-on .pb-lignes>div{grid-template-columns:1fr}.bascule-on .pb-lignes dd{grid-column:1;grid-row:2}.pb-sats-grille{max-width:none}
+  .pb-lignes>.pb-tete{display:none}.pb-lignes dd.c-btc::before,.pb-lignes dd.c-banque::before{display:block}
+}
+@media (max-width:640px){
+  .pb-masse-cols{grid-template-columns:1fr;box-shadow:.375rem .375rem 0 var(--orange)}.pb-tel{width:3.75rem;height:6rem}
+}
+@media (prefers-reduced-motion:reduce){.js .pb-eclair.vu .pb-trajet i{animation:none;left:calc(100% - .875rem)}}
+/* 01 : la monnaie et la règle des 21 millions = un seul bloc (Rogzy 25/11) */
+.pb-monnaie{padding-bottom:1rem}
+.pb-monnaie .sc-deux>.sc-visu{align-self:center}
+.pb-21.pb-suite{padding-top:0}
+/* le tableau banque : de vraies colonnes, Bitcoin teinté */
+.pb-lignes{border:.125rem solid var(--encre-3)}
+.pb-lignes>div{gap:0;padding:0}
+.pb-lignes>div+div{border-top:.125rem solid var(--encre-3)}
+.pb-lignes dt,.pb-lignes dd{padding:1.125rem 1.25rem}
+.pb-lignes dd{border-left:.125rem solid var(--encre-3)}
+.pb-lignes .c-btc{background:rgba(247,147,26,.08)}
+.pb-lignes>.pb-tete{padding:0;border-top:0}
+.pb-lignes>.pb-tete>span{padding:.75rem 1.25rem}
+.pb-lignes>.pb-tete>span+span{border-left:.125rem solid var(--encre-3)}
+@media (max-width:900px){.pb-lignes dd{border-left:0;padding-top:.25rem}.pb-lignes dt{padding-bottom:.5rem}}

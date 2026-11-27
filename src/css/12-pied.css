@@ -1,0 +1,21 @@
+/* Pied de page : l'alerte « 24 mots », la grille (logo + 4 colonnes de liens), la ligne légale. */
+.pied{padding:clamp(4.5rem,9*var(--vw),7.5rem) 0 2.5rem}
+/* Rogzy 21/11 : une seule ligne sur toute la largeur du pied */
+.pied-alerte{margin-bottom:clamp(3.5rem,7*var(--vw),6rem)}
+.pied-alerte p{font-size:clamp(1.25rem,2.05*var(--vw),1.875rem);line-height:1.05;text-align:center}
+@media (min-width:901px){.pied-alerte p>.o{display:block;margin-top:.25rem}}
+.pied-grille{display:grid;gap:2.5rem;padding-bottom:3rem;border-bottom:.125rem solid var(--encre-3);grid-template-columns:2fr repeat(4,1fr)}
+.pied-baseline{margin-top:1.25rem;max-width:22em;font-size:.9375rem}
+.pied h3{margin-bottom:1.125rem;color:var(--gris-clair);font-weight:500}
+.pied ul{display:grid;gap:.625rem}
+.pied ul a{text-decoration:none;font-size:1rem}
+.pied ul a:hover{color:var(--orange)}
+.pied-bas{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.5rem;font:500 .75rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--gris-clair)}
+.pied-bas a{text-decoration:none}.pied-bas a:hover{color:var(--orange)}
+
+/* le bouton BTC 101 sous le logo */
+.pied-btn{margin-top:1.375rem}
+@media (max-width:900px){
+  .pied-grille{grid-template-columns:1fr 1fr}
+  .pied-grille>div:first-child{grid-column:1/-1}
+}

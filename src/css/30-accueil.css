@@ -1,0 +1,114 @@
+/* Accueil. */
+/* le bandeau orange « Suis-nous » (classes historiques previens / prev-grille) */
+.previens{background:var(--papier);color:var(--encre);border-top:.0625rem solid var(--encre)}
+.previens .num{color:var(--encre)}
+.prev-grille{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(2rem,5*var(--vw),5rem);align-items:end}
+.previens .entete{margin:0}
+/* Suis-nous : Discord puis YouTube (pas d'email en v1, 18/10) */
+.reseaux{display:grid;gap:.75rem}
+.reseau{display:grid;grid-template-columns:1fr auto;align-items:end;gap:.125rem 1rem;padding:1.125rem 1.25rem;border:.125rem solid var(--encre);background:var(--papier);color:var(--encre);text-decoration:none;transition:box-shadow .2s var(--ease),transform .2s var(--ease)}
+.reseau .tag{grid-column:1/-1;color:var(--gris)}
+.reseau b{font-size:clamp(1.625rem,2.6*var(--vw),2.25rem);line-height:1}
+.reseau small{grid-column:1;font:500 .8125rem/1.3 var(--mono);color:var(--gris)}
+.reseau em{grid-column:2;grid-row:2/4;font:600 .8125rem/1 var(--mono);font-style:normal;text-transform:uppercase;letter-spacing:.08em;color:var(--encre)}
+.reseau:hover,.reseau:focus-visible{box-shadow:.375rem .375rem 0 var(--orange);transform:translate(-.1875rem,-.1875rem)}
+/* le hero et la spirale (Figma 57:2) */
+.acc-hero{padding:calc(var(--nav) + 2.5rem) 0 clamp(3.5rem,6*var(--vw),5rem);min-height:min(92svh,56.25rem);display:flex;align-items:center}
+.acc-hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem;align-items:center}
+.acc-hero-texte{display:grid;gap:clamp(1.25rem,2.4*var(--vw),1.875rem);justify-items:start;animation:apparait .9s var(--ease) .1s both}
+.acc-hero .hero-tag{margin:0;color:var(--gris-clair)}.acc-hero .hero-tag::before{display:none}
+.acc-hero h1{font-size:clamp(2.75rem,6.4*var(--vw),6rem)}
+.acc-spirale{position:relative;aspect-ratio:560/640;justify-self:center;width:min(100%,31.25rem,calc(72svh * 560 / 640));margin-top:1.5rem}
+.acc-spirale svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none}
+/* le dessin est plus haut que sa boîte (39 px de vide en haut, 96 en bas à 457 px) : on le descend pour le centrer dans le hero */
+@media (min-width:901px){.acc-spirale{translate:0 6.2%}}
+.sp-fort{stroke:var(--orange);stroke-width:2}
+.sp-fin{stroke:var(--orange);stroke-width:1;opacity:.7}
+.sp-pt{position:absolute;width:0;height:0;text-decoration:none;color:var(--creme)}
+.sp-pt i{position:absolute;left:0;top:0;width:.8125rem;height:.8125rem;transform:translate(-50%,-50%);border:.125rem solid var(--orange);border-radius:50%;background:var(--encre);transition:transform var(--vite) var(--ease)}
+.sp-pt i.plein{width:1.125rem;height:1.125rem;background:var(--orange)}
+.sp-pt small,.sp-pt b{position:absolute;left:0;transform:translateX(-50%);white-space:nowrap;background:var(--encre);padding:.125rem .375rem}
+.sp-pt small{bottom:2.375rem;font:500 .8125rem/1 var(--mono);color:var(--orange)}
+.sp-pt b{bottom:.875rem;font:500 clamp(.875rem,1.3*var(--vw),1.125rem)/1 var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.sp-pt:hover b{color:var(--orange)}.sp-pt:hover i{transform:translate(-50%,-50%) scale(1.3)}
+.sp-1{left:70.1%;top:17.1%}.sp-2{left:30.8%;top:62.9%}.sp-3{left:63.2%;top:45.6%}.sp-4{left:53.0%;top:58.0%}
+@media (max-width:900px){
+  .acc-hero{min-height:0}.acc-hero-in{grid-template-columns:1fr}.acc-spirale{justify-self:center;width:min(100%,23.75rem);margin-top:.75rem}
+}
+@media (max-width:640px){
+  .acc-spirale{width:min(100%,18.75rem)}.sp-pt b{font-size:.8125rem}
+}
+
+.acc-parcours{background:var(--papier)}
+.acc-parcours-grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,5*var(--vw),5rem);align-items:start}
+.acc-parcours-g{display:grid;gap:clamp(1.5rem,3*var(--vw),2.25rem);justify-items:start;position:sticky;top:calc(var(--nav) + 2rem)}
+.acc-phrase{--corps:clamp(1.25rem,1.9*var(--vw),1.625rem);font:400 var(--corps)/1.35 var(--serif);font-variation-settings:"opsz" calc(var(--corps) / 1rem * 16);font-style:italic;border-left:.1875rem solid var(--orange);padding-left:1.375rem;max-width:22em;margin:0}
+.acc-rail{position:relative;display:grid;gap:1.5rem;padding-left:2.5rem;--p:0}
+.acc-rail::before{content:"";position:absolute;left:0;top:0;bottom:0;width:.0625rem;background:var(--orange)}
+.acc-rail li{position:relative}
+.acc-rail li::before{content:"";position:absolute;left:-2.8125rem;top:1.375rem;width:.625rem;height:.625rem;border-radius:50%;border:.0625rem solid var(--orange);background:var(--papier)}
+.acc-rail li:first-child::before{background:var(--orange);width:.75rem;height:.75rem;left:-2.875rem}
+.acc-rail li:nth-child(even) .acc-etape{margin-left:clamp(0rem,3.4*var(--vw),3rem)}
+.acc-etape{display:grid;gap:.625rem;padding:1.5rem 1.75rem;background:var(--encre);color:var(--creme);text-decoration:none;transition:transform var(--vite) var(--ease),box-shadow var(--vite)}
+.acc-etape .tag{font-size:.6875rem}
+.acc-etape b{font-size:clamp(1.625rem,2.4*var(--vw),2.125rem)}
+.acc-etape p{margin:0;font-size:.9375rem}
+.acc-etape em{font:800 .75rem/1 var(--display);font-stretch:85%;font-style:normal;text-transform:uppercase;letter-spacing:.06em;color:var(--orange)}
+.acc-etape:hover{transform:translate(-.1875rem,-.1875rem);box-shadow:.375rem .375rem 0 var(--orange)}
+@media (max-width:900px){
+  .acc-parcours-grille{grid-template-columns:1fr}.acc-parcours-g{position:static}.acc-rail li:nth-child(even) .acc-etape{margin-left:0}
+}
+
+.acc-entete{max-width:61.25rem}.acc-entete .lead{max-width:40em;margin:0}
+.acc-trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.acc-carte{display:grid;gap:.75rem;align-content:start;padding:1.75rem;background:var(--encre-2);border:.0625rem solid var(--encre-3);text-decoration:none;color:var(--creme);transition:border-color var(--vite),transform var(--vite) var(--ease)}
+a.acc-carte:hover{border-color:var(--orange);transform:translateY(-.1875rem)}
+.acc-carte b{font-size:clamp(1.5rem,2.2*var(--vw),2rem)}
+.acc-carte p{margin:0;font-size:.9375rem;color:var(--gris-clair)}
+.acc-lien{font:800 .8125rem/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;color:var(--orange);text-decoration:none}
+.acc-logos{margin-top:clamp(2.5rem,5*var(--vw),3.5rem)}
+.acc-logos h3{margin:0 0 1.25rem;font-size:.6875rem}
+.acc-logos ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
+.acc-logos img{width:clamp(3.5rem,5*var(--vw),4.5rem);height:auto;aspect-ratio:1;display:block;border-radius:50%}
+.acc-logos li{display:grid;place-items:center;gap:.375rem;padding:1.25rem .625rem;text-align:center;gap:.75rem;align-content:center}
+.acc-logos b{font:850 clamp(.8125rem,1.1*var(--vw),1rem)/1.1 var(--display);font-stretch:75%;text-transform:uppercase;color:inherit}
+.acc-logos li>a{display:grid;place-items:center;gap:.75rem;color:inherit;text-decoration:none}
+.acc-logos li>a:hover b{color:var(--orange)}
+.acc-logos small{font:500 .5625rem/1 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--encre-3)}
+@media (max-width:900px){
+  .acc-trois{grid-template-columns:1fr}.acc-logos ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.acc-valeurs{background:var(--papier)}
+.acc-val-grille{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(2rem,5*var(--vw),4rem);align-items:start}
+.acc-val{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.acc-val li{display:grid;gap:.625rem;align-content:start;padding:1.5rem 1.375rem;background:var(--creme);border:.0625rem solid var(--trait);border-top:.1875rem solid var(--orange)}
+.acc-val svg{width:2rem;height:2rem;fill:none;stroke:var(--orange-texte);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.acc-val b{font-size:clamp(1.375rem,2*var(--vw),1.75rem)}
+.acc-val p{margin:0;font-size:.9375rem}
+.acc-jamais{border:.0625rem solid var(--encre);padding:clamp(1.5rem,2.6*var(--vw),2rem);display:grid;gap:1.125rem}
+.acc-jamais h3{margin:0;font-size:.6875rem}
+.acc-jamais ul{display:grid;gap:1rem}
+.acc-jamais li{display:grid;gap:.125rem}
+.acc-jamais s{font:800 .9375rem/1.2 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.02em;text-decoration-thickness:.125rem}
+.acc-jamais span{font-size:.875rem}
+.acc-jamais .acc-lien{color:var(--orange-texte)}
+@media (max-width:900px){.acc-val-grille{grid-template-columns:1fr}}
+
+/* accueil (Rogzy 20/11) : les 3 indispensables, le catalogue, la bande communautés avec la carte */
+.acc-fcartes{list-style:none;padding:0;margin:clamp(1.75rem,3*var(--vw),2.5rem) 0 0}
+.acc-prog .ct-fcarte{background:var(--creme);color:var(--encre)}
+.acc-catalogue{display:flex;flex-wrap:wrap;gap:.75rem 2rem;margin:clamp(1.5rem,2.6*var(--vw),2.125rem) 0 0;font:500 .8125rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.acc-catalogue a{color:var(--creme);text-decoration:none}.acc-catalogue a b{color:var(--orange)}
+.acc-catalogue a:first-child{font-size:.9375rem}
+.acc-catalogue a:hover{text-decoration:underline}
+.acc-comm-deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5*var(--vw),4.5rem);align-items:center}
+.acc-comm .btn{margin-top:clamp(1.125rem,2*var(--vw),1.625rem);width:fit-content;justify-self:start}
+.acc-comm .cm-pays{fill:#2a231b;stroke:#4a3f31}
+.acc-comm .cm-carte circle{stroke:var(--encre)}
+.acc-comm .cm-carte a:hover circle{fill:var(--creme)}
+.acc-un{grid-template-columns:1fr}
+@media (max-width:900px){.acc-comm-deux{grid-template-columns:1fr}}
+.acc-comm .h-l{font-size:clamp(2.5rem,5*var(--vw),4.5rem)}
+/* accueil : pas d'étiquette « Ici » à côté du code du cours (Rogzy 22/11) */
+.acc-fcartes .ct-tag-ici{display:none}

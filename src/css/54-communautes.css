@@ -1,0 +1,54 @@
+/* Les communautés (cm-) : la carte des meetups, la liste des villes, les réflexes, « Toi aussi, lance ta communauté ». */
+.cm-intro{max-width:46em;font-size:clamp(1.0625rem,1.4*var(--vw),1.1875rem);line-height:1.55;margin:clamp(.875rem,1.6*var(--vw),1.25rem) 0 0}
+.cm-quatre{list-style:none;padding:0;margin:clamp(1.75rem,3*var(--vw),2.5rem) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1rem,2*var(--vw),1.75rem)}
+.cm-quatre li{border-left:.1875rem solid var(--orange);padding:.25rem 0 .25rem 1.125rem;display:grid;gap:.5rem}
+.cm-quatre .titre{font-size:clamp(1.125rem,1.6*var(--vw),1.375rem);line-height:1.1}
+.cm-deux{display:grid;gap:clamp(2rem,5*var(--vw),4.5rem);margin-top:clamp(1.75rem,3*var(--vw),2.5rem);grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center}
+.cm-carte{width:100%;height:auto;display:block}
+.cm-pays{fill:#ece4d4;stroke:#d8cbb2;stroke-width:1.5}
+.cm-carte circle{fill:var(--orange);stroke:#fff;stroke-width:2;transition:r .15s}
+.cm-carte a:hover circle,.cm-carte a:focus circle{r:10;fill:#111}
+.cm-villes{list-style:none;padding:0;margin:0;columns:4;column-gap:1.125rem}
+.cm-villes li{break-inside:avoid;padding:.3125rem 0;border-bottom:.0625rem solid rgba(0,0,0,.08)}
+.cm-villes a{text-decoration:none;color:inherit;font-size:.875rem}
+.cm-villes a:hover{color:var(--orange)}
+.cm-note{margin-top:1.25rem;font-size:.875rem;opacity:.8}
+.cm-note a{color:var(--orange)}
+.cm-monde .btn{margin-top:clamp(1.25rem,2.4*var(--vw),1.75rem)}
+.cm-regles{margin:clamp(1.25rem,2.4*var(--vw),1.75rem) 0 0;font-size:1.0625rem;line-height:1.5;list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
+.cm-regles li::marker{color:var(--orange);font-weight:700}
+.cm-fin{font-size:clamp(1.125rem,1.5*var(--vw),1.3125rem);display:flex;align-items:center;gap:.875rem;margin-top:1.5rem;padding:1.125rem 1.375rem;background:var(--encre);color:var(--creme);font-weight:700}
+@media (max-width:900px){
+  .cm-quatre{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:640px){.cm-quatre{grid-template-columns:1fr}}
+/* communautés v2 (Rogzy 20/11) : liste en 4 colonnes, carte centrée ; le monde en deux blocs */
+.cm-monde-deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2rem,5*var(--vw),4.5rem);align-items:center}
+.cm-monde-vis{display:grid;text-decoration:none;color:inherit;border:0;padding:0;gap:.375rem}
+.cm-monde-vis span{font:500 .6875rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;justify-self:end;font-size:.625rem;color:var(--orange);opacity:1}
+.cm-monde-carte{width:100%;height:auto;display:block}
+.cm-monde-carte circle{fill:var(--orange);opacity:.85}
+@media (max-width:900px){
+  .cm-monde-deux{grid-template-columns:1fr}.cm-villes{columns:2 8em}
+}
+.cm-monde-carte .cm-terres{fill:rgba(246,239,226,.16);stroke:rgba(246,239,226,.28);stroke-width:.6}
+/* Prépare-toi avant d'y aller : les réflexes en cartes avec icône (Rogzy 21/11) */
+.cm-regles li{display:grid;align-content:start;padding:1.5rem 1.375rem;background:var(--papier);border:.0625rem solid var(--trait);border-top:.1875rem solid var(--orange);justify-items:center;text-align:center;gap:0}
+.cm-regles svg,.cm-fin svg{width:1.875rem;height:1.875rem;fill:none;stroke:var(--orange-texte);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cm-regles b{font:800 1.0625rem/1.25 var(--texte)}
+.cm-regles span{font-size:.9375rem;line-height:1.5;color:var(--gris)}
+.cm-fin svg{flex:none;stroke:var(--orange)}
+@media (max-width:1180px){.cm-regles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* carte du monde sans cadre, légende orange discrète en bas à droite (Rogzy 21/11) */
+.cm-liste .cm-deux{margin-top:clamp(3rem,5*var(--vw),4.5rem)}
+/* Toi aussi, lance ta communauté (Rogzy 21/11, v3) : programme à gauche, composant carte cours PBA à droite */
+.cm-lance{background:var(--creme-2)}
+.cm-lance-deux{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(1.75rem,4*var(--vw),3.5rem);align-items:start;margin-top:clamp(1.75rem,3*var(--vw),2.5rem)}
+.cm-lance-prog{display:grid;gap:.75rem;align-content:start}
+.cm-lance-prog b{font-size:clamp(1.75rem,2.6*var(--vw),2.5rem);line-height:.95;margin-top:.625rem}
+.cm-lance-prog p{margin:0;font-size:1.0625rem;line-height:1.55;max-width:36em}
+.cm-lance-prog a{color:var(--orange-texte);font-weight:700}
+@media (max-width:900px){.cm-lance-deux{grid-template-columns:minmax(0,1fr)}}
+/* Prépare-toi : icône centrée, titre collé à sa description (Rogzy 21/11) */
+.cm-regles li svg{margin-bottom:.875rem}
+.cm-regles li b{margin-bottom:.25rem}

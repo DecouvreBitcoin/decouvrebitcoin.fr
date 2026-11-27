@@ -1,0 +1,89 @@
+/* Composants communs à plusieurs pages : grain, typographie, cadre aux 4 carrés, boutons, carte-cours, barre de lecture,
+   apparitions au défilement, socle des pages intérieures (p-). */
+/* le grain posé sur les fonds, les sections sombres */
+.grain{position:relative;isolation:isolate}
+.grain::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.07;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");background-size:10rem 10rem}
+.sombre{background:var(--encre);color:var(--creme)}
+.sombre.grain::after{mix-blend-mode:screen;opacity:.05}
+
+/* typographie : étiquette, titres, chapô */
+.tag{display:inline-flex;align-items:center;gap:.625rem;font:500 .75rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.12em}
+.tag::before{content:"";width:.5625rem;height:.5625rem;background:var(--orange);flex:none}
+.titre{font-family:var(--display);font-weight:850;font-stretch:62%;text-transform:uppercase;line-height:.95;letter-spacing:-.005em;word-spacing:.1em}
+.h-hero{font-size:clamp(2.75rem,7.4*var(--vw),7.375rem);line-height:.9}
+.h-xl{font-size:clamp(2.375rem,5.4*var(--vw),5.25rem)}
+.h-l{font-size:clamp(2.125rem,4.2*var(--vw),4rem)}
+.h-m{font-size:clamp(1.5rem,2.6*var(--vw),2.375rem)}
+.lead{font-size:clamp(1.0625rem,1.5*var(--vw),1.25rem);line-height:1.5;max-width:34em}
+.gris{color:var(--gris)} .sombre .gris{color:var(--gris-clair)}
+.o{color:var(--orange)}
+.num{font:500 .8125rem/1 var(--mono);color:var(--orange-texte);letter-spacing:.1em;text-transform:uppercase}
+.sombre .num{color:var(--orange)}
+.entete{display:grid;gap:1.25rem;margin-bottom:clamp(2rem,4*var(--vw),3.5rem)}
+
+.cadre{position:relative;padding:clamp(1.125rem,2.6*var(--vw),2.125rem) clamp(1.125rem,2.8*var(--vw),2.5rem)}
+.cadre>i{position:absolute;width:clamp(.75rem,1.4*var(--vw),1.125rem);height:clamp(.75rem,1.4*var(--vw),1.125rem);background:var(--orange)}
+.cadre>i:nth-child(1){top:0;left:0}.cadre>i:nth-child(2){top:0;right:0}.cadre>i:nth-child(3){bottom:0;left:0}.cadre>i:nth-child(4){bottom:0;right:0}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.875rem;padding:1.1875rem 1.75rem;background:var(--orange);color:var(--encre);border:0;cursor:pointer;
+  font:800 .9375rem/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;overflow:hidden;transition:transform var(--vite) var(--ease),color var(--moyen) var(--ease);white-space:nowrap}
+.btn span,.btn svg{position:relative;z-index:1}
+.btn svg{transition:transform var(--moyen) var(--ease)}
+/* la flèche des boutons et des liens (FLECHE dans les générateurs) : sa taille est ici, en rem, pour suivre l'échelle bureau ;
+   les attributs width/height du SVG ne servent que sans CSS */
+.fl{width:1rem;height:.75rem}
+.btn::before{content:"";position:absolute;inset:0;background:var(--encre);transform:translateY(101%);transition:transform var(--moyen) var(--ease)}
+.btn:hover{color:var(--creme)}.btn:hover::before{transform:none}.btn:hover svg{transform:translateX(.375rem)}
+.btn:active{transform:scale(.98)}
+.btn-s{padding:.875rem 1.125rem;font-size:.8125rem}
+
+/* la carte-cours (lien vers PBA) */
+.cours{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.125rem 1.25rem;background:var(--papier);color:var(--encre);border:.125rem solid var(--encre);text-decoration:none;transition:box-shadow var(--vite) var(--ease),transform var(--vite) var(--ease);flex-wrap:wrap}
+.cours:hover{box-shadow:.375rem .375rem 0 var(--orange);transform:translate(-.1875rem,-.1875rem)}
+.cours small{display:block;font:500 .6875rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--gris);margin-bottom:.375rem}
+.cours b{font:700 1.125rem/1.25 var(--texte)}
+.cours em{font:800 .875rem/1 var(--display);font-style:normal;font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;color:var(--orange-texte);white-space:nowrap}
+
+/* barre de progression de lecture */
+.progression{position:fixed;inset:0 0 auto 0;height:.1875rem;z-index:60;pointer-events:none}
+.progression span{display:block;height:100%;background:var(--orange);transform-origin:left;transform:scaleX(var(--lecture,0))}
+.boutons{display:flex;gap:.75rem;flex-wrap:wrap}
+@keyframes descend{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes apparait{from{opacity:0;transform:translateY(1.125rem)}to{opacity:1;transform:none}}
+
+/* apparition au défilement (seulement avec JS) */
+.js .reveal{opacity:0;transform:translateY(1.75rem);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .reveal.vu{opacity:1;transform:none}
+
+/* apparition par le côté (seulement avec JS) */
+.js .glisse{opacity:0;transform:translateX(5rem);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .glisse.vu{opacity:1;transform:none}
+@media (max-width:900px){
+  .js .glisse{transform:translateY(1.5rem)}.js .glisse.vu{transform:none}
+}
+
+@media (max-width:640px){
+  .boutons .btn{flex:1}
+  .cours{padding:1rem}
+}
+@media (prefers-reduced-motion:reduce){.js .reveal,.js .glisse{opacity:1;transform:none}}
+
+/* le socle des pages intérieures : section, deux colonnes, pile */
+.p-section{padding:clamp(3.5rem,7*var(--vw),6.5rem) 0}
+.p-deux{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:2rem clamp(2rem,5*var(--vw),5rem);align-items:start}
+.p-texte>p{margin:0 0 .875rem;max-width:36em}
+.p-texte>p:last-child{margin-bottom:0}
+.p-pile{display:grid;gap:.75rem}
+.p-fin{text-align:left}
+.p-fin .boutons{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+@media (max-width:900px){.p-deux{grid-template-columns:1fr}}
+
+.p-deux>div>.num,.p-deux>.reveal>.num{display:block;margin-bottom:.875rem}
+.p-deux .titre+.p-texte{margin-top:1.25rem}
+
+/* la carte-cours avec le Bouton principal (les « ↗ » des piliers, easy wins du 19/11) */
+.cours.cours-btn em.btn{color:var(--encre);font:800 .8125rem/1 var(--display);font-stretch:85%;letter-spacing:.06em;padding:.875rem 1.125rem}
+.cours.cours-btn:hover em.btn{color:var(--creme)}.cours.cours-btn:hover em.btn::before{transform:none}
+@media (max-width:640px){.cours.cours-btn em.btn{width:100%}}
+

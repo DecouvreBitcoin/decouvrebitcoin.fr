@@ -1,0 +1,83 @@
+<!--meta {"path": "securiser/", "title": "Sécuriser tes bitcoins : portefeuille froid, 12 mots, passphrase, multisig · Découvre Bitcoin", "desc": "Avec Bitcoin, personne ne garde ton argent à ta place : comprendre ce qui change, choisir ton portefeuille, garder tes 12 mots, puis choisir ton niveau de sécurité (plateforme, une clé, passphrase, multisig).", "classe": "page-pilier", "js": ["securiser.js"], "ariane": [["Accueil", ""], ["Sécuriser", null]], "pilier": {"cle": "securiser", "tag": "Pilier 03 · Sécuriser", "titre": ["Sécuriser", "tes bitcoins."], "lead": "Avec Bitcoin, personne ne garde ton argent à ta place : c'est toi. Comprendre ce qui change, choisir ton portefeuille, garder tes 12 mots, puis choisir ton niveau de sécurité.", "cours": ["scu202", "cyp201"], "sommaire": [["argent", "Qui garde ton argent"], ["portefeuille", "Ton portefeuille"], ["douze", "Tes 12 mots"], ["securite", "Choisis ta sécurité"]], "v2": {"cours": "scu101", "phrase": "Remets à jour ta gestion des mots de passe et de tes données personnelles : crée un backup, protège-toi des hackers et sensibilise-toi à la surveillance de masse.", "meta": "Débutant · 6 h · gratuit"}}} -->
+@HERO_PILIER@
+
+<section class="sc-bloc grain" id="argent" aria-labelledby="t-argent">
+  <div class="w p-deux sc-deux">
+    <div class="reveal">
+      <span class="num">01 · Qui garde ton argent</span>
+      <h2 id="t-argent" class="titre h-l">Ta banque garde ton argent. <span class="o">Ici, c'est toi.</span></h2>
+      <div class="p-texte"><p>À la banque, ton argent est sur son compte. Pour payer quelqu'un, tu lui demandes de l'envoyer à une autre banque : elle peut refuser, bloquer, ou faire faillite.</p><p class="gris">Avec Bitcoin, il n'y a pas de banque au milieu : tu envoies directement à l'autre personne. Celui qui tient les clés tient les bitcoins.</p></div>
+    </div>
+    <figure class="sc-visu reveal">@ILLUS:banque-ou-bitcoin@<p class="sc-slogan titre">Pas tes clés, <span class="o">pas tes bitcoins.</span></p></figure>
+    <p class="sc-loin reveal"><span>Pour aller plus loin</span><a href="@P@cours/btc101/"><small>Cours</small> BTC 101 →</a></p>
+  </div>
+</section>
+<section class="sc-bloc sombre grain" id="portefeuille" aria-labelledby="t-portefeuille">
+  <div class="w p-deux sc-deux">
+    <div class="reveal">
+      <span class="num">02 · Ton portefeuille</span>
+      <h2 id="t-portefeuille" class="titre h-l">Un logiciel garde <span class="o">tes clés pour toi.</span></h2>
+      <div class="p-texte"><p>Pour utiliser Bitcoin, il te faut un portefeuille : un logiciel qui garde tes clés et signe tes paiements. Il en existe trois sortes, du plus pratique au plus sûr.</p><p class="gris">Choisis-le open source : son code est public, tout le monde peut vérifier ce qu'il fait.</p></div>
+    </div>
+    <figure class="sc-visu reveal">@ILLUS:trois-portefeuilles@</figure>
+    <p class="sc-loin reveal"><span>Pour aller plus loin</span><a href="@TUTO:wallet/phoenix@" rel="noopener"><small>Tuto</small> Phoenix →</a><a href="@TUTO:wallet/sparrow@" rel="noopener"><small>Tuto</small> Sparrow Wallet →</a><a href="@TUTO:wallet/bitbox02@" rel="noopener"><small>Tuto</small> BitBox02 →</a></p>
+  </div>
+</section>
+<section class="sc-bloc grain" id="douze" aria-labelledby="t-douze">
+  <div class="w p-deux sc-deux">
+    <div class="reveal">
+      <span class="num">03 · Tes 12 mots</span>
+      <h2 id="t-douze" class="titre h-l">12 mots, <span class="o">c'est ta clé.</span></h2>
+      <div class="p-texte"><p>Quand tu crées ton portefeuille, il t'affiche 12 (ou 24) mots. C'est ta clé privée, écrite en clair : avec eux, tu retrouves tes bitcoins sur n'importe quel portefeuille, même si ton appareil est perdu.</p><p class="gris">Sans eux, tout est perdu. Et quiconque les lit peut tout prendre.</p></div>
+    </div>
+    <figure class="sc-visu reveal">@ILLUS:douze-mots@</figure>
+    <p class="sc-loin reveal"><span>Pour aller plus loin</span><a href="@TUTO:wallet/backup-mnemonic@" rel="noopener"><small>Tuto</small> Sauvegarder sa phrase →</a><a href="@TUTO:wallet/recovery-test@" rel="noopener"><small>Tuto</small> Test de récupération →</a></p>
+  </div>
+</section>
+<section class="sc-bloc sombre grain" id="securite" aria-labelledby="t-securite">
+  <div class="w">
+    <div class="entete reveal">
+      <span class="num">04 · Choisis ta sécurité</span>
+      <h2 id="t-securite" class="titre h-l">Choisis ta sécurité <span class="o">selon tes besoins.</span></h2>
+      <div class="sc-avert"><p>La sécurité doit s'adapter à tes besoins et à ton contexte : entreprise ou particulier, campagne ou ville, en France ou dans un autre pays, face à un État corrompu ou à une forte criminalité. Il n'y a pas de solution miracle : il te faudra du temps pour comprendre ta situation, l'étudier et tout mettre en place.</p><p class="sc-avert-fort titre"><span aria-hidden="true">⚠️</span> Être sa propre banque implique des responsabilités.</p><p>On t'accompagne du mieux qu'on peut, mais c'est toi qui décides, et toi qui en es responsable.</p></div>
+      <p class="lead">Choisis ton niveau : on te montre l'installation et les tutos pour y arriver.</p>
+    </div>
+    <div class="sc-niv reveal" data-niveaux>
+      <div class="sc-niv-liste" role="tablist" aria-label="Niveaux de sécurité"><button type="button" role="tab" id="niv-t0" aria-controls="niv-0" aria-selected="false" tabindex="-1"><b class="sc-niv-n titre">0</b><span class="sc-niv-txt"><small>Niveau 0</small><strong class="titre">Une plateforme</strong><em>Une plateforme garde tes clés, comme une banque.</em><span class="sc-niv-pour">Pour essayer, de petits montants</span></span><i aria-hidden="true">→</i></button><button type="button" role="tab" id="niv-t1" aria-controls="niv-1" aria-selected="true"><b class="sc-niv-n titre">1</b><span class="sc-niv-txt"><small>Niveau 1</small><strong class="titre">Une clé, 12 mots</strong><em>Ton portefeuille et ses 12 mots.</em><span class="sc-niv-pour">Moins de 5 000 €</span></span><i aria-hidden="true">→</i></button><button type="button" role="tab" id="niv-t2" aria-controls="niv-2" aria-selected="false" tabindex="-1"><b class="sc-niv-n titre">2</b><span class="sc-niv-txt"><small>Niveau 2</small><strong class="titre">12 mots + passphrase</strong><em>Les 12 mots, plus un mot secret.</em><span class="sc-niv-pour">Autour de 30 000 €</span></span><i aria-hidden="true">→</i></button><button type="button" role="tab" id="niv-t3" aria-controls="niv-3" aria-selected="false" tabindex="-1"><b class="sc-niv-n titre">3</b><span class="sc-niv-txt"><small>Niveau 3</small><strong class="titre">Le multisig</strong><em>Plusieurs clés, à plusieurs endroits.</em><span class="sc-niv-pour">Plus de 50 000 €, l'héritage</span></span><i aria-hidden="true">→</i></button></div>
+      <div class="sc-niv-panneaux">
+        <div class="sc-niv-p" role="tabpanel" id="niv-0" aria-labelledby="niv-t0" tabindex="0">
+          <span class="num">Niveau 0 · Une plateforme</span>
+          <h3 class="titre">Quelqu'un garde tes clés pour toi.</h3>
+          <div class="sc-niv-illus">@ILLUS:niveau-0@</div>
+          <p>Comme une banque : si elle est piratée, bloque ton compte ou fait faillite, tes bitcoins partent avec.</p>
+          <span class="sc-niv-pc">Pour ce niveau</span>
+          <ol class="sc-niv-a"><li><span>01</span><b>Un gestionnaire de mots de passe</b><a href="@TUTO:computer-security/bitwarden@" rel="noopener"><small>Tuto</small> Bitwarden →</a></li><li><span>02</span><b>La double authentification (2FA)</b><a href="@TUTO:computer-security/security-key@" rel="noopener"><small>Tuto</small> Clé de sécurité →</a></li><li><span>03</span><b>Retirer vers ton portefeuille dès que possible</b><a href="#portefeuille"><small>Bloc</small> 02 ↑ →</a></li></ol>
+        </div>
+        <div class="sc-niv-p on" role="tabpanel" id="niv-1" aria-labelledby="niv-t1" tabindex="0">
+          <span class="num">Niveau 1 · Une clé, 12 mots</span>
+          <h3 class="titre">Tu gardes ta clé toi-même.</h3>
+          <div class="sc-niv-illus">@ILLUS:niveau-1@</div>
+          <p>Avec tes 12 mots, tu retrouves tout, même si l'appareil est perdu. Sans eux, tout est perdu.</p>
+          <span class="sc-niv-pc">Pour ce niveau</span>
+          <ol class="sc-niv-a"><li><span>01</span><b>Choisir un portefeuille matériel</b><a href="@TUTO:wallet/bitbox02@" rel="noopener"><small>Tuto</small> BitBox02 →</a></li><li><span>02</span><b>Écrire et ranger tes 12 mots</b><a href="@TUTO:wallet/backup-mnemonic@" rel="noopener"><small>Tuto</small> Sauvegarder sa phrase →</a></li><li><span>03</span><b>Vérifier que ta sauvegarde marche</b><a href="@TUTO:wallet/recovery-test@" rel="noopener"><small>Tuto</small> Test de récupération →</a></li></ol>
+        </div>
+        <div class="sc-niv-p" role="tabpanel" id="niv-2" aria-labelledby="niv-t2" tabindex="0">
+          <span class="num">Niveau 2 · 12 mots + passphrase</span>
+          <h3 class="titre">Un mot de plus, que toi seul connais.</h3>
+          <div class="sc-niv-illus">@ILLUS:niveau-2@</div>
+          <p>Un voleur qui trouve tes 12 mots ne trouve rien sans la passphrase. Toi non plus, si tu l'oublies.</p>
+          <span class="sc-niv-pc">Pour ce niveau</span>
+          <ol class="sc-niv-a"><li><span>01</span><b>Comprendre la passphrase</b><a href="@TUTO:wallet/passphrase@" rel="noopener"><small>Tuto</small> BIP-39 Passphrase →</a></li><li><span>02</span><b>Ranger la passphrase loin des 12 mots</b><small>Bonne pratique</small></li><li><span>03</span><b>Les options avancées de ton appareil</b><a href="@TUTO:wallet/coldcard-q-advanced@" rel="noopener"><small>Tuto</small> COLDCARD Q - Expert →</a></li></ol>
+        </div>
+        <div class="sc-niv-p" role="tabpanel" id="niv-3" aria-labelledby="niv-t3" tabindex="0">
+          <span class="num">Niveau 3 · Le multisig</span>
+          <h3 class="titre">Plusieurs clés, aucun point faible.</h3>
+          <div class="sc-niv-illus">@ILLUS:niveau-3@</div>
+          <p>Une clé perdue ou volée ne suffit pas : il en faut deux pour dépenser. Pour les gros montants et pour tes proches.</p>
+          <span class="sc-niv-pc">Pour ce niveau</span>
+          <ol class="sc-niv-a"><li><span>01</span><b>Monter ton multisig</b><a href="@TUTO:wallet/sparrow-multisig@" rel="noopener"><small>Tuto</small> Sparrow Wallet →</a></li><li><span>02</span><b>Prévoir l'accès pour tes proches</b><a href="@TUTO:wallet/liana@" rel="noopener"><small>Tuto</small> Liana →</a></li><li><span>03</span><b>Tester avant d'y mettre gros</b><a href="@TUTO:wallet/recovery-test@" rel="noopener"><small>Tuto</small> Test de récupération →</a></li></ol>
+        </div>
+        </div>
+    </div>
+  </div>
+</section>

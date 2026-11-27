@@ -1,0 +1,1613 @@
+{
+ "business": [
+  [
+   "BTC Map",
+   "Trouvez des endroits où dépenser vos sats",
+   "business/btc-map"
+  ],
+  [
+   "BTCPay Server",
+   "Accepter des paiements en BTC sans intermédiaire",
+   "business/btcpay-server"
+  ],
+  [
+   "BTCPay Server - USDT",
+   "Les étapes pour configurer le plugin USDT",
+   "business/btcpay-usdt-plugin"
+  ],
+  [
+   "BTCPay Server - Umbrel",
+   "Installation et utilisation de BTCPay Server sur Umbrel pour accepter Bitcoin et Lightning",
+   "business/btcpay-server-umbrel"
+  ],
+  [
+   "Bitfinex - Entreprise",
+   "Création et gestion d'un compte entreprise sur Bitfinex",
+   "business/bitfinex-pro"
+  ],
+  [
+   "Breez - POS",
+   "Encaissez facilement des paiements en bitcoins dans votre commerce avec Breez.",
+   "business/breez-pos"
+  ],
+  [
+   "Coinos",
+   "Une application web simple qui permet d’envoyer, de recevoir et d'accepter des paiements en bitcoins.",
+   "business/coinos"
+  ],
+  [
+   "Divly",
+   "Calculez et déclarez facilement vos impôts sur les crypto-monnaies avec Divly, en toute conformité fiscale.",
+   "business/divly"
+  ],
+  [
+   "Encourager les clients à payer avec Bitcoin",
+   "Un petit guide pour inciter les clients à dépenser leurs bitcoins dans votre magasin au lieu d'utiliser des mo",
+   "business/help-spend-btc"
+  ],
+  [
+   "Flash - POS",
+   "Acceptez les paiements en bitcoins dans votre boutique, directement depuis votre téléphone",
+   "business/pay-with-flash"
+  ],
+  [
+   "IbexPay",
+   "Acceptez des paiements en bitcoins et convertissez-les en devise locale.",
+   "business/ibexpay"
+  ],
+  [
+   "Kraken - Entreprise",
+   "Création et gestion d'un compte entreprise sur Kraken",
+   "business/kraken-pro"
+  ],
+  [
+   "LNbits",
+   "Plateforme de comptabilité marchande",
+   "business/lnbits"
+  ],
+  [
+   "LNbits Server",
+   "Installation et configuration d'un serveur LNbits auto-hébergé sur VPS Ubuntu avec Phoenixd ou sur Umbrel",
+   "business/lnbits-server"
+  ],
+  [
+   "Lightning Smoke Machine",
+   "Déclenchez une machine à fumée avec un paiement Lightning via ESP32.",
+   "business/lightning-smoke-machine"
+  ],
+  [
+   "Lipa for Business",
+   "Solution de paiement Bitcoin et Lightning pour les commerçants",
+   "business/lipa-business"
+  ],
+  [
+   "Open Node",
+   "Configurer Open Node pour votre entreprise en ligne",
+   "business/open-node"
+  ],
+  [
+   "Speed Wallet - POS",
+   "Intégrez facilement les paiements en bitcoins et en stablecoins dans votre commerce",
+   "business/speed-business"
+  ],
+  [
+   "Suivre Bitcoin en tant qu'entreprise",
+   "Apprenez à comptabiliser facilement et rapidement les paiements Bitcoin au sein d'une petite entreprise.",
+   "business/accounting-payments"
+  ],
+  [
+   "Swiss Bitcoin Pay",
+   "Comment accepter facilement des paiements en bitcoins ?",
+   "business/swiss-bitcoin-pay-2"
+  ],
+  [
+   "Tiankii",
+   "Suite d'outils Lightning pour commerçants et particuliers",
+   "business/tiankii"
+  ],
+  [
+   "Updating BTCPay Server",
+   "Apply a security update to your BTCPay Server instance and rotate the credentials that matter",
+   "business/btcpay-server-update"
+  ],
+  [
+   "Voltz",
+   "Le portefeuille Lightning tout en un pour votre commerce.",
+   "business/voltz"
+  ],
+  [
+   "Wallet of Satoshi - POS",
+   "Adoptez Bitcoin via Lightning Network dans votre commerce.",
+   "business/wallet-of-satoshi-pos"
+  ],
+  [
+   "be-BOP",
+   "Guide pratique pour monétiser votre activité avec be-BOP",
+   "business/be-bop"
+  ]
+ ],
+ "computer-security": [
+  [
+   "Aegis Authenticator",
+   "Comment utiliser Aegis Authenticator pour sécuriser ses comptes avec la double authentification ?",
+   "computer-security/aegis-authenticator"
+  ],
+  [
+   "Alias Vault",
+   "Outil puissant pour gérer les mots de passe, l'authentification à deux facteurs et les alias (avec serveur de ",
+   "computer-security/alias-vault"
+  ],
+  [
+   "Angry IP Scanner",
+   "Une façon simple de scanner son réseau",
+   "computer-security/angry-ip-scanner"
+  ],
+  [
+   "Arch Linux",
+   "Une distribution minimaliste et performante, conçue selon la philosophie KISS.",
+   "computer-security/arch-linux"
+  ],
+  [
+   "Aurora Store",
+   "Une alternative libre au Play Store pour télécharger des applications Android",
+   "computer-security/aurora-store"
+  ],
+  [
+   "Authy 2FA",
+   "Comment utiliser une application de 2FA ?",
+   "computer-security/authy"
+  ],
+  [
+   "Bitchat",
+   "Messagerie décentralisée, sans Internet, pour une communication libre",
+   "computer-security/bitchat"
+  ],
+  [
+   "Bitwarden",
+   "Comment mettre en place un gestionnaire de mots de passe ?",
+   "computer-security/bitwarden"
+  ],
+  [
+   "Cryptomator",
+   "Chiffrez vos fichiers dans le cloud",
+   "computer-security/cryptomator"
+  ],
+  [
+   "Debian",
+   "Une distribution Linux réputée pour sa stabilité, sa robustesse et sa grande compatibilité.",
+   "computer-security/debian"
+  ],
+  [
+   "Delta Chat",
+   "Guide pratique d'un outil de messagerie décentralisé",
+   "computer-security/delta-chat"
+  ],
+  [
+   "DietPi",
+   "Système d'exploitation léger optimisé pour les machines peu performantes. Avec une préférence pour l'auto-hébe",
+   "computer-security/dietpi"
+  ],
+  [
+   "Elementary OS",
+   "Le remplaçant idéal pour Windows et MacOS",
+   "computer-security/elementary-os"
+  ],
+  [
+   "Ente Auth",
+   "Un authentificateur 2FA open source et chiffré de bout en bout",
+   "computer-security/ente-auth"
+  ],
+  [
+   "F-Droid",
+   "Le catalogue d'applications libres et gratuites.",
+   "computer-security/f-droid"
+  ],
+  [
+   "Fedora",
+   "La distribution Linux qui vous fournit un espace de travail libre, complet et sécurisé.",
+   "computer-security/fedora"
+  ],
+  [
+   "Firefox",
+   "Comment configurer Firefox pour protéger sa vie privée ?",
+   "computer-security/firefox"
+  ],
+  [
+   "GnuPG",
+   "Comment vérifier l'intégrité et l'authenticité d'un logiciel ?",
+   "computer-security/integrity-authenticity"
+  ],
+  [
+   "GrapheneOS",
+   "Un système d’exploitation mobile axé sur la sécurité et la confidentialité basé sur Android",
+   "computer-security/grapheneos"
+  ],
+  [
+   "Graylog",
+   "Centralisez et analysez vos logs facilement",
+   "computer-security/graylog"
+  ],
+  [
+   "IVPN",
+   "Mettre en place son VPN payé en bitcoins",
+   "computer-security/ivpn"
+  ],
+  [
+   "Jami",
+   "Partagez librement, gratuitement et en toute confidentialité.",
+   "computer-security/jami"
+  ],
+  [
+   "Kali",
+   "Installer Kali Linux sur VirtualBox, en clé USB bootable, ou en dual boot, étape par étape.",
+   "computer-security/kali-linux"
+  ],
+  [
+   "KeePass",
+   "Comment mettre en place un gestionnaire de mots de passe local ?",
+   "computer-security/keepass"
+  ],
+  [
+   "Keet",
+   "Peer-to-peer chat",
+   "computer-security/keet"
+  ],
+  [
+   "LN VPN",
+   "Configurer LN VPN avec Lightning pour un VPN anonyme et à la carte",
+   "computer-security/ln-vpn"
+  ],
+  [
+   "LUKS",
+   "Chiffrer une clé USB avec LUKS et cryptsetup",
+   "computer-security/luks"
+  ],
+  [
+   "Ledger U2F & FIDO2",
+   "Renforcer sa sécurité en ligne avec Ledger",
+   "computer-security/ledger-fido-u2f"
+  ],
+  [
+   "LibreWolf",
+   "Comment utiliser le navigateur LibreWolf pour la confidentialité",
+   "computer-security/librewolf"
+  ],
+  [
+   "LineageOS",
+   "Système d'exploitation Android libre et dégooglisé pour smartphones",
+   "computer-security/lineageos"
+  ],
+  [
+   "Linux Mint",
+   "Configuration d'un ordinateur pour les transactions Bitcoin",
+   "computer-security/linux-mint"
+  ],
+  [
+   "Lynis",
+   "Réaliser un audit de sécurité d'une machine Linux avec Lynis",
+   "computer-security/lynis"
+  ],
+  [
+   "Manjaro",
+   "Rendre plus accessible la puissance d'Arch Linux",
+   "computer-security/manjaro"
+  ],
+  [
+   "Matrix",
+   "Guide pour comprendre, configurer et utiliser Matrix, la plateforme de communication sécurisée, ouverte et déc",
+   "computer-security/matrix"
+  ],
+  [
+   "Mozilla VPN",
+   "Protégez vos appareils et vos données de navigation Internet.",
+   "computer-security/mozilla-vpn"
+  ],
+  [
+   "Mullvad Browser",
+   "Comment utiliser le navigateur Mullvad Browser pour la confidentialité",
+   "computer-security/mullvad-browser"
+  ],
+  [
+   "Mullvad VPN",
+   "Mettre en place son VPN payé en bitcoins",
+   "computer-security/mullvad"
+  ],
+  [
+   "Nmap",
+   "Maîtrisez Nmap pour la cartographie réseau et le scan de vulnérabilités",
+   "computer-security/nmap"
+  ],
+  [
+   "Ntopng",
+   "Monitorer son réseau avec ntopng",
+   "computer-security/ntopng"
+  ],
+  [
+   "OPNsense",
+   "Comment installer et configurer un firewall OPNsense ?",
+   "computer-security/opnsense"
+  ],
+  [
+   "Olvid",
+   "La messagerie privée, pour tous",
+   "computer-security/olvid"
+  ],
+  [
+   "Orion Browser",
+   "Comment utiliser Orion Browser pour protéger sa vie privée sur Mac et iPhone ?",
+   "computer-security/orion-browser"
+  ],
+  [
+   "PearPass",
+   "Reprenez le contrôle de vos mots de passe grâce à un gestionnaire local, pair-à-pair et sans cloud",
+   "computer-security/pearpass"
+  ],
+  [
+   "Pears",
+   "Comment installer et utiliser des applications sur Pears ?",
+   "computer-security/pears"
+  ],
+  [
+   "Pi-Hole",
+   "Un bloqueur de pubs pour tout votre réseau",
+   "computer-security/pi-hole"
+  ],
+  [
+   "Picocrypt",
+   "Un outil open source pour chiffrer vos données",
+   "computer-security/picocrypt"
+  ],
+  [
+   "Pop!_OS",
+   "Guide pour l'installation de Pop!_OS, une distribution Linux",
+   "computer-security/pop-os"
+  ],
+  [
+   "Proton Authenticator",
+   "Comment utiliser Proton Authenticator pour sécuriser ses comptes avec la 2FA ?",
+   "computer-security/proton-authenticator"
+  ],
+  [
+   "Proton Drive",
+   "Mise en place de sauvegarde",
+   "computer-security/proton-drive"
+  ],
+  [
+   "Proton Mail",
+   "Mise en place d'une boîte mail sécurisée",
+   "computer-security/proton-mail"
+  ],
+  [
+   "PureOS",
+   "La distibution Linux qui vous donne le contrôle sur votre vie numérique.",
+   "computer-security/pureos"
+  ],
+  [
+   "Qubes",
+   "Un système d'exploitation raisonnablement sûr.",
+   "computer-security/qubes"
+  ],
+  [
+   "Raspberry Pi Zero",
+   "Comment construire un ordinateur minimal, isolé et peu coûteux en utilisant un Raspberry Pi Zero et un kit d’a",
+   "computer-security/raspberry-pi-zero"
+  ],
+  [
+   "SMS4Sats",
+   "Recevoir et envoyer des SMS anonymement en payant en Bitcoin Lightning",
+   "computer-security/sms4sats"
+  ],
+  [
+   "Seedkeeper - Gestionnaire de mots de passe",
+   "Comment sauvegarder vos mots de passe avec la carte à puce Seedkeeper ?",
+   "computer-security/seedkeeper-password"
+  ],
+  [
+   "Session",
+   "Envoyez des messages chiffrés, pas des métadonnées",
+   "computer-security/session"
+  ],
+  [
+   "Shelter",
+   "Utilisez le même téléphone pour le travail et pour la vie privée avec Shelter",
+   "computer-security/shelter"
+  ],
+  [
+   "Signal",
+   "Exprimez-vous librement",
+   "computer-security/signal"
+  ],
+  [
+   "Simple Login",
+   "Identité protégée par des alias",
+   "computer-security/simple-login"
+  ],
+  [
+   "SimpleX Chat",
+   "La première messagerie sans identifiant d'utilisateur",
+   "computer-security/simplex-chat"
+  ],
+  [
+   "Tails",
+   "Installer Tails sur une clé USB",
+   "computer-security/tails"
+  ],
+  [
+   "Tailscale",
+   "Tutoriel avancé sur Tailscale",
+   "computer-security/tailscale"
+  ],
+  [
+   "Telegram",
+   "Messages et bien plus encore, sur mobile et sur ordinateur",
+   "computer-security/telegram"
+  ],
+  [
+   "Threema",
+   "Messagerie instantanée sûre et anonyme",
+   "computer-security/threema"
+  ],
+  [
+   "Thunderbird",
+   "La messagerie sécurisée adaptée aux professionnels et aux particuliers",
+   "computer-security/thunderbird"
+  ],
+  [
+   "Tor Browser",
+   "Comment utiliser le navigateur Tor ?",
+   "computer-security/tor-browser"
+  ],
+  [
+   "Tox",
+   "Conversez sans intermédiaires sur le protocol decentralisé Tox",
+   "computer-security/tox"
+  ],
+  [
+   "Trezor U2F & FIDO2",
+   "Renforcer sa sécurité en ligne avec Trezor",
+   "computer-security/trezor-u2f-fido2"
+  ],
+  [
+   "Ubuntu",
+   "Guide complet pour installer et utiliser Ubuntu comme alternative à Windows",
+   "computer-security/ubuntu"
+  ],
+  [
+   "VeraCrypt",
+   "Comment chiffrer facilement un support de stockage ?",
+   "computer-security/veracrypt"
+  ],
+  [
+   "VirtualBox",
+   "Installer VirtualBox sur Windows 11 et créer sa première VM",
+   "computer-security/virtualbox"
+  ],
+  [
+   "White Noise",
+   "Une application de messagerie privée et décentralisée, basée sur les protocoles Nostr et MLS",
+   "computer-security/white-noise"
+  ],
+  [
+   "Whonix",
+   "Préservez votre vie privée et votre confidentialité.",
+   "computer-security/whonix"
+  ],
+  [
+   "Windows 11",
+   "Installation automatique de Microsoft Windows 11 via le fichier de configuration",
+   "computer-security/microsoft-windows"
+  ],
+  [
+   "WireGuard",
+   "Mise en place de WireGuard VPN sur Debian et Windows",
+   "computer-security/wireguard"
+  ],
+  [
+   "YubiKey 2FA",
+   "Comment utiliser une clé de sécurité physique ?",
+   "computer-security/security-key"
+  ],
+  [
+   "Zen Browser",
+   "Comment utiliser Zen Browser pour une navigation productive et confidentielle ?",
+   "computer-security/zen-browser"
+  ],
+  [
+   "Zorin OS",
+   "Guide complet pour installer et utiliser Zorin OS comme alternative moderne à Windows",
+   "computer-security/zorin-os"
+  ],
+  [
+   "pfSense",
+   "Installation de Pfsense",
+   "computer-security/pfsense"
+  ]
+ ],
+ "contribution": [
+  [
+   "Ajouter des outils pédagogiques",
+   "Comment ajouter des nouveaux supports éducatifs sur Plan ₿ Academy ?",
+   "contribution/add-bet"
+  ],
+  [
+   "Ajouter un livre sur Plan ₿ Academy",
+   "Comment ajouter un nouveau livre sur Plan ₿ Academy ?",
+   "contribution/add-book"
+  ],
+  [
+   "Ajouter un podcast sur Plan ₿ Academy",
+   "Comment ajouter un nouveau podcast sur Plan ₿ Academy ?",
+   "contribution/add-podcast"
+  ],
+  [
+   "Ajouter un projet",
+   "Comment proposer l'ajout d'un nouveau projet sur Plan ₿ Academy ?",
+   "contribution/add-builder"
+  ],
+  [
+   "Ajouter un replay de conférence",
+   "Comment ajouter le replay d'une conférence sur Plan ₿ Academy ?",
+   "contribution/add-conference-replay"
+  ],
+  [
+   "Ajouter un évènement sur Plan ₿ Academy",
+   "Comment proposer l'ajout d'un nouvel évènement sur Plan ₿ Academy ?",
+   "contribution/add-event"
+  ],
+  [
+   "Compte GitHub",
+   "Comment créer son propre compte sur GitHub ?",
+   "contribution/create-github-account"
+  ],
+  [
+   "Contribution - Tutoriel avec Git (avancé)",
+   "Guide pour utilisateurs avancés pour proposer un tutoriel sur Plan ₿ Academy avec Git",
+   "contribution/write-tutorials-git-expert"
+  ],
+  [
+   "Contribution - Tutoriel avec GitHub Desktop (intermédiaire)",
+   "Guide complet pour proposer un tutoriel sur Plan ₿ Academy avec GitHub Desktop",
+   "contribution/write-tutorials-github-desktop-intermediate"
+  ],
+  [
+   "Contribution - Tutoriel avec GitHub Web (débutant)",
+   "Guide complet pour proposer un tutoriel sur Plan ₿ Academy avec GitHub Web",
+   "contribution/write-tutorials-github-web-beginner"
+  ],
+  [
+   "Contribution - Tutoriels",
+   "Comment proposer un nouveau contenu sur Plan ₿ Academy ?",
+   "contribution/write-tutorials"
+  ],
+  [
+   "GitHub Desktop",
+   "Comment créer son environnement de travail local ?",
+   "contribution/github-desktop-work-environment"
+  ],
+  [
+   "Guide pour l'exécution locale de la plateforme Plan ₿ Academy",
+   "Comment faire fonctionner Plan ₿ Academy dans un environnement local pour tester ma contribution au contenu ou",
+   "contribution/local-deployment-of-pbn-platform"
+  ],
+  [
+   "Horodatage des diplômes de Plan ₿ Academy",
+   "Comprendre comment Plan ₿ Academy émet une preuve vérifiable pour vos certificats et diplômes",
+   "contribution/pbn-certificate-timestamping"
+  ],
+  [
+   "Lignes directrices pour la relecture",
+   "Quels sont les facteurs importants à prendre en compte lors de la relecture sur Plan ₿ Academy ?",
+   "contribution/proofreading-guidelines"
+  ],
+  [
+   "Plan ₿ Academy - Pears App",
+   "Comment installer et utiliser l'application Plan ₿ Academy sur Pears ?",
+   "contribution/pears-plan-b-academy"
+  ],
+  [
+   "Professeur Plan ₿ Academy",
+   "Comment ajouter ou modifier son profil de professeur sur Plan ₿ Academy ?",
+   "contribution/create-teacher-profile"
+  ],
+  [
+   "Relecture ou révision de contenu",
+   "Comment participer à la revue du contenu éducatif sur Plan ₿ Academy ?",
+   "contribution/proofreading-review-tutorial"
+  ],
+  [
+   "Weblate - Traduire les éléments statiques",
+   "Comment participer à la traduction des éléments statiques sur planb.academy ?",
+   "contribution/weblate-translate-front-end"
+  ],
+  [
+   "Weblate - ajouter une nouvelle langue",
+   "Comment ajouter une nouvelle langue sur Plan ₿ Academy ?",
+   "contribution/weblate-add-new-language"
+  ]
+ ],
+ "exchange": [
+  [
+   "Banxaas",
+   "Troquez des satoshis et des XOF partout au Sénégal",
+   "exchange/banxaas"
+  ],
+  [
+   "Bisq",
+   "Comment utiliser Bisq, une plateforme d'échange pair à pair",
+   "exchange/bisq"
+  ],
+  [
+   "Bisq 2",
+   "Guide complet pour utiliser Bisq 2 et échanger des bitcoins en P2P",
+   "exchange/bisq-v2"
+  ],
+  [
+   "Bisq Easy Mobile",
+   "Un protocole d'échange peer-to-peer pour les nouveaux utilisateurs de bitcoins - pas d'intermédiaires, pas de ",
+   "exchange/bisq-easy-mobile"
+  ],
+  [
+   "BitSpenda",
+   "Le moyen le plus rapide pour convertir du bitcoin en Mobile Money.",
+   "exchange/bitspenda"
+  ],
+  [
+   "BitcoinVN",
+   "Un guide rapide explique étape par étape comment utiliser BitcoinVN.io sans KYC, aucun compte n'est nécessaire",
+   "exchange/bitcoinvn"
+  ],
+  [
+   "BitcoinVoucherBot P2P",
+   "Comment acheter et vendre des Bitcoin P2P avec BitcoinVoucherBot",
+   "exchange/bitcoin-voucher-bot-p2p"
+  ],
+  [
+   "Bitfinex",
+   "Comment utiliser Bitfinex ?",
+   "exchange/bitfinex"
+  ],
+  [
+   "Bitika",
+   "Acheter du bitcoin via M-Pesa en trois étapes simples",
+   "exchange/bitika"
+  ],
+  [
+   "Bitrefill",
+   "Comment acheter des biens et des services en BTC avec Bitrefill ?",
+   "exchange/bitrefill"
+  ],
+  [
+   "Bitstack",
+   "Acheter et vendre des bitcoins sur l'application Bitstack",
+   "exchange/bitstack"
+  ],
+  [
+   "Bitstamp",
+   "Comment utiliser Bitstamp",
+   "exchange/bitstamp"
+  ],
+  [
+   "Bittr",
+   "Un guide simple, étape par étape, pour l'achat de Bitcoin en autodétention",
+   "exchange/bittr"
+  ],
+  [
+   "Boltz",
+   "Réalisez des swaps entre les différentes couches de Bitcoin tout en gardant le contrôle.",
+   "exchange/boltz"
+  ],
+  [
+   "Bull Bitcoin",
+   "Acheter et vendre des bitcoins sur Bull Bitcoin",
+   "exchange/bull-bitcoin-europe"
+  ],
+  [
+   "Coincards",
+   "Comment acheter des biens et des services en BTC avec Coincards ?",
+   "exchange/coincards"
+  ],
+  [
+   "Debifi",
+   "Obtenir un prêt sans garde de fonds garanti par Bitcoin.",
+   "exchange/debifi"
+  ],
+  [
+   "Ejara Crypto",
+   "Stockez, achetez et vendez des bitcoins à partir de 1000 frs CFA en Afrique francophone",
+   "exchange/ejara-crypto"
+  ],
+  [
+   "Flash",
+   "Acheter des bitcoins à partir de 100 francs CFA grâce à la puissance de Lightning.",
+   "exchange/flash"
+  ],
+  [
+   "Hodl Hodl",
+   "Guide étape par étape pour HODLHODL",
+   "exchange/hodlhodl"
+  ],
+  [
+   "KaleidoSwap",
+   "Guide avancé des échanges d'actifs RGB sur Lightning Network avec KaleidoSwap",
+   "exchange/kaleidoswap"
+  ],
+  [
+   "Kraken",
+   "Comment acheter et vendre des bitcoins sur Kraken ?",
+   "exchange/kraken"
+  ],
+  [
+   "LN Markets",
+   "Plateforme de trading Bitcoin sur le Lightning Network",
+   "exchange/ln-markets"
+  ],
+  [
+   "LNP2PBot",
+   "Guide complet pour utiliser LNP2PBot et échanger des bitcoins en P2P",
+   "exchange/lnp2pbot-v2"
+  ],
+  [
+   "Mostro",
+   "Plateforme d'échange Bitcoin P2P sans KYC via Lightning et Nostr",
+   "exchange/mostro"
+  ],
+  [
+   "Paymium",
+   "Mettre en place son compte Paymium",
+   "exchange/paymium"
+  ],
+  [
+   "Peach",
+   "Guide complet pour utiliser Peach et échanger des bitcoins en P2P",
+   "exchange/peach"
+  ],
+  [
+   "Relai",
+   "Un tutoriel simple sur l'utilisation de Relai pour votre voyage en Bitcoin !",
+   "exchange/relai-v2"
+  ],
+  [
+   "Robosats",
+   "Comment utiliser Robosats",
+   "exchange/robosats"
+  ],
+  [
+   "StackinSat",
+   "Comment utiliser Stackinsat",
+   "exchange/stackinsat"
+  ],
+  [
+   "SwapMarket",
+   "Agrégateur de services de swaps Bitcoin et Lightning",
+   "exchange/swap-market"
+  ],
+  [
+   "Tando",
+   "Dépensez aisément du bitcoin partout au Kenya.",
+   "exchange/tando"
+  ],
+  [
+   "The Bitcoin Company",
+   "Comment acheter des biens et des services en BTC avec The Bitcoin Company ?",
+   "exchange/thebitcoincompany"
+  ],
+  [
+   "Vexl",
+   "Achetez et vendez des BTC comme cela était prévu à l'origine, en P2P",
+   "exchange/vexl"
+  ],
+  [
+   "Zeus Swap",
+   "Service d'échange non-custodial entre bitcoins on-chain et Lightning Network",
+   "exchange/zeus-swap"
+  ]
+ ],
+ "mining": [
+  [
+   "Attakaï",
+   "Transformation d'un S9 en chauffage maison",
+   "mining/attakai"
+  ],
+  [
+   "Bitaxe",
+   "Comment paramétrer un BitAxe ?",
+   "mining/bitaxe"
+  ],
+  [
+   "Braiins Mini Miner",
+   "Rendre le minage facile depuis chez soi.",
+   "mining/braiins-mini-miner"
+  ],
+  [
+   "Braiins Pool",
+   "Présentation de Braiins Pool",
+   "mining/braiins-pool"
+  ],
+  [
+   "Canaan Avalon Mini 3",
+   "Configurer son ASIC Avalon pour solominer ou miner en pool",
+   "mining/canaan-avalon-mini"
+  ],
+  [
+   "Canaan Avalon Nano 3S",
+   "Configurer son ASIC Avalon pour solominer ou miner en pool",
+   "mining/canaan-avalon-nano"
+  ],
+  [
+   "F2Pool",
+   "Réduisez la variance de vos revenus de minage grâce à f2pool",
+   "mining/f2pool"
+  ],
+  [
+   "NerdAxe Gamma",
+   "Guide de configuration du NerdAxe Gamma",
+   "mining/nerdaxe-gamma"
+  ],
+  [
+   "NerdQaxe",
+   "Comment miner avec le NerdQaxe ?",
+   "mining/nerdqaxe"
+  ],
+  [
+   "Nerdminer",
+   "Commencez à miner du bitcoin avec une chance de gagner proche de 0",
+   "mining/nerdminer"
+  ],
+  [
+   "Ocean Mining",
+   "Présentation de Ocean Mining",
+   "mining/ocean-pool"
+  ],
+  [
+   "Public Pool",
+   "Introdcution à Public Pool",
+   "mining/public-pool"
+  ]
+ ],
+ "node": [
+  [
+   "1ML",
+   "Apprendre à utiliser l’explorateur 1ML pour comprendre et analyser le réseau Lightning de Bitcoin.",
+   "node/1ml"
+  ],
+  [
+   "Alby Hub",
+   "Comment lancer facilement son propre nœud Lightning ?",
+   "node/alby-hub"
+  ],
+  [
+   "Amboss",
+   "Explorez et analysez le Lightning Network",
+   "node/amboss"
+  ],
+  [
+   "Bitcoin Core (Linux)",
+   "Exécutez votre propre nœud avec Bitcoin core sous Linux",
+   "node/bitcoin-core-linux"
+  ],
+  [
+   "Bitcoin Core (macOS & Windows)",
+   "Installer Bitcoin Core sur Mac ou Windows",
+   "node/bitcoin-core-mac-windows"
+  ],
+  [
+   "Bitcoin Knots",
+   "Comment lancer un nœud avec le client alternatif Bitcoin Knots ?",
+   "node/bitcoin-knots"
+  ],
+  [
+   "Dojo",
+   "Un nœud Bitcoin open-source orienté confidentialité et autonomie",
+   "node/dojo"
+  ],
+  [
+   "Lightning App",
+   "Tutoriel pour développer votre première application Lightning (LAPP)",
+   "node/lapp"
+  ],
+  [
+   "Lightning Network Daemon (Linux)",
+   "Installer et faire tourner Lightning Network Daemon sur Linux",
+   "node/lightning-network-daemon-linux"
+  ],
+  [
+   "Lightning Network+",
+   "Obtenez de la liquidité entrante gratuitement grâce aux ouverture coopératives sur votre nœud Lightning",
+   "node/ln-plus"
+  ],
+  [
+   "Lightning Watchtower",
+   "Comprendre et utiliser une Watchtower sur son nœud Lightning",
+   "node/watch-tower"
+  ],
+  [
+   "My Node",
+   "Configurez votre nœud Bitcoin MyNode",
+   "node/mynode"
+  ],
+  [
+   "Nakamochi",
+   "Exécution de nœud simplifiée - Comment configurer et utiliser le nœud Nakamochi Bitcoin et Lightning.",
+   "node/nakamochi"
+  ],
+  [
+   "Neutrino",
+   "Guide d'installation du LND Neutrino",
+   "node/neutrino"
+  ],
+  [
+   "Nostr",
+   "Découvre et commence a utiliser Nostr",
+   "node/nostr"
+  ],
+  [
+   "Phoenixd",
+   "Déployez votre propre nœud Lightning minimaliste avec Phoenixd",
+   "node/phoenixd"
+  ],
+  [
+   "RGB",
+   "Introduction et création d'actifs sur RGB",
+   "node/rgb"
+  ],
+  [
+   "RGB CLI",
+   "Comment créer et échanger des contrats intelligents sur RGB ?",
+   "node/rgb-cli"
+  ],
+  [
+   "RGB Lightning Node",
+   "Comment lancer un nœud Lightning compatible RGB avec RLN ?",
+   "node/rln"
+  ],
+  [
+   "RaspiBlitz",
+   "Guide pour configurer votre RaspiBlitz",
+   "node/raspiblitz"
+  ],
+  [
+   "Ride The Lightning (RTL)",
+   "Utiliser Ride The Lightning (RTL) pour gérer son nœud Lightning",
+   "node/ride-the-lightning"
+  ],
+  [
+   "RoninDojo",
+   "Installer et utiliser son nœud Bitcoin RoninDojo.",
+   "node/ronin-dojo"
+  ],
+  [
+   "RoninDojo v2",
+   "Installer son nœud Bitcoin RoninDojo v2 sur un Raspberry Pi",
+   "node/ronin-dojo-v2"
+  ],
+  [
+   "Start9",
+   "Tutoriel sur la mise en place d'un serveur privé Start9",
+   "node/start9"
+  ],
+  [
+   "ThunderHub",
+   "Interface web de gestion d'un nœud Lightning LND",
+   "node/thunderhub"
+  ],
+  [
+   "Umbrel",
+   "Découvrez et installez Umbrel - Votre noeud bitcoin et votre serveur domestique",
+   "node/umbrel"
+  ],
+  [
+   "Umbrel LND",
+   "Tutoriel avancé sur l'installation et la configuration de Lightning Network Daemon (LND) sur Umbrel",
+   "node/umbrel-lnd"
+  ],
+  [
+   "Umbrel Nostr",
+   "Configurer et utiliser les applications Nostr sur Umbrel",
+   "node/umbrel-nostr"
+  ]
+ ],
+ "privacy": [
+  [
+   "Ashigaru - Ricochet",
+   "Comprendre et utiliser les transactions Ricochet",
+   "privacy/ashigaru-ricochet"
+  ],
+  [
+   "Ashigaru - Stonewall",
+   "Comprendre et utiliser les transactions Stonewall sur Ashigaru",
+   "privacy/ashigaru-stonewall"
+  ],
+  [
+   "Ashigaru - Stonewall x2",
+   "Comprendre et utiliser les transactions Stonewall x2 sur Ashigaru",
+   "privacy/ashigaru-stonewall-x2"
+  ],
+  [
+   "Ashigaru - Stowaway",
+   "Comment faire une transaction Payjoin sur Ashigaru ?",
+   "privacy/ashigaru-stowaway"
+  ],
+  [
+   "Ashigaru - Whirlpool Coinjoin",
+   "Comment faire des coinjoins sur l'application Ashigaru ?",
+   "privacy/ashigaru-whirlpool"
+  ],
+  [
+   "Ashigaru Terminal",
+   "Utiliser Ashigaru sur desktop pour faire des coinjoins",
+   "privacy/ashigaru-terminal"
+  ],
+  [
+   "BIP47 - PayNym",
+   "Utiliser un code de paiement réutilisable sur Ashigaru",
+   "privacy/paynym-bip47"
+  ],
+  [
+   "Bitfeed",
+   "Explorez la chaine principale du protocole Bitcoin.",
+   "privacy/bitfeed"
+  ],
+  [
+   "Blockstream Explorer",
+   "Explorez la couche principale de Bitcoin et le Liquid Network",
+   "privacy/blockstream-explorer"
+  ],
+  [
+   "Coin Control",
+   "Initiez-vous au Coin Control, un outil clé pour protéger votre vie privée sur Bitcoin",
+   "privacy/coin-control"
+  ],
+  [
+   "Coordinateur Coinjoin - WabiSabi",
+   "Comment mettre en place et faire fonctionner un coordinateur de coinjoin en suivant le protocole WabiSabi (uti",
+   "privacy/coinjoin-coordinator"
+  ],
+  [
+   "JoinMarket",
+   "Guide et tutoriel sur l'utilisation de JoinMarket pour faire du CoinJoin sur du Bitcoin via la ligne de comman",
+   "privacy/joinmarket"
+  ],
+  [
+   "Joinstr",
+   "CoinJoins décentralisés via le réseau Nostr pour une confidentialité Bitcoin souveraine",
+   "privacy/joinstr"
+  ],
+  [
+   "Labelling UTXO",
+   "Comment bien étiqueter ses UTXO ?",
+   "privacy/utxo-labelling"
+  ],
+  [
+   "Mempool",
+   "Explorez l'ensemble de l'écosystème Bitcoin.",
+   "privacy/mempool-space"
+  ],
+  [
+   "Payjoin",
+   "Qu'est-ce qu'un Payjoin sur Bitcoin ?",
+   "privacy/payjoin"
+  ],
+  [
+   "Remix - Whirlpool",
+   "Combien faut-il faire de remix sur Whirlpool ?",
+   "privacy/remix-whirlpool"
+  ],
+  [
+   "Sparrow Wallet - Stonewall",
+   "Comprendre et utiliser les transactions Stonewall sur Sparrow",
+   "privacy/sparrow-stonewall"
+  ]
+ ],
+ "wallet": [
+  [
+   "Alby",
+   "Extension de navigateur pour Bitcoin et Lightning Network",
+   "wallet/alby"
+  ],
+  [
+   "Alby Go",
+   "Guide for Alby Go mobile app",
+   "wallet/alby-go"
+  ],
+  [
+   "Aqua",
+   "Bitcoin, Lightning et Liquid en un seul wallet",
+   "wallet/aqua"
+  ],
+  [
+   "ArkadeOS",
+   "Guide complet sur le portefeuille Arkade et le protocole Ark",
+   "wallet/arkadeos"
+  ],
+  [
+   "Ashigaru",
+   "Le fork de Samourai Wallet pour sécuriser, gérer et mixer vos bitcoins",
+   "wallet/ashigaru"
+  ],
+  [
+   "BIP-39 Passphrase",
+   "Comprendre le fonctionnement d'une passphrase",
+   "wallet/passphrase"
+  ],
+  [
+   "BIP-39 Passphrase Ledger",
+   "Comment ajouter une passphrase sur son portefeuille Ledger ?",
+   "wallet/passphrase-ledger"
+  ],
+  [
+   "BIP-39 Passphrase SeedSigner",
+   "Comment ajouter une passphrase sur son portefeuille SeedSigner ?",
+   "wallet/seedsigner-passphrase"
+  ],
+  [
+   "BIP-39 Passphrase Trezor",
+   "Comment ajouter une passphrase sur son portefeuille Trezor ?",
+   "wallet/trezor-passphrase"
+  ],
+  [
+   "BIP-85",
+   "Comment utiliser le BIP-85 pour générer plusieurs seedphrases à partir d'une seed principale ?",
+   "wallet/bip-85"
+  ],
+  [
+   "BULL Wallet",
+   "Découvrez comment utiliser BULL Wallet",
+   "wallet/bull-bitcoin"
+  ],
+  [
+   "Bacca",
+   "Configurer un Ledger sans le logiciel Ledger Live",
+   "wallet/bacca"
+  ],
+  [
+   "BitBanana",
+   "Gestionnaire mobile pour votre nœud Lightning",
+   "wallet/bitbanana"
+  ],
+  [
+   "BitBox02",
+   "Configuration et utilisation d'un BitBox02",
+   "wallet/bitbox02"
+  ],
+  [
+   "Bitcoin Keeper",
+   "Portefeuille mobile Bitcoin orienté sécurité et multisig",
+   "wallet/bitcoin-keeper"
+  ],
+  [
+   "Bitcoin Keeper - Plan d’héritage",
+   "Planifier la transmission de ses bitcoins avec Bitcoin Keeper",
+   "wallet/bitcoin-keeper-inheritance"
+  ],
+  [
+   "Bitkey",
+   "Le hardware wallet seedless",
+   "wallet/bitkey"
+  ],
+  [
+   "Bitkit Wallet",
+   "Établissez votre On-Chain autodétenue et votre Wallet foudroyante",
+   "wallet/bitkit"
+  ],
+  [
+   "Blink",
+   "Complete Blink Wallet Tutorial - Send, Receive, and Use Bitcoin with Ease",
+   "wallet/blink"
+  ],
+  [
+   "Blitz Wallet",
+   "Le portefeuille Bitcoin le plus simple.",
+   "wallet/blitz-wallet"
+  ],
+  [
+   "Blixt Wallet",
+   "Comment commencer à utiliser un puissant nœud LN sur votre mobile ?",
+   "wallet/blixt"
+  ],
+  [
+   "Blockstream App - Desktop",
+   "Comment utiliser son hardware wallet avec Blockstream App sur ordinateur ?",
+   "wallet/blockstream-app-desktop"
+  ],
+  [
+   "Blockstream App - Liquid",
+   "Comment configurer Blockstream App et utiliser le réseau Liquid",
+   "wallet/blockstream-app-liquid"
+  ],
+  [
+   "Blockstream App - Onchain",
+   "Configurer Blockstream App sur mobile et gérer les transactions onchain",
+   "wallet/blockstream-app-onchain"
+  ],
+  [
+   "Blockstream App - Watch-Only",
+   "Comment configurer un watch-only wallet sur Blockstream App ?",
+   "wallet/blockstream-app-watch-only"
+  ],
+  [
+   "Blockstream Green - 2FA",
+   "Configuration d'un multisig 2/2 sur Green Wallet",
+   "wallet/blockstream-green-2FA"
+  ],
+  [
+   "Blue Wallet",
+   "Portefeuille Bitcoin Radicalement Simple et Puissant",
+   "wallet/blue-wallet"
+  ],
+  [
+   "Breez",
+   "Le portefeuille Lightning qui vous donne le contrôle sur tout.",
+   "wallet/breez"
+  ],
+  [
+   "COLDCARD - Co-Sign",
+   "Découvrir la fonctionnalité Co-Sign et l’utiliser sur votre COLDCARD",
+   "wallet/coldcard-co-sign"
+  ],
+  [
+   "COLDCARD Mk4",
+   "Guide d'installation et d'utilisation d'un COLDCARD Mk4 avec un Sparrow Wallet",
+   "wallet/coldcard-mk4"
+  ],
+  [
+   "COLDCARD Q",
+   "Configurer et utiliser une COLDCARD Q",
+   "wallet/coldcard-q"
+  ],
+  [
+   "COLDCARD Q - Expert",
+   "Utiliser les options avancées de la COLDCARD Q",
+   "wallet/coldcard-q-advanced"
+  ],
+  [
+   "COLDCARD Q - Key Teleport",
+   "Qu'est-ce que la fonctionnalité Key Teleport et comment l'utiliser ?",
+   "wallet/coldcard-q-key-teleport"
+  ],
+  [
+   "Cake Wallet",
+   "Tutoriel sur le Cake Wallet et les paiements silencieux",
+   "wallet/cake-wallet"
+  ],
+  [
+   "Cashu.me",
+   "Guide Cashu.me pour l'utilisation d'ecash",
+   "wallet/cashu-me"
+  ],
+  [
+   "Coin Wallet",
+   "Tutoriel sur le Coin Wallet et les moyens d'améliorer la protection de la vie privée et la sécurité",
+   "wallet/coin-wallet"
+  ],
+  [
+   "Coldcard Seed Vulnerability",
+   "How to react to the July 2026 Coldcard seed vulnerability and safely migrate your bitcoins to a secure wallet",
+   "wallet/coldcard-seed-vulnerability"
+  ],
+  [
+   "Dana Wallet",
+   "Portefeuille minimaliste dédié aux Silent Payments (BIP-352)",
+   "wallet/dana-wallet"
+  ],
+  [
+   "Electrum",
+   "Guide complet Electrum, du débutant à l’expert",
+   "wallet/electrum"
+  ],
+  [
+   "Electrum Airgap",
+   "Un premier pas vers la sécurité, un cold wallet avec Electrum",
+   "wallet/electrum-airgap"
+  ],
+  [
+   "Electrum OP_RETURN",
+   "Inscrire un message sur la blockchain Bitcoin avec Electrum",
+   "wallet/electrum-opreturn"
+  ],
+  [
+   "Envoy",
+   "Configurer et utiliser un Passport avec l'application Envoy",
+   "wallet/envoy"
+  ],
+  [
+   "Fedi",
+   "Votre super portefeuille Bitcoin alimenté par les communautés",
+   "wallet/fedi"
+  ],
+  [
+   "Frostsnap",
+   "Un système de sécurisation multisignature avancé qui utilise le protocole FROST",
+   "wallet/frostsnap"
+  ],
+  [
+   "Ginger Wallet",
+   "Un logiciel de portefeuille Bitcoin open source et en self-custody, fork de Wasabi Wallet, qui intègre les Coi",
+   "wallet/ginger-wallet"
+  ],
+  [
+   "Heritage",
+   "Un portefeuille Bitcoin avec mécanisme d'héritage intégré via scripts Taproot",
+   "wallet/heritage"
+  ],
+  [
+   "Jade",
+   "Comment configurer votre appareil JADE",
+   "wallet/jade"
+  ],
+  [
+   "Jade - Electrum",
+   "Comment utiliser votre Jade ou Jade Plus avec Electrum (bureau)",
+   "wallet/jade-electrum"
+  ],
+  [
+   "Jade DIY",
+   "Transformez une carte de développement de 15 $ en un matériel Bitcoin wallet entièrement fonctionnel",
+   "wallet/jade-diy-lilygo"
+  ],
+  [
+   "Jade Plus - Green",
+   "Configurer facilement le Jade Plus avec Green",
+   "wallet/jade-plus-green"
+  ],
+  [
+   "Jade Plus - Sparrow",
+   "Configuration avancée du Jade Plus avec Sparrow Wallet",
+   "wallet/jade-plus-sparrow"
+  ],
+  [
+   "Krux",
+   "installer le dispositif de signature matérielle Krux DIY Bitcoin, flasher son firmware, et l'utiliser pour les",
+   "wallet/krux"
+  ],
+  [
+   "Ledger Flex",
+   "Configuration et utilisation de la Ledger Flex",
+   "wallet/ledger-flex"
+  ],
+  [
+   "Ledger Nano S Plus",
+   "Configuration et utilisation du Ledger Nano S Plus",
+   "wallet/ledger-nano-s-plus"
+  ],
+  [
+   "Liana",
+   "Configurer et utiliser un portefeuille sur Liana",
+   "wallet/liana"
+  ],
+  [
+   "Lipa",
+   "Configuration et utilisation du wallet mobile lightning Lipa",
+   "wallet/lipa"
+  ],
+  [
+   "Macadamia Wallet",
+   "Portefeuille mobile Cashu pour paiements en BTC anonymes et instantanés",
+   "wallet/macadamia"
+  ],
+  [
+   "Machankura",
+   "Utilisez bitcoin sur n'importe quel téléphone, sans Internet.",
+   "wallet/machankura-wallet"
+  ],
+  [
+   "Minibits Wallet",
+   "Guide pour Minibits Wallet",
+   "wallet/minibits-wallet"
+  ],
+  [
+   "Misty Breez",
+   "Le portefeuille Lightning sans nœud.",
+   "wallet/misty-breez"
+  ],
+  [
+   "Muun",
+   "Mise en place de votre portefeuille Muun",
+   "wallet/muun"
+  ],
+  [
+   "Nunchuk",
+   "Portefeuille mobile adapté à tous",
+   "wallet/nunchuk"
+  ],
+  [
+   "OPENDIME",
+   "Mettre en place et utiliser un OPENDIME pour transmettre des bitcoins physiquement",
+   "wallet/opendime"
+  ],
+  [
+   "Passport Core",
+   "Configurer et utiliser le hardware wallet Passport en mode manuel",
+   "wallet/passport"
+  ],
+  [
+   "Phoenix",
+   "Installer et utiliser Phoenix Wallet",
+   "wallet/phoenix"
+  ],
+  [
+   "Phrase mnémonique - Lancé de dés",
+   "Comment générer soi-même sa phrase de récupération avec des dés ?",
+   "wallet/generate-mnemonic-phrase"
+  ],
+  [
+   "Plan d'héritage Bitcoin",
+   "Comment organiser la transmission de ses bitcoins à ses proches",
+   "wallet/inheritance-plan"
+  ],
+  [
+   "Portal",
+   "Configurer et utiliser le hardware wallet Portal de TwentyTwo-Devices",
+   "wallet/portal"
+  ],
+  [
+   "Proton Wallet",
+   "Installer et utiliser le portefeuille Bitcoin de Proton",
+   "wallet/proton-wallet"
+  ],
+  [
+   "Rumble Wallet",
+   "Rejoignez les créateurs qui défendent la liberté d’expression grâce à la liberté financière.",
+   "wallet/rumble-wallet"
+  ],
+  [
+   "SAFU Ninja",
+   "Sauvegarder sa seed avec la méthode SAFU Ninja",
+   "wallet/ninja-safu"
+  ],
+  [
+   "Samourai Wallet - Recover",
+   "Comment récupérer des bitcoins bloqués sur Samourai ?",
+   "wallet/samourai-recover"
+  ],
+  [
+   "Satochip",
+   "Configuration et utilisation d'une carte à puce Satochip",
+   "wallet/satochip"
+  ],
+  [
+   "Satochip x SeedSigner",
+   "Comment utiliser un Satochip avec son SeedSigner ?",
+   "wallet/seedsigner-satochip"
+  ],
+  [
+   "Satodime",
+   "Découvrez comment utiliser le Satodime avec l'application mobile",
+   "wallet/satodime"
+  ],
+  [
+   "Sats.mobi",
+   "Un gardien accessible par télégramme Wallet",
+   "wallet/satsmobi"
+  ],
+  [
+   "Satscard",
+   "Configuration et utilisation d'une Satscard avec Nunchuk",
+   "wallet/satscard"
+  ],
+  [
+   "Sauvegarder sa phrase mnémonique",
+   "Découvrir les bonnes pratiques pour sauvegarder son portefeuille Bitcoin",
+   "wallet/backup-mnemonic"
+  ],
+  [
+   "SeedSigner",
+   "Un hardware wallet DIY, stateless, abordable et entièrement air-gapped",
+   "wallet/seedsigner"
+  ],
+  [
+   "Seedkeeper",
+   "Comment sauvegarder votre wallet Bitcoin avec la carte à puce Seedkeeper ?",
+   "wallet/seedkeeper"
+  ],
+  [
+   "Seedkeeper x SeedSigner",
+   "Comment utiliser un Seedkeeper avec son SeedSigner ?",
+   "wallet/seedkeeper-seedsigner"
+  ],
+  [
+   "Sentinel",
+   "Qu'est-ce qu'un wallet Watch-Only et comment l'utiliser ?",
+   "wallet/sentinel"
+  ],
+  [
+   "Silentium",
+   "Portefeuille web progressif avec support des Silent Payments (BIP-352)",
+   "wallet/silentium"
+  ],
+  [
+   "Slipstream",
+   "Envoyer une transaction signée directement à un mineur avec Slipstream, sans la diffuser sur le réseau Bitcoin",
+   "wallet/slipstream"
+  ],
+  [
+   "Sparrow Wallet",
+   "Installer, configurer et utiliser Sparrow Wallet",
+   "wallet/sparrow"
+  ],
+  [
+   "Sparrow Wallet - Multisig",
+   "Créer un portefeuille multisignature sur Sparrow",
+   "wallet/sparrow-multisig"
+  ],
+  [
+   "Specter DIY",
+   "Guide d'installation pour Specter DIY",
+   "wallet/specter-diy"
+  ],
+  [
+   "Specter Desktop",
+   "Gérez vos portefeuilles Bitcoin multisignatures en toute souveraineté avec votre propre nœud",
+   "wallet/specter-desktop"
+  ],
+  [
+   "Speed Wallet",
+   "Payez et échangez en bitcoins et en USDT instantanément",
+   "wallet/speed-wallet"
+  ],
+  [
+   "StashPay",
+   "Le portefeuille Bitcoin minimaliste pour tous",
+   "wallet/stashpay"
+  ],
+  [
+   "Tapsigner",
+   "Configuration et utilisation d'un Tapsigner avec Nunchuk",
+   "wallet/tapsigner"
+  ],
+  [
+   "Test de récupération",
+   "Comment tester vos sauvegardes pour ne pas perdre vos bitcoins ?",
+   "wallet/recovery-test"
+  ],
+  [
+   "Trezor Model One",
+   "Configurer et utiliser le hardware wallet Model One",
+   "wallet/trezor-model-one"
+  ],
+  [
+   "Trezor Safe 3",
+   "Configurer et utiliser le hardware wallet Safe 3",
+   "wallet/trezor-safe-3"
+  ],
+  [
+   "Trezor Safe 5",
+   "Configurer et utiliser le hardware wallet Safe 5",
+   "wallet/trezor-safe-5"
+  ],
+  [
+   "Trezor Shamir Backup",
+   "Les phrases mnémoniques Single-share et Multi-share sur Trezor",
+   "wallet/trezor-shamir-backup"
+  ],
+  [
+   "Valet Bitcoin",
+   "Valet met dans votre poche le nœud Lightning non gardien",
+   "wallet/valet"
+  ],
+  [
+   "Wallet of Satoshi",
+   "Le Wallet le plus simple pour démarrer",
+   "wallet/wallet-of-satoshi"
+  ],
+  [
+   "Wallet of Satoshi - Self-Custody",
+   "Découvrez comment configurer le mode self-custody d'un portefeuille Wallet of Satoshi",
+   "wallet/wallet-of-satoshi-self-custodial"
+  ],
+  [
+   "Wasabi Wallet",
+   "apprenez comment retrouver votre vie privée",
+   "wallet/wasabi"
+  ],
+  [
+   "Zeus Embedded",
+   "Savoir utiliser le portefeuille Lightning Zeus Embedded",
+   "wallet/zeus-embedded"
+  ],
+  [
+   "Zeus Embedded - Avancé",
+   "Portefeuille Lightning multi-nœuds en auto-garde",
+   "wallet/zeus-embedded-advanced"
+  ]
+ ]
+}

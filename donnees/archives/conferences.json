@@ -1,0 +1,141 @@
+{
+ "source": "rogzy.org, content/talks.json (relevé le 27/11/2026, Rogzy : « toutes les conférences ou prestations externes »)",
+ "talks": [
+  {
+   "date": "2026-01",
+   "title": "La Educación del Futuro: Programas de Bitcoin en Universidades",
+   "where": "Plan ₿ Forum, San Salvador",
+   "url": "https://youtu.be/SgwEc94ivt8",
+   "kind": "talk",
+   "lang": "ES"
+  },
+  {
+   "date": "2026-01",
+   "title": "The Biggest Barrier to Bitcoin Adoption",
+   "where": "Trezor studio panel",
+   "url": "https://youtu.be/JTrNJRxLAvE",
+   "kind": "panel",
+   "lang": "EN"
+  },
+  {
+   "date": "2025-06",
+   "title": "The Importance of Geolocalized Educational Programs",
+   "where": "BTC Prague, Prague",
+   "url": "https://youtu.be/PqZ5FNaPgI0",
+   "kind": "talk",
+   "lang": "EN"
+  },
+  {
+   "date": "2025-04",
+   "title": "Three Ingredient Recipe: Open Source, Educate, Orange Pill",
+   "where": "Plan ₿ Forum",
+   "url": "https://youtu.be/KjoIiCi3AqE",
+   "kind": "panel",
+   "lang": "EN"
+  },
+  {
+   "date": "2025-01",
+   "title": "Plan ₿'s global education mission",
+   "where": "Plan ₿ Forum, San Salvador",
+   "url": "https://youtu.be/DM5rdSEKrqs",
+   "kind": "talk",
+   "lang": "EN"
+  },
+  {
+   "date": "2024-10",
+   "title": "Update on the Plan ₿ Network: one year later!",
+   "where": "Plan ₿ Forum, Lugano",
+   "url": "https://youtu.be/Q97OKMWa7XU",
+   "kind": "talk",
+   "lang": "EN"
+  },
+  {
+   "date": "2024-06",
+   "title": "How to Do Bitcoin Onboarding?",
+   "where": "BTC Prague, Prague",
+   "url": "https://youtu.be/SjU3ZXBKlbg",
+   "kind": "panel",
+   "lang": "EN"
+  },
+  {
+   "date": "2024-06",
+   "title": "Plan B Network News",
+   "where": "BTC Prague, Prague",
+   "url": "https://youtu.be/9cNxKwaSkA0",
+   "kind": "talk",
+   "lang": "EN"
+  },
+  {
+   "date": "2024-03",
+   "title": "Unschooling: fostering independent learners",
+   "where": "Bitcoin Atlantis, Madeira",
+   "url": "https://youtu.be/EiH2AbqM-IA",
+   "kind": "panel",
+   "lang": "EN"
+  },
+  {
+   "date": "2023-11",
+   "title": "1 LN node, 1 ATM, 1 school in El Salvador",
+   "where": "Adopting Bitcoin, San Salvador",
+   "url": "https://youtu.be/K-IRlNoelbc",
+   "kind": "talk",
+   "lang": "EN"
+  },
+  {
+   "date": "2023-10",
+   "title": "Bitcoin Education",
+   "where": "Plan ₿ Forum, Lugano",
+   "url": "https://youtu.be/UgFrj-dWaq0",
+   "kind": "panel",
+   "lang": "EN"
+  },
+  {
+   "date": "2023-08",
+   "title": "Quelle est la meilleure méthode pour enseigner Bitcoin ?",
+   "where": "Surfin' Bitcoin, Biarritz",
+   "url": "https://youtu.be/6ATOEeAHfhE",
+   "kind": "panel",
+   "lang": "FR"
+  },
+  {
+   "date": "2023-06",
+   "title": "Behind The Language Barriers",
+   "where": "BTC Prague, Prague",
+   "url": "https://youtu.be/8SfjxWrb4Ec",
+   "kind": "panel",
+   "lang": "EN"
+  },
+  {
+   "date": "2022-11",
+   "title": "The bitcoin educational layer",
+   "where": "Adopting Bitcoin, San Salvador",
+   "url": "https://youtu.be/MyX6vUC7kls",
+   "kind": "talk",
+   "lang": "EN"
+  },
+  {
+   "date": "2022-08",
+   "title": "Le piège du trading et le fantasme des 1000%",
+   "where": "Surfin' Bitcoin, Biarritz",
+   "url": "https://youtu.be/0c8XcUX9_7c",
+   "kind": "panel",
+   "lang": "FR"
+  },
+  {
+   "date": "2022-08",
+   "title": "Accepter bitcoin dans son commerce",
+   "where": "Surfin' Bitcoin, Biarritz",
+   "url": "https://youtu.be/p1Beyl5dV9o",
+   "kind": "panel",
+   "lang": "FR"
+  },
+  {
+   "date": "2021",
+   "title": "Éducation Bitcoin : Ne doutez pas de Bitcoin !",
+   "where": "Surfin' Bitcoin, Biarritz",
+   "url": "https://youtu.be/bc_ig53LK84",
+   "kind": "talk",
+   "lang": "FR"
+  }
+ ]
+}

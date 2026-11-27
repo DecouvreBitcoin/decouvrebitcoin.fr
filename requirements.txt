@@ -1,0 +1,4 @@
+pyyaml>=6
+pillow>=10
+# pour make verifie seulement (puis : python -m playwright install chromium)
+playwright>=1.40

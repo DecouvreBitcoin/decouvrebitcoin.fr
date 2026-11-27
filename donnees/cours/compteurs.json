@@ -1,0 +1,34 @@
+{
+ "historique": [
+  {
+   "cours": 46,
+   "tutos": 319,
+   "commit": "9bfad6b000",
+   "date": "2026-11-20"
+  },
+  {
+   "cours": 42,
+   "tutos": 317,
+   "commit": "9bfad6b000",
+   "date": "2026-11-20"
+  },
+  {
+   "cours": 42,
+   "tutos": 317,
+   "ressources": 1903,
+   "commit": "9bfad6b000",
+   "date": "2026-11-20"
+  },
+  {
+   "cours": 39,
+   "tutos": 317,
+   "ressources": 1903,
+   "commit": "9bfad6b000",
+   "date": "2026-11-22"
+  }
+ ],
+ "cours": 39,
+ "tutos": 317,
+ "commit": "9bfad6b000",
+ "ressources": 1903
+}

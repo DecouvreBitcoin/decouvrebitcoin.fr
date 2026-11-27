@@ -1,0 +1,86 @@
+/* Notre histoire (her-) : Figma « ✅ Notre histoire » 67:2 et les pages de projet. */
+.her-label{display:block;margin:0;font:500 .6875rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--gris-clair)}
+.her-label.o{color:var(--orange)}
+/* HER-02 · la frise en 4 phases */
+.her-frise{background:var(--creme)}
+.her-phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;margin-top:clamp(2.25rem,4*var(--vw),3.5rem);align-items:start}
+.her-phase{display:grid;gap:.875rem;align-content:start;padding-top:1.25rem;border-top:.1875rem solid var(--encre)}
+.her-phase .her-label{color:var(--gris)}
+.her-phase h3{font-size:clamp(1.5rem,2.2*var(--vw),2rem);line-height:1}
+.her-phase ul{display:grid;gap:.625rem;margin-top:.625rem}
+.her-phase li{position:relative;padding-left:1.125rem;font-size:.875rem;line-height:1.5}
+.her-phase li::before{content:"";position:absolute;left:0;top:.55em;width:.375rem;height:.375rem;background:var(--orange)}
+.her-phase-o{border-top-color:var(--orange)}
+.her-phase-4{padding:1.25rem 1.75rem 1.75rem;border-top:.25rem solid var(--orange)}
+.her-phase-4 .her-label,.her-phase-4 h3{color:var(--orange)}
+@media (max-width:1180px){.her-phases{grid-template-columns:1fr 1fr;gap:2.5rem 1.5rem}}
+@media (max-width:640px){.her-phases{grid-template-columns:1fr}}
+
+/* HER-03 · nos projets : liste 1/4 + panneau 3/4 */
+.her-projets{scroll-margin-top:var(--nav)}
+.her-seul{padding-top:calc(var(--nav) + 2.75rem)}
+.her-h2{margin:0 0 clamp(2rem,4*var(--vw),3.25rem)}
+.her-grille{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:1.5rem;align-items:start}
+.her-liste{border-top:.0625rem solid var(--encre-3)}
+.her-liste a{display:flex;align-items:center;gap:.75rem;padding:.75rem .75rem;border-bottom:.0625rem solid var(--encre-3);border-left:.1875rem solid transparent;font:700 .9375rem/1.3 var(--texte);text-decoration:none;transition:background var(--vite),color var(--vite)}
+.her-liste a:hover{background:var(--encre-2)}
+.her-liste a[aria-current]{background:var(--encre-2);border-left-color:var(--orange);color:var(--orange)}
+.her-pastille{flex:none;width:.5rem;height:.5rem;border-radius:50%;border:.09375rem solid var(--creme)}
+.her-pastille.actif{background:var(--etat-succes);border-color:var(--etat-succes)}
+.her-panneau{display:grid;gap:1.375rem;padding:clamp(1.5rem,3.4*var(--vw),2.875rem);background:var(--encre-2);border:.0625rem solid var(--encre-3)}
+.her-statut{justify-self:start;display:inline-flex;align-items:center;gap:.625rem;padding:.4375rem .625rem;border:.0625rem solid var(--gris-clair);font:500 .6875rem/1 var(--mono);text-transform:uppercase;letter-spacing:.12em}
+.her-titre{margin:.25rem 0 0;font-size:clamp(2.375rem,4.4*var(--vw),4rem)}
+.her-chapo{margin:-.375rem 0 0;--corps:clamp(1.1875rem,1.7*var(--vw),1.5rem);font:400 var(--corps)/1.35 var(--serif);font-variation-settings:"opsz" calc(var(--corps) / 1rem * 16);font-style:italic;color:var(--orange)}
+.her-corps{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.75rem clamp(1.75rem,4*var(--vw),3.5rem);align-items:start}
+.her-corps-seul{grid-template-columns:1fr}
+.her-recit{display:grid;gap:.875rem}
+.her-recit p{margin:0;font-size:1rem;line-height:1.65}
+.her-reperes{display:grid;gap:.875rem}
+.her-reperes li{display:grid;grid-template-columns:3.25rem 1fr;gap:.25rem 1rem;align-items:start;padding:.75rem 0 1.25rem;border-bottom:.0625rem solid var(--encre-3)}
+.her-reperes b{grid-row:1;font-size:1.375rem;color:var(--orange);padding-top:.625rem}
+.her-reperes span{font-size:.8125rem;line-height:1.5;color:var(--gris-clair)}
+.her-pl-titre{margin-top:1.5rem}
+.her-playlists{columns:2;column-gap:2rem;margin:.5rem 0 0;padding:0;list-style:none}
+.her-playlists li{break-inside:avoid;padding:.5rem 0;border-bottom:.0625rem solid var(--encre-3);font-size:.9375rem;line-height:1.4}
+.her-playlists a{color:var(--creme,#f3ebdd);text-decoration:none}.her-playlists a:hover{color:var(--orange)}
+.her-liens{display:grid;gap:.875rem}
+.her-liens>div{display:flex;flex-wrap:wrap;gap:.625rem}
+.her-liens .btn{white-space:normal;text-align:left}
+.her-suite{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.125rem;padding-top:1.25rem;border-top:.0625rem solid var(--encre-3);font:500 .6875rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.12em}
+.her-suite a{text-decoration:none}.her-suite a:hover{color:var(--orange)}
+.her-suite a[rel=prev]{color:var(--gris-clair)}
+.her-suite span{color:var(--gris-clair)}
+@media (max-width:900px){
+  .her-grille,.her-corps{grid-template-columns:1fr}
+  .her-liste{display:grid;grid-template-columns:1fr 1fr;column-gap:.75rem}
+}
+@media (max-width:640px){
+  .her-liste{grid-template-columns:1fr}.her-suite{font-size:.625rem;letter-spacing:.08em}
+}
+
+/* HER-04 · wall of fame, en texte */
+.her-wall .titre.h-l{margin-bottom:clamp(2rem,4*var(--vw),3.5rem)}
+.her-groupe{display:grid;gap:.875rem;padding:clamp(1.5rem,3*var(--vw),2.125rem) 0;border-bottom:.0625rem solid var(--encre-3)}
+.her-groupe:first-of-type{padding-top:0}
+.her-groupe:nth-of-type(2),.her-groupe:last-of-type{border-bottom:0}
+.her-groupe p{margin:0}
+.her-fondateurs{font-size:clamp(1.625rem,2.6*var(--vw),2.25rem)}
+.her-noms{font-size:.9375rem;line-height:1.7;color:var(--gris-clair)}
+.her-petit{font-size:.8125rem;line-height:1.85}
+.her-soutiens{font:700 clamp(1rem,1.4*var(--vw),1.1875rem)/1.4 var(--texte)}
+/* la liste des projets est dans un <details> : hors téléphone il reste ouvert et son intitulé est masqué */
+.her-choix>summary{display:none}
+/* les photos d'un projet (Rogzy 27/11) ; « à fournir » = cadre pointillé, pas une image inventée */
+.her-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.875rem;margin:0 0 1.75rem}
+.her-photo{margin:0;border:.0625rem solid var(--encre-3);overflow:hidden;aspect-ratio:16/9;background:#0e0c09}
+.her-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.her-photo-afournir{display:grid;place-items:center;border:.125rem dashed var(--orange);background:transparent;padding:1rem;text-align:center}
+.her-photo-afournir span{font-size:.8125rem;letter-spacing:.04em;color:var(--orange)}
+.her-photo-entier img{object-fit:contain}
+.her-photo-petit{max-width:22rem}
+.her-photo-petit:has(img[height="450"]){aspect-ratio:4/4.5;max-width:14rem}
+.her-photo-carte{aspect-ratio:auto;max-width:26rem;padding:1rem;background:transparent}
+.her-corps .her-photos{margin:0;grid-template-columns:1fr}.her-corps .her-photo{aspect-ratio:4/4.5;max-width:18rem}
+.her-corps .her-photo-carte{aspect-ratio:auto;max-width:none;padding:.75rem}
+.her-corps .her-photo:has(img[height="238"]){aspect-ratio:4/3}.her-corps .her-photo img[height="238"]{object-position:18% center}
+.her-logos{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.her-logos img{height:4.5rem;width:auto;border:.0625rem solid var(--encre-3)}

@@ -1,0 +1,31 @@
+id: c6143241-d900-4047-9b73-1caba5e1f874
+
+last_update_date: 2026-01-26
+
+category: peer-to-peer
+
+level: intermediate
+
+professor_id: 93e251db-ee1c-4966-8dce-b54df9fca287
+
+project_id: 82feae8c-b14c-4d6f-9fb8-9f4ebe919388
+
+license: CC-BY-SA-V4
+
+tags:
+  - guides
+  - wallets
+  - user-friendly
+
+# Proofreading metadata
+
+original_language: fr
+proofreading:
+  - language: fr
+    last_contribution_date: '2026-01-26'
+    urgency: 1
+    contributor_names:
+      - LoicPandul
+      - nuxblock
+      - marshal-opsource
+    reward: 0
