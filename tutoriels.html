@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutoriels — Découvre Bitcoin</title>
+    <meta name="description" content="Plus de 350 tutoriels Bitcoin : wallets, sécurité, exchanges, nœuds, mining et plus encore sur PlanB Academy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        (function() {
+            var t = localStorage.getItem('theme');
+            if (t) document.documentElement.setAttribute('data-theme', t);
+            else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark');
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- ====== HEADER ====== -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="header-logo">
+                <img src="assets/logos/logo-db.png" alt="Découvre Bitcoin">
+            </a>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="cours.html" class="nav-link">Cours</a>
+                <a href="tutoriels.html" class="nav-link active">Tutoriels</a>
+                <a href="notre-histoire.html" class="nav-link">Notre histoire</a>
+                <a href="nos-projets.html" class="nav-link">Nos projets</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <a href="https://planb.academy/fr/courses/2b7dc507-81e3-4b70-88e6-41ed44239966" target="_blank" rel="noopener" class="btn btn-primary header-cta">Formation débutant</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="cours.html" class="nav-link">Cours</a>
+            <a href="tutoriels.html" class="nav-link active">Tutoriels</a>
+            <a href="notre-histoire.html" class="nav-link">Notre histoire</a>
+            <a href="nos-projets.html" class="nav-link">Nos projets</a>
+            <a href="https://planb.academy/fr/courses/2b7dc507-81e3-4b70-88e6-41ed44239966" target="_blank" rel="noopener" class="btn btn-primary">Formation débutant</a>
+        </div>
+    </header>
+
+    <!-- ====== FEATURED TUTORIALS ====== -->
+    <section class="section" style="padding-top: calc(var(--header-height) + var(--space-2xl))">
+        <div class="container">
+            <h1 class="section-title fade-up">Tutoriels</h1>
+            <p class="section-subtitle fade-up">Des guides pratiques pour maîtriser les outils Bitcoin au quotidien.</p>
+            <div class="featured-tutorials fade-up">
+                <a href="https://planb.academy/fr/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d" target="_blank" rel="noopener" class="featured-tutorial">
+                    <div class="featured-tutorial-logo">
+                        <img src="assets/tutorials/wallet/sparrow.webp" alt="Sparrow" loading="lazy">
+                    </div>
+                    <h3>Sparrow Wallet</h3>
+                </a>
+                <a href="https://planb.academy/fr/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf" target="_blank" rel="noopener" class="featured-tutorial">
+                    <div class="featured-tutorial-logo">
+                        <img src="assets/tutorials/wallet/phoenix.webp" alt="Phoenix" loading="lazy">
+                    </div>
+                    <h3>Phoenix Wallet</h3>
+                </a>
+                <a href="https://planb.academy/fr/tutorials/wallet/hardware/coldcard-mk4-5d44dd94-423d-4e37-9a8c-3fc38b45ce59" target="_blank" rel="noopener" class="featured-tutorial">
+                    <div class="featured-tutorial-logo">
+                        <img src="assets/tutorials/wallet/coldcard-mk4.webp" alt="Coldcard" loading="lazy">
+                    </div>
+                    <h3>Coldcard</h3>
+                </a>
+                <a href="https://planb.academy/fr/tutorials/computer-security/authentication/keepass-f8073bb7-5b4a-4664-9246-228e307be246" target="_blank" rel="noopener" class="featured-tutorial">
+                    <div class="featured-tutorial-logo">
+                        <img src="assets/tutorials/computer-security/keepass.webp" alt="KeePass" loading="lazy">
+                    </div>
+                    <h3>Gestionnaire de mots de passe</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== PUNCHLINE ====== -->
+    <div class="tutorial-punchline fade-up">
+        <p>La plus grande base de tutoriels open-source sur la souveraineté numérique. Bonne exploration.</p>
+    </div>
+
+    <!-- ====== GRILLE TUTORIELS ======
+
+         FORMAT DES URLS PLANB ACADEMY :
+         https://planb.academy/fr/tutorials/{catégorie}/{sous-catégorie}/{nom-du-dossier}-{uuid}
+
+         Pour trouver l'URL correcte d'un nouveau tutoriel :
+         1. Aller sur le repo GitHub : https://github.com/PlanB-Network/bitcoin-educational-content
+         2. Naviguer vers tutorials/{catégorie}/{nom}/tutorial.yml
+         3. Récupérer le champ "id" (UUID) et "category" (sous-catégorie)
+         4. Construire l'URL : /fr/tutorials/{catégorie}/{sous-catégorie}/{nom}-{uuid}
+
+         Sous-catégories par catégorie :
+         - wallet       : mobile, desktop, hardware, backup
+         - computer-security : authentication, communication, operating-system, data
+         - exchange      : centralized, peer-to-peer
+         - node          : bitcoin, lightning-network, others
+         - business      : point-of-sale, others
+         - contribution  : resource, content, others
+         - privacy       : on-chain, explorer
+         - mining        : hardware, pool
+
+         Note : si "category" contient un espace (ex: "operating system"), le remplacer par un tiret dans l'URL (operating-system).
+    -->
+    <section class="section">
+        <div class="container">
+            <div class="tutorial-section-header fade-up">
+                <h2 class="section-title">Plus de 350 tutoriels</h2>
+                <a href="https://planb.academy/fr/tutorials" target="_blank" rel="noopener" class="project-explore-link">
+                    Explorer sur PlanB Network <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+            </div>
+
+            <!-- WALLET (107) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Wallet</h3>
+                    <span class="category-count">107</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/alby-3920caba-509d-49c0-85f8-68db6291c2d4" target="_blank" rel="noopener" class="tutorial-item" title="Alby"><img src="assets/tutorials/wallet/alby.webp" alt="Alby" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/alby-go-40202802-b346-4a3c-9863-465c3bde9903" target="_blank" rel="noopener" class="tutorial-item" title="Alby Go"><img src="assets/tutorials/wallet/alby-go.webp" alt="Alby Go" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/aqua-8e6d7dd3-8c03-45cc-90dd-fe3899a7d125" target="_blank" rel="noopener" class="tutorial-item" title="Aqua"><img src="assets/tutorials/wallet/aqua.webp" alt="Aqua" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/arkadeos-b510340e-4f98-4ea2-9a26-3b0444d50a59" target="_blank" rel="noopener" class="tutorial-item" title="Arkadeos"><img src="assets/tutorials/wallet/arkadeos.webp" alt="Arkadeos" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/ashigaru-9f903b55-2e55-4b06-9627-80f8e178158f" target="_blank" rel="noopener" class="tutorial-item" title="Ashigaru"><img src="assets/tutorials/wallet/ashigaru.webp" alt="Ashigaru" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/bacca-8f6783cf-d792-4277-8957-9c8a5ef08fa9" target="_blank" rel="noopener" class="tutorial-item" title="Bacca"><img src="assets/tutorials/wallet/bacca.webp" alt="Bacca" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a-96f9-46e2a7954270" target="_blank" rel="noopener" class="tutorial-item" title="Backup Mnemonic"><img src="assets/tutorials/wallet/backup-mnemonic.webp" alt="Backup Mnemonic" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/bip-85-ce35c1d3-9307-413e-8db3-643380019817" target="_blank" rel="noopener" class="tutorial-item" title="BIP 85"><img src="assets/tutorials/wallet/bip-85.webp" alt="BIP 85" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/bitbanana-c62431b7-4d0c-49b6-8e1f-2cb29c723c7e" target="_blank" rel="noopener" class="tutorial-item" title="BitBanana"><img src="assets/tutorials/wallet/bitbanana.webp" alt="BitBanana" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c" target="_blank" rel="noopener" class="tutorial-item" title="BitBox02"><img src="assets/tutorials/wallet/bitbox02.webp" alt="BitBox02" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/bitcoin-keeper-7f2a160b-10b6-4cc5-8820-514ee2eb1599" target="_blank" rel="noopener" class="tutorial-item" title="Bitcoin Keeper"><img src="assets/tutorials/wallet/bitcoin-keeper.webp" alt="Bitcoin Keeper" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/bitcoin-keeper-inheritance-c656a201-9587-4bf2-8cdb-acbd3c3631b4" target="_blank" rel="noopener" class="tutorial-item" title="Bitcoin Keeper Inheritance"><img src="assets/tutorials/wallet/bitcoin-keeper-inheritance.webp" alt="Bitcoin Keeper Inheritance" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/bitkey-02110256-e1b7-40f6-b292-e816375e2618" target="_blank" rel="noopener" class="tutorial-item" title="Bitkey"><img src="assets/tutorials/wallet/bitkey.webp" alt="Bitkey" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/bitkit-a7224674-85c4-4045-9baf-37018d89550c" target="_blank" rel="noopener" class="tutorial-item" title="Bitkit"><img src="assets/tutorials/wallet/bitkit.webp" alt="Bitkit" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blink-7ea5f5a4-e728-4ff9-b3f9-cf20aa6fc2bd" target="_blank" rel="noopener" class="tutorial-item" title="Blink"><img src="assets/tutorials/wallet/blink.webp" alt="Blink" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blitz-wallet-794bdac4-1af4-49d5-9ea5-abb8228ca196" target="_blank" rel="noopener" class="tutorial-item" title="Blitz Wallet"><img src="assets/tutorials/wallet/blitz-wallet.webp" alt="Blitz Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blixt-04b319cf-8cbe-4027-b26f-840571f2244f" target="_blank" rel="noopener" class="tutorial-item" title="Blixt"><img src="assets/tutorials/wallet/blixt.webp" alt="Blixt" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/blockstream-app-desktop-c1503adf-1404-4328-b814-aa97fcf0d5da" target="_blank" rel="noopener" class="tutorial-item" title="Blockstream Desktop"><img src="assets/tutorials/wallet/blockstream-app-desktop.webp" alt="Blockstream Desktop" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blockstream-app-liquid-b3e4fb82-902e-4782-ad2b-a61ab05a543a" target="_blank" rel="noopener" class="tutorial-item" title="Blockstream Liquid"><img src="assets/tutorials/wallet/blockstream-app-liquid.webp" alt="Blockstream Liquid" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blockstream-app-onchain-e84edaa9-fb65-48c1-a357-8a5f27996143" target="_blank" rel="noopener" class="tutorial-item" title="Blockstream Onchain"><img src="assets/tutorials/wallet/blockstream-app-onchain.webp" alt="Blockstream Onchain" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blockstream-app-watch-only-66c3bc5a-5fa1-40ef-9998-6d6f7f2810fb" target="_blank" rel="noopener" class="tutorial-item" title="Blockstream Watch-Only"><img src="assets/tutorials/wallet/blockstream-app-watch-only.webp" alt="Blockstream Watch-Only" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blockstream-green-2FA-37397d5c-5c27-44ad-a27a-c9ceac8c9df9" target="_blank" rel="noopener" class="tutorial-item" title="Blockstream Green 2FA"><img src="assets/tutorials/wallet/blockstream-green-2FA.webp" alt="Blockstream Green 2FA" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/blue-wallet-2f4093da-6d03-4f26-8378-b9351d0dbc90" target="_blank" rel="noopener" class="tutorial-item" title="Blue Wallet"><img src="assets/tutorials/wallet/blue-wallet.webp" alt="Blue Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/breez-46a6867b-c74b-45e7-869c-10a4e0263c06" target="_blank" rel="noopener" class="tutorial-item" title="Breez"><img src="assets/tutorials/wallet/breez.webp" alt="Breez" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/bull-bitcoin-2c72127c-a228-4f50-b833-c6183d56aaf6" target="_blank" rel="noopener" class="tutorial-item" title="Bull Bitcoin"><img src="assets/tutorials/wallet/bull-bitcoin.webp" alt="Bull Bitcoin" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/cake-wallet-fdf7b138-e743-406c-9b36-6007cc16aa1b" target="_blank" rel="noopener" class="tutorial-item" title="Cake Wallet"><img src="assets/tutorials/wallet/cake-wallet.webp" alt="Cake Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/cashu-me-509bf335-1122-49ec-9600-9987436985eb" target="_blank" rel="noopener" class="tutorial-item" title="Cashu.me"><img src="assets/tutorials/wallet/cashu-me.webp" alt="Cashu.me" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/coin-wallet-4eeb4331-bbfd-4a56-bded-a1abd7480a4c" target="_blank" rel="noopener" class="tutorial-item" title="Coin Wallet"><img src="assets/tutorials/wallet/coin-wallet.webp" alt="Coin Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/coldcard-co-sign-4ed0c269-29f9-4215-957d-e0deba3dcc8f" target="_blank" rel="noopener" class="tutorial-item" title="Coldcard Co-Sign"><img src="assets/tutorials/wallet/coldcard-co-sign.webp" alt="Coldcard Co-Sign" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/coldcard-mk4-5d44dd94-423d-4e37-9a8c-3fc38b45ce59" target="_blank" rel="noopener" class="tutorial-item" title="Coldcard Mk4"><img src="assets/tutorials/wallet/coldcard-mk4.webp" alt="Coldcard Mk4" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/coldcard-q-73e86d1a-6fe6-4d8b-bb15-8690298020e3" target="_blank" rel="noopener" class="tutorial-item" title="Coldcard Q"><img src="assets/tutorials/wallet/coldcard-q.webp" alt="Coldcard Q" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/coldcard-q-advanced-b8cc3f29-eea9-48fe-a953-b003d5b115e0" target="_blank" rel="noopener" class="tutorial-item" title="Coldcard Q Advanced"><img src="assets/tutorials/wallet/coldcard-q-advanced.webp" alt="Coldcard Q Advanced" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/coldcard-q-key-teleport-1731a1a1-dac5-42cf-a117-28e6e12734e0" target="_blank" rel="noopener" class="tutorial-item" title="Coldcard Q Key Teleport"><img src="assets/tutorials/wallet/coldcard-q-key-teleport.webp" alt="Coldcard Q Key Teleport" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/dana-wallet-5b14dabb-453d-4555-836b-2ff301f4694a" target="_blank" rel="noopener" class="tutorial-item" title="Dana Wallet"><img src="assets/tutorials/wallet/dana-wallet.webp" alt="Dana Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/electrum-efec9166-46b5-4937-8cee-6bc310975177" target="_blank" rel="noopener" class="tutorial-item" title="Electrum"><img src="assets/tutorials/wallet/electrum.webp" alt="Electrum" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/electrum-airgap-62b5a4c6-a221-4d41-9a62-4618c53d8223" target="_blank" rel="noopener" class="tutorial-item" title="Electrum Airgap"><img src="assets/tutorials/wallet/electrum-airgap.webp" alt="Electrum Airgap" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/electrum-opreturn-46cd3701-cb52-4dda-8251-9fd10e8f8542" target="_blank" rel="noopener" class="tutorial-item" title="Electrum OP_RETURN"><img src="assets/tutorials/wallet/electrum-opreturn.webp" alt="Electrum OP_RETURN" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/envoy-3ae5d6c7-623b-45b3-bb34-abcf9572b7cb" target="_blank" rel="noopener" class="tutorial-item" title="Envoy"><img src="assets/tutorials/wallet/envoy.webp" alt="Envoy" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/fedi-072b5f7c-303d-4e3f-b7dd-573d389c5af1" target="_blank" rel="noopener" class="tutorial-item" title="Fedi"><img src="assets/tutorials/wallet/fedi.webp" alt="Fedi" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/frostsnap-3f0a2aad-3867-4817-9b4e-c4f89edb5760" target="_blank" rel="noopener" class="tutorial-item" title="Frostsnap"><img src="assets/tutorials/wallet/frostsnap.webp" alt="Frostsnap" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/generate-mnemonic-phrase-47507d90-e6af-4cac-b01b-01a14d7a8228" target="_blank" rel="noopener" class="tutorial-item" title="Générer une phrase mnémonique"><img src="assets/tutorials/wallet/generate-mnemonic-phrase.webp" alt="Générer une phrase mnémonique" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/ginger-wallet-9bb51029-4e64-4d3c-9766-358649adaea3" target="_blank" rel="noopener" class="tutorial-item" title="Ginger Wallet"><img src="assets/tutorials/wallet/ginger-wallet.webp" alt="Ginger Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/heritage-0549701f-2619-4037-ad05-44982be73ef4" target="_blank" rel="noopener" class="tutorial-item" title="Heritage"><img src="assets/tutorials/wallet/heritage.webp" alt="Heritage" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/inheritance-plan-9398be37-d716-462a-abb3-ce2160833114" target="_blank" rel="noopener" class="tutorial-item" title="Plan d'héritage"><img src="assets/tutorials/wallet/inheritance-plan.webp" alt="Plan d'héritage" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/jade-7d62bf0c-f460-4e68-9635-af9b731dabc3" target="_blank" rel="noopener" class="tutorial-item" title="Jade"><img src="assets/tutorials/wallet/jade.webp" alt="Jade" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/jade-diy-lilygo-a0c1aa75-7baa-45e4-989a-ae1c27b64ac5" target="_blank" rel="noopener" class="tutorial-item" title="Jade DIY LilyGo"><img src="assets/tutorials/wallet/jade-diy-lilygo.webp" alt="Jade DIY LilyGo" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/jade-electrum-be6e0a15-06ef-49bd-8ab8-a3b26dd29d5f" target="_blank" rel="noopener" class="tutorial-item" title="Jade + Electrum"><img src="assets/tutorials/wallet/jade-electrum.webp" alt="Jade + Electrum" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/jade-plus-green-873099a4-35ec-4be8-b31a-6e7cd6a41ec0" target="_blank" rel="noopener" class="tutorial-item" title="Jade + Green"><img src="assets/tutorials/wallet/jade-plus-green.webp" alt="Jade + Green" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/jade-plus-sparrow-938abf16-e10a-4618-860d-cd771373a262" target="_blank" rel="noopener" class="tutorial-item" title="Jade + Sparrow"><img src="assets/tutorials/wallet/jade-plus-sparrow.webp" alt="Jade + Sparrow" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/krux-010d3a93-c2fc-4752-a3fe-59840eb0c020" target="_blank" rel="noopener" class="tutorial-item" title="Krux"><img src="assets/tutorials/wallet/krux.webp" alt="Krux" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/ledger-flex-3728773e-74d4-4177-b39f-bd923700c76a" target="_blank" rel="noopener" class="tutorial-item" title="Ledger Flex"><img src="assets/tutorials/wallet/ledger-flex.webp" alt="Ledger Flex" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/ledger-nano-s-plus-75043cb3-2e8e-43e8-862d-ca243b8215a4" target="_blank" rel="noopener" class="tutorial-item" title="Ledger Nano S+"><img src="assets/tutorials/wallet/ledger-nano-s-plus.webp" alt="Ledger Nano S+" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/liana-306ef457-700c-4fdd-b07a-8fb7a8a29f04" target="_blank" rel="noopener" class="tutorial-item" title="Liana"><img src="assets/tutorials/wallet/liana.webp" alt="Liana" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/lipa-61019fbd-deb7-4b3c-8cda-0402a4b2e780" target="_blank" rel="noopener" class="tutorial-item" title="Lipa"><img src="assets/tutorials/wallet/lipa.webp" alt="Lipa" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/macadamia-e34978de-e59a-4d21-949e-8fe257f91633" target="_blank" rel="noopener" class="tutorial-item" title="Macadamia"><img src="assets/tutorials/wallet/macadamia.webp" alt="Macadamia" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/machankura-wallet-b41dd76d-a427-4cc1-992e-235dbb5884ae" target="_blank" rel="noopener" class="tutorial-item" title="Machankura"><img src="assets/tutorials/wallet/machankura-wallet.webp" alt="Machankura" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/minibits-wallet-6ffcf899-ae0e-438b-a79b-6700f02de18b" target="_blank" rel="noopener" class="tutorial-item" title="Minibits"><img src="assets/tutorials/wallet/minibits-wallet.webp" alt="Minibits" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/misty-breez-738ced2a-0764-4d7f-a150-ec0ce84a9d25" target="_blank" rel="noopener" class="tutorial-item" title="Misty Breez"><img src="assets/tutorials/wallet/misty-breez.webp" alt="Misty Breez" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/muun-111b56b0-4872-4130-ad2e-e58f8363451d" target="_blank" rel="noopener" class="tutorial-item" title="Muun"><img src="assets/tutorials/wallet/muun.webp" alt="Muun" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/ninja-safu-985d5679-c046-4c4a-8598-2f7e908557de" target="_blank" rel="noopener" class="tutorial-item" title="Ninja SAFU"><img src="assets/tutorials/wallet/ninja-safu.webp" alt="Ninja SAFU" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/nunchuk-6cbcb406-ec84-478f-afac-bb4da366a6fa" target="_blank" rel="noopener" class="tutorial-item" title="Nunchuk"><img src="assets/tutorials/wallet/nunchuk.webp" alt="Nunchuk" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/opendime-23f64fd9-bf61-4bf7-86f7-0256ca43eadd" target="_blank" rel="noopener" class="tutorial-item" title="Opendime"><img src="assets/tutorials/wallet/opendime.webp" alt="Opendime" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/passphrase-a26a0220-806c-44b4-af14-bafdeb1adce7" target="_blank" rel="noopener" class="tutorial-item" title="Passphrase"><img src="assets/tutorials/wallet/passphrase.webp" alt="Passphrase" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/passphrase-ledger-9ae6d9a2-7293-438a-8fe0-e59147ef2f49" target="_blank" rel="noopener" class="tutorial-item" title="Passphrase Ledger"><img src="assets/tutorials/wallet/passphrase-ledger.webp" alt="Passphrase Ledger" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/passport-74e53858-3fa2-43f9-b866-573297546236" target="_blank" rel="noopener" class="tutorial-item" title="Passport"><img src="assets/tutorials/wallet/passport.webp" alt="Passport" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf" target="_blank" rel="noopener" class="tutorial-item" title="Phoenix"><img src="assets/tutorials/wallet/phoenix.webp" alt="Phoenix" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/portal-bd6e83f0-0100-4689-aeb3-513cca944ace" target="_blank" rel="noopener" class="tutorial-item" title="Portal"><img src="assets/tutorials/wallet/portal.webp" alt="Portal" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/proton-wallet-0bee0bba-ab62-4db0-8c63-b30797f76357" target="_blank" rel="noopener" class="tutorial-item" title="Proton Wallet"><img src="assets/tutorials/wallet/proton-wallet.webp" alt="Proton Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/recovery-test-5a75db51-a6a1-4338-a02a-164a8d91b895" target="_blank" rel="noopener" class="tutorial-item" title="Recovery Test"><img src="assets/tutorials/wallet/recovery-test.webp" alt="Recovery Test" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/rumble-wallet-9b3b0c1a-23e2-492a-b082-37e5408d8728" target="_blank" rel="noopener" class="tutorial-item" title="Rumble Wallet"><img src="assets/tutorials/wallet/rumble-wallet.webp" alt="Rumble Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/samourai-recover-23bb6221-ea3e-42e6-a5b7-e6dbef5073c3" target="_blank" rel="noopener" class="tutorial-item" title="Samourai Recover"><img src="assets/tutorials/wallet/samourai-recover.webp" alt="Samourai Recover" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/satochip-e9bc81d9-d59b-420d-9672-3360212237ba" target="_blank" rel="noopener" class="tutorial-item" title="Satochip"><img src="assets/tutorials/wallet/satochip.webp" alt="Satochip" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/satodime-2b6aeed9-058e-47e5-ac9a-371ac4497cb8" target="_blank" rel="noopener" class="tutorial-item" title="Satodime"><img src="assets/tutorials/wallet/satodime.webp" alt="Satodime" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/satscard-befeb794-8e6b-4d38-a17e-bffd0712fdc6" target="_blank" rel="noopener" class="tutorial-item" title="Satscard"><img src="assets/tutorials/wallet/satscard.webp" alt="Satscard" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/satsmobi-ea04e1cd-609a-4ea8-9c61-f9de1fe3a1fb" target="_blank" rel="noopener" class="tutorial-item" title="SatsMobi"><img src="assets/tutorials/wallet/satsmobi.webp" alt="SatsMobi" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/seedkeeper-906dfff8-1826-4837-92d1-8669e216d356" target="_blank" rel="noopener" class="tutorial-item" title="Seedkeeper"><img src="assets/tutorials/wallet/seedkeeper.webp" alt="Seedkeeper" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/seedkeeper-seedsigner-45cca4c4-1f22-46bb-87ae-9cddb68aa579" target="_blank" rel="noopener" class="tutorial-item" title="Seedkeeper + SeedSigner"><img src="assets/tutorials/wallet/seedkeeper-seedsigner.webp" alt="Seedkeeper + SeedSigner" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/seedsigner-2b274bff-6fc8-407a-92d7-f6ec4d1fadfb" target="_blank" rel="noopener" class="tutorial-item" title="SeedSigner"><img src="assets/tutorials/wallet/seedsigner.webp" alt="SeedSigner" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/seedsigner-passphrase-7a61f64d-aa03-4bcf-8308-00c89a74cffe" target="_blank" rel="noopener" class="tutorial-item" title="SeedSigner Passphrase"><img src="assets/tutorials/wallet/seedsigner-passphrase.webp" alt="SeedSigner Passphrase" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/seedsigner-satochip-88d8cc3e-c0ac-4144-877f-4383828c27b8" target="_blank" rel="noopener" class="tutorial-item" title="SeedSigner + Satochip"><img src="assets/tutorials/wallet/seedsigner-satochip.webp" alt="SeedSigner + Satochip" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/sentinel-9876f960-e964-4d20-8a6e-36231de1f4d9" target="_blank" rel="noopener" class="tutorial-item" title="Sentinel"><img src="assets/tutorials/wallet/sentinel.webp" alt="Sentinel" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/silentium-e24f7f37-f212-4100-bc4e-4f347415d776" target="_blank" rel="noopener" class="tutorial-item" title="Silentium"><img src="assets/tutorials/wallet/silentium.webp" alt="Silentium" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d" target="_blank" rel="noopener" class="tutorial-item" title="Sparrow"><img src="assets/tutorials/wallet/sparrow.webp" alt="Sparrow" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/sparrow-multisig-5860333b-6dd8-4aaa-8ab6-89ebc6276f1f" target="_blank" rel="noopener" class="tutorial-item" title="Sparrow Multisig"><img src="assets/tutorials/wallet/sparrow-multisig.webp" alt="Sparrow Multisig" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/specter-desktop-9c5684cd-4391-46f8-b0bc-f7fe8a9431ec" target="_blank" rel="noopener" class="tutorial-item" title="Specter Desktop"><img src="assets/tutorials/wallet/specter-desktop.webp" alt="Specter Desktop" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/specter-diy-87993e31-233e-42f8-9aea-e2dc57e3b36c" target="_blank" rel="noopener" class="tutorial-item" title="Specter DIY"><img src="assets/tutorials/wallet/specter-diy.webp" alt="Specter DIY" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/speed-wallet-8715e454-1720-4a7f-8c1d-3da02cf67312" target="_blank" rel="noopener" class="tutorial-item" title="Speed Wallet"><img src="assets/tutorials/wallet/speed-wallet.webp" alt="Speed Wallet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/stashpay-59957509-6ac5-4882-958d-eab445715616" target="_blank" rel="noopener" class="tutorial-item" title="StashPay"><img src="assets/tutorials/wallet/stashpay.webp" alt="StashPay" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/tapsigner-ab2bcdf9-9509-4908-9a4a-2f2be1e7d5d2" target="_blank" rel="noopener" class="tutorial-item" title="Tapsigner"><img src="assets/tutorials/wallet/tapsigner.webp" alt="Tapsigner" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/trezor-model-one-5c250c49-ce3b-4c63-bd05-4600d7c11a02" target="_blank" rel="noopener" class="tutorial-item" title="Trezor Model One"><img src="assets/tutorials/wallet/trezor-model-one.webp" alt="Trezor Model One" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/trezor-passphrase-0474b5bf-496f-4f97-aefe-445368fdca42" target="_blank" rel="noopener" class="tutorial-item" title="Trezor Passphrase"><img src="assets/tutorials/wallet/trezor-passphrase.webp" alt="Trezor Passphrase" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/trezor-safe-3-51d0d669-5d23-47c2-beb6-cc6fa0fb0ea0" target="_blank" rel="noopener" class="tutorial-item" title="Trezor Safe 3"><img src="assets/tutorials/wallet/trezor-safe-3.webp" alt="Trezor Safe 3" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/hardware/trezor-safe-5-4413308a-a1b5-4ba4-bc49-72ae661cc4e0" target="_blank" rel="noopener" class="tutorial-item" title="Trezor Safe 5"><img src="assets/tutorials/wallet/trezor-safe-5.webp" alt="Trezor Safe 5" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/backup/trezor-shamir-backup-7f98b593-face-48fb-a643-0e811b87c94e" target="_blank" rel="noopener" class="tutorial-item" title="Trezor Shamir Backup"><img src="assets/tutorials/wallet/trezor-shamir-backup.webp" alt="Trezor Shamir Backup" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/valet-447d94ab-143e-4598-8451-3229aee3a443" target="_blank" rel="noopener" class="tutorial-item" title="Valet"><img src="assets/tutorials/wallet/valet.webp" alt="Valet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/wallet-of-satoshi-39149d86-e42b-4e8f-ae9f-7e061e7784f7" target="_blank" rel="noopener" class="tutorial-item" title="Wallet of Satoshi"><img src="assets/tutorials/wallet/wallet-of-satoshi.webp" alt="Wallet of Satoshi" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/wallet-of-satoshi-self-custodial-66e3193b-a821-4713-a380-8d8d607d7f2c" target="_blank" rel="noopener" class="tutorial-item" title="Wallet of Satoshi Self-Custodial"><img src="assets/tutorials/wallet/wallet-of-satoshi-self-custodial.webp" alt="WoS Self-Custodial" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/desktop/wasabi-a0b51540-32d2-4ed2-98aa-801da5d35cf6" target="_blank" rel="noopener" class="tutorial-item" title="Wasabi"><img src="assets/tutorials/wallet/wasabi.webp" alt="Wasabi" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/zeus-embedded-c67fa8bb-9ff5-430d-beee-80919cac96b9" target="_blank" rel="noopener" class="tutorial-item" title="Zeus Embedded"><img src="assets/tutorials/wallet/zeus-embedded.webp" alt="Zeus Embedded" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/wallet/mobile/zeus-embedded-advanced-3e89603c-501d-439c-8691-d4a0d0de459b" target="_blank" rel="noopener" class="tutorial-item" title="Zeus Embedded Advanced"><img src="assets/tutorials/wallet/zeus-embedded-advanced.webp" alt="Zeus Embedded Advanced" loading="lazy"></a>
+                </div>
+            </div>
+
+            <!-- COMPUTER SECURITY (76) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Sécurité informatique</h3>
+                    <span class="category-count">76</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/aegis-authenticator-22cc4d35-fb46-4e54-8833-bc4b411518bc" target="_blank" rel="noopener" class="tutorial-item" title="Aegis"><img src="assets/tutorials/computer-security/aegis-authenticator.webp" alt="Aegis" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/alias-vault-4e76c56a-537f-46bb-a2d0-5f0422fa49dc" target="_blank" rel="noopener" class="tutorial-item" title="Alias Vault"><img src="assets/tutorials/computer-security/alias-vault.webp" alt="Alias Vault" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/angry-ip-scanner-47f7c943-53b7-4098-b167-4cec8e747b5d" target="_blank" rel="noopener" class="tutorial-item" title="Angry IP Scanner"><img src="assets/tutorials/computer-security/angry-ip-scanner.webp" alt="Angry IP Scanner" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/arch-linux-7a3dc8a8-629b-4971-bb0d-4eab94f93973" target="_blank" rel="noopener" class="tutorial-item" title="Arch Linux"><img src="assets/tutorials/computer-security/arch-linux.webp" alt="Arch Linux" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/aurora-store-b3345da7-1ed1-407e-a9ae-a1c7f0ba9967" target="_blank" rel="noopener" class="tutorial-item" title="Aurora Store"><img src="assets/tutorials/computer-security/aurora-store.webp" alt="Aurora Store" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7" target="_blank" rel="noopener" class="tutorial-item" title="Authy"><img src="assets/tutorials/computer-security/authy.webp" alt="Authy" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/bitchat-d17725d8-3de5-4fbd-a439-cab20267a38e" target="_blank" rel="noopener" class="tutorial-item" title="Bitchat"><img src="assets/tutorials/computer-security/bitchat.webp" alt="Bitchat" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/bitwarden-0532f569-fb00-4fad-acba-2fcb1bf05de9" target="_blank" rel="noopener" class="tutorial-item" title="Bitwarden"><img src="assets/tutorials/computer-security/bitwarden.webp" alt="Bitwarden" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/cryptomator-84e52c76-2253-49fe-81da-e05e90c28d0d" target="_blank" rel="noopener" class="tutorial-item" title="Cryptomator"><img src="assets/tutorials/computer-security/cryptomator.webp" alt="Cryptomator" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/debian-d09a57ec-8372-40ca-bcff-499415209e1f" target="_blank" rel="noopener" class="tutorial-item" title="Debian"><img src="assets/tutorials/computer-security/debian.webp" alt="Debian" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/delta-chat-016e9489-e1dd-460c-b3bd-5863408d9604" target="_blank" rel="noopener" class="tutorial-item" title="Delta Chat"><img src="assets/tutorials/computer-security/delta-chat.webp" alt="Delta Chat" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/dietpi-74d0e415-825a-4e1f-bf3b-25deb4e459ef" target="_blank" rel="noopener" class="tutorial-item" title="DietPi"><img src="assets/tutorials/computer-security/dietpi.webp" alt="DietPi" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/elementary-os-757a20be-22b5-484c-a032-2bdd909860ac" target="_blank" rel="noopener" class="tutorial-item" title="elementary OS"><img src="assets/tutorials/computer-security/elementary-os.webp" alt="elementary OS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/ente-auth-1928e65a-3b43-40f3-9efd-457ee2d79bb9" target="_blank" rel="noopener" class="tutorial-item" title="Ente Auth"><img src="assets/tutorials/computer-security/ente-auth.webp" alt="Ente Auth" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/f-droid-2cd1aae5-7028-4c04-8fbe-95aeaf278ef4" target="_blank" rel="noopener" class="tutorial-item" title="F-Droid"><img src="assets/tutorials/computer-security/f-droid.webp" alt="F-Droid" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/fedora-8c17b6ca-5acb-4825-a069-4474375534b0" target="_blank" rel="noopener" class="tutorial-item" title="Fedora"><img src="assets/tutorials/computer-security/fedora.webp" alt="Fedora" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/firefox-11814cec-3415-4ed9-a06e-f6fda5c9510f" target="_blank" rel="noopener" class="tutorial-item" title="Firefox"><img src="assets/tutorials/computer-security/firefox.webp" alt="Firefox" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/grapheneos-08d43d7a-0b22-4638-a151-578d48d32d88" target="_blank" rel="noopener" class="tutorial-item" title="GrapheneOS"><img src="assets/tutorials/computer-security/grapheneos.webp" alt="GrapheneOS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/graylog-3a7f0377-1d95-4446-abe0-d7866a551455" target="_blank" rel="noopener" class="tutorial-item" title="Graylog"><img src="assets/tutorials/computer-security/graylog.webp" alt="Graylog" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/integrity-authenticity-21d0420a-be02-4663-94a3-8d487f23becc" target="_blank" rel="noopener" class="tutorial-item" title="Intégrité & Authenticité"><img src="assets/tutorials/computer-security/integrity-authenticity.webp" alt="Intégrité" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/ivpn-5a0cd5df-29f1-4382-a817-975a96646e68" target="_blank" rel="noopener" class="tutorial-item" title="IVPN"><img src="assets/tutorials/computer-security/ivpn.webp" alt="IVPN" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/jami-e2966dbb-c7e0-4169-9e11-650944b65555" target="_blank" rel="noopener" class="tutorial-item" title="Jami"><img src="assets/tutorials/computer-security/jami.webp" alt="Jami" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/kali-linux-428e01af-4722-4e42-a340-f4c5cb4f2bd4" target="_blank" rel="noopener" class="tutorial-item" title="Kali Linux"><img src="assets/tutorials/computer-security/kali-linux.webp" alt="Kali Linux" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/keepass-f8073bb7-5b4a-4664-9246-228e307be246" target="_blank" rel="noopener" class="tutorial-item" title="KeePass"><img src="assets/tutorials/computer-security/keepass.webp" alt="KeePass" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/keet-efdb759d-5e94-4bbf-b28c-5fa8669c809b" target="_blank" rel="noopener" class="tutorial-item" title="Keet"><img src="assets/tutorials/computer-security/keet.webp" alt="Keet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/ledger-fido-u2f-59f8105b-a0cc-4aff-bc56-048a6a42d39f" target="_blank" rel="noopener" class="tutorial-item" title="Ledger FIDO U2F"><img src="assets/tutorials/computer-security/ledger-fido-u2f.webp" alt="Ledger FIDO" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/librewolf-1783e9dc-9d41-4449-a3cf-ed116849057c" target="_blank" rel="noopener" class="tutorial-item" title="LibreWolf"><img src="assets/tutorials/computer-security/librewolf.webp" alt="LibreWolf" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/lineageos-1770fe66-c3b3-49ac-a0cf-a66ff283e2a9" target="_blank" rel="noopener" class="tutorial-item" title="LineageOS"><img src="assets/tutorials/computer-security/lineageos.webp" alt="LineageOS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/linux-mint-da44852e-513f-4004-949a-8fde60c1bca5" target="_blank" rel="noopener" class="tutorial-item" title="Linux Mint"><img src="assets/tutorials/computer-security/linux-mint.webp" alt="Linux Mint" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/ln-vpn-044e814a-85d8-444e-bd5f-3cf739729025" target="_blank" rel="noopener" class="tutorial-item" title="LN VPN"><img src="assets/tutorials/computer-security/ln-vpn.webp" alt="LN VPN" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/luks-13d9928b-08b1-478c-a1b4-67617978584a" target="_blank" rel="noopener" class="tutorial-item" title="LUKS"><img src="assets/tutorials/computer-security/luks.webp" alt="LUKS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/lynis-1cf865b3-a352-4dd2-94d2-f17fa65547af" target="_blank" rel="noopener" class="tutorial-item" title="Lynis"><img src="assets/tutorials/computer-security/lynis.webp" alt="Lynis" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/manjaro-dea4ce14-b628-4b53-ab6e-94aa349ded8a" target="_blank" rel="noopener" class="tutorial-item" title="Manjaro"><img src="assets/tutorials/computer-security/manjaro.webp" alt="Manjaro" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/matrix-7a460b94-4901-4afa-9014-22384ab463c1" target="_blank" rel="noopener" class="tutorial-item" title="Matrix"><img src="assets/tutorials/computer-security/matrix.webp" alt="Matrix" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/microsoft-windows-6fb540d1-12eb-48fa-959b-626849c690fe" target="_blank" rel="noopener" class="tutorial-item" title="Windows"><img src="assets/tutorials/computer-security/microsoft-windows.webp" alt="Windows" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/mozilla-vpn-f55903d4-aece-4d59-b193-2eb073e59b67" target="_blank" rel="noopener" class="tutorial-item" title="Mozilla VPN"><img src="assets/tutorials/computer-security/mozilla-vpn.webp" alt="Mozilla VPN" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/mullvad-968ec5f5-b3f0-4d23-a9e0-c07a3e85aaa8" target="_blank" rel="noopener" class="tutorial-item" title="Mullvad"><img src="assets/tutorials/computer-security/mullvad.webp" alt="Mullvad" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/mullvad-browser-a16c13d6-8bf9-4cb5-9aa0-85411a9cda0e" target="_blank" rel="noopener" class="tutorial-item" title="Mullvad Browser"><img src="assets/tutorials/computer-security/mullvad-browser.webp" alt="Mullvad Browser" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/nmap-862300d7-6dfb-4660-970d-f56a9f58f60d" target="_blank" rel="noopener" class="tutorial-item" title="Nmap"><img src="assets/tutorials/computer-security/nmap.webp" alt="Nmap" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/ntopng-77435bd3-674a-4f35-81d9-0a5325bbdcbd" target="_blank" rel="noopener" class="tutorial-item" title="ntopng"><img src="assets/tutorials/computer-security/ntopng.webp" alt="ntopng" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/olvid-05038dc1-62c0-4a47-be4e-3d23c6155bfd" target="_blank" rel="noopener" class="tutorial-item" title="Olvid"><img src="assets/tutorials/computer-security/olvid.webp" alt="Olvid" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/opnsense-90c2785d-a0d7-4981-be8d-d290bbeb8263" target="_blank" rel="noopener" class="tutorial-item" title="OPNsense"><img src="assets/tutorials/computer-security/opnsense.webp" alt="OPNsense" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/orion-browser-a5f225d4-946f-425a-8d8e-3a3ec0174a76" target="_blank" rel="noopener" class="tutorial-item" title="Orion Browser"><img src="assets/tutorials/computer-security/orion-browser.webp" alt="Orion" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/pearpass-638aba88-cd1d-40e1-8149-a289e7a3e69e" target="_blank" rel="noopener" class="tutorial-item" title="PearPass"><img src="assets/tutorials/computer-security/pearpass.webp" alt="PearPass" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/pears-6d42b312-c69f-4504-8f71-b03b56c42fdd" target="_blank" rel="noopener" class="tutorial-item" title="Pears"><img src="assets/tutorials/computer-security/pears.webp" alt="Pears" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/pfsense-24eea96a-2fdc-42a6-a77b-89bc29149864" target="_blank" rel="noopener" class="tutorial-item" title="pfSense"><img src="assets/tutorials/computer-security/pfsense.webp" alt="pfSense" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/picocrypt-98c213bd-9ace-425b-b012-bea71ce6b38f" target="_blank" rel="noopener" class="tutorial-item" title="Picocrypt"><img src="assets/tutorials/computer-security/picocrypt.webp" alt="Picocrypt" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/pi-hole-46a735c5-8af3-4cc3-a2c2-1d4f6a7dc428" target="_blank" rel="noopener" class="tutorial-item" title="Pi-hole"><img src="assets/tutorials/computer-security/pi-hole.webp" alt="Pi-hole" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/pop-os-8f0747b5-faa4-4ecc-9f39-f8c1358fa7ee" target="_blank" rel="noopener" class="tutorial-item" title="Pop!_OS"><img src="assets/tutorials/computer-security/pop-os.webp" alt="Pop!_OS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/proton-authenticator-047ca2eb-a922-4e0e-8f75-1b89d23951ae" target="_blank" rel="noopener" class="tutorial-item" title="Proton Auth"><img src="assets/tutorials/computer-security/proton-authenticator.webp" alt="Proton Auth" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/proton-drive-03cbe49f-6ddc-491f-8786-bc20d98ebb16" target="_blank" rel="noopener" class="tutorial-item" title="Proton Drive"><img src="assets/tutorials/computer-security/proton-drive.webp" alt="Proton Drive" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/proton-mail-c3b010ce-254d-4546-b382-19ab9261c6a2" target="_blank" rel="noopener" class="tutorial-item" title="Proton Mail"><img src="assets/tutorials/computer-security/proton-mail.webp" alt="Proton Mail" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/pureos-2b6d5fe8-62f8-4a62-b898-4e0530ed408a" target="_blank" rel="noopener" class="tutorial-item" title="PureOS"><img src="assets/tutorials/computer-security/pureos.webp" alt="PureOS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/qubes-61d21e2c-aa64-40b4-8de4-e3a93c2c97b0" target="_blank" rel="noopener" class="tutorial-item" title="Qubes OS"><img src="assets/tutorials/computer-security/qubes.webp" alt="Qubes OS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/raspberry-pi-zero-55b9a5a5-d239-44d1-aedc-2dc6de14485c" target="_blank" rel="noopener" class="tutorial-item" title="Raspberry Pi Zero"><img src="assets/tutorials/computer-security/raspberry-pi-zero.webp" alt="RPi Zero" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/security-key-61438267-74db-4f1a-87e4-97c8e673533e" target="_blank" rel="noopener" class="tutorial-item" title="Security Key"><img src="assets/tutorials/computer-security/security-key.webp" alt="Security Key" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/seedkeeper-password-64ffaf68-53aa-43c3-bc7a-c1dc2a17fee3" target="_blank" rel="noopener" class="tutorial-item" title="Seedkeeper Password"><img src="assets/tutorials/computer-security/seedkeeper-password.webp" alt="Seedkeeper" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/session-b0e3193c-2129-4f1b-9013-c211210724c3" target="_blank" rel="noopener" class="tutorial-item" title="Session"><img src="assets/tutorials/computer-security/session.webp" alt="Session" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/shelter-37e865f5-e676-4f9a-a8ec-c801c24513a0" target="_blank" rel="noopener" class="tutorial-item" title="Shelter"><img src="assets/tutorials/computer-security/shelter.webp" alt="Shelter" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/signal-8dfb5572-6962-4f1c-bfa5-3192da4e9a4e" target="_blank" rel="noopener" class="tutorial-item" title="Signal"><img src="assets/tutorials/computer-security/signal.webp" alt="Signal" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/simple-login-c17a10d6-8f84-4f97-8d50-7a83428d0f41" target="_blank" rel="noopener" class="tutorial-item" title="SimpleLogin"><img src="assets/tutorials/computer-security/simple-login.webp" alt="SimpleLogin" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/simplex-chat-7a1efa11-4d0a-49c4-92aa-e18bf22c22b9" target="_blank" rel="noopener" class="tutorial-item" title="SimpleX Chat"><img src="assets/tutorials/computer-security/simplex-chat.webp" alt="SimpleX" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/sms4sats-d31ab499-ea41-4629-816f-ccf98ee1fd5a" target="_blank" rel="noopener" class="tutorial-item" title="SMS4Sats"><img src="assets/tutorials/computer-security/sms4sats.webp" alt="SMS4Sats" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/tails-15108901-f15d-4f7f-a001-b02b1dcd60c8" target="_blank" rel="noopener" class="tutorial-item" title="Tails"><img src="assets/tutorials/computer-security/tails.webp" alt="Tails" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/tailscale-9acbd7de-04d9-40f6-ab80-35f0dfedb632" target="_blank" rel="noopener" class="tutorial-item" title="Tailscale"><img src="assets/tutorials/computer-security/tailscale.webp" alt="Tailscale" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/telegram-09ab3cf3-7625-4267-97a1-24e59a9e5943" target="_blank" rel="noopener" class="tutorial-item" title="Telegram"><img src="assets/tutorials/computer-security/telegram.webp" alt="Telegram" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/threema-24382d25-df7b-4e96-b332-6968f748df74" target="_blank" rel="noopener" class="tutorial-item" title="Threema"><img src="assets/tutorials/computer-security/threema.webp" alt="Threema" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/thunderbird-91d02325-0361-4641-b152-8975890284a8" target="_blank" rel="noopener" class="tutorial-item" title="Thunderbird"><img src="assets/tutorials/computer-security/thunderbird.webp" alt="Thunderbird" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/tor-browser-a847e83c-31ef-4439-9eac-742b255129bb" target="_blank" rel="noopener" class="tutorial-item" title="Tor Browser"><img src="assets/tutorials/computer-security/tor-browser.webp" alt="Tor Browser" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/tox-027bc897-8c98-4265-b85b-e78b7ab607f3" target="_blank" rel="noopener" class="tutorial-item" title="Tox"><img src="assets/tutorials/computer-security/tox.webp" alt="Tox" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/authentication/trezor-u2f-fido2-41d2939e-69b9-4c2e-b836-a2b09de58051" target="_blank" rel="noopener" class="tutorial-item" title="Trezor U2F/FIDO2"><img src="assets/tutorials/computer-security/trezor-u2f-fido2.webp" alt="Trezor U2F" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/ubuntu-78a3be56-5d51-4ec3-8629-0dd27c352ab5" target="_blank" rel="noopener" class="tutorial-item" title="Ubuntu"><img src="assets/tutorials/computer-security/ubuntu.webp" alt="Ubuntu" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/data/veracrypt-d5ed4c83-7c1c-4181-95ea-963fdf2d83c5" target="_blank" rel="noopener" class="tutorial-item" title="VeraCrypt"><img src="assets/tutorials/computer-security/veracrypt.webp" alt="VeraCrypt" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/virtualbox-6472f5be-10ce-4a07-8b24-097bfbcedd65" target="_blank" rel="noopener" class="tutorial-item" title="VirtualBox"><img src="assets/tutorials/computer-security/virtualbox.webp" alt="VirtualBox" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/white-noise-f836b1b6-303c-482b-b727-018da649832a" target="_blank" rel="noopener" class="tutorial-item" title="White Noise"><img src="assets/tutorials/computer-security/white-noise.webp" alt="White Noise" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/whonix-06f9172c-2962-412e-9487-b665d8ca9f59" target="_blank" rel="noopener" class="tutorial-item" title="Whonix"><img src="assets/tutorials/computer-security/whonix.webp" alt="Whonix" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/wireguard-81fdd0db-b2bd-4a6c-a082-2de269e26779" target="_blank" rel="noopener" class="tutorial-item" title="WireGuard"><img src="assets/tutorials/computer-security/wireguard.webp" alt="WireGuard" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/communication/zen-browser-f1afc500-1933-409a-a2b7-b6c1c43ec285" target="_blank" rel="noopener" class="tutorial-item" title="Zen Browser"><img src="assets/tutorials/computer-security/zen-browser.webp" alt="Zen Browser" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/computer-security/operating-system/zorin-os-26a0c9b9-9c2e-4818-a7b6-ed62159dcce8" target="_blank" rel="noopener" class="tutorial-item" title="Zorin OS"><img src="assets/tutorials/computer-security/zorin-os.webp" alt="Zorin OS" loading="lazy"></a>
+                </div>
+            </div>
+
+            <!-- EXCHANGE (34) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Exchange</h3>
+                    <span class="category-count">34</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/banxaas-0cb6766a-5aee-4626-b657-224154bcf27c" target="_blank" rel="noopener" class="tutorial-item" title="Banxaas"><img src="assets/tutorials/exchange/banxaas.webp" alt="Banxaas" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/bisq-fe244bfa-dcc4-4522-8ec7-92223373ed04" target="_blank" rel="noopener" class="tutorial-item" title="Bisq"><img src="assets/tutorials/exchange/bisq.webp" alt="Bisq" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/bisq-easy-mobile-59b05226-9afc-4c6d-a54e-6f9e75111f9d" target="_blank" rel="noopener" class="tutorial-item" title="Bisq Easy Mobile"><img src="assets/tutorials/exchange/bisq-easy-mobile.webp" alt="Bisq Easy" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80" target="_blank" rel="noopener" class="tutorial-item" title="Bisq V2"><img src="assets/tutorials/exchange/bisq-v2.webp" alt="Bisq V2" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bitcoinvn-64adb8a6-a0f8-41e7-a534-bac2eae07346" target="_blank" rel="noopener" class="tutorial-item" title="BitcoinVN"><img src="assets/tutorials/exchange/bitcoinvn.webp" alt="BitcoinVN" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/bitcoin-voucher-bot-p2p-2b3f73ed-0dab-4c3b-b561-667f3ebf4050" target="_blank" rel="noopener" class="tutorial-item" title="Bitcoin Voucher Bot"><img src="assets/tutorials/exchange/bitcoin-voucher-bot-p2p.webp" alt="BVB P2P" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bitfinex-dc306d39-bd96-4ab9-a278-a322316716db" target="_blank" rel="noopener" class="tutorial-item" title="Bitfinex"><img src="assets/tutorials/exchange/bitfinex.webp" alt="Bitfinex" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bitika-bb7285f5-af75-4025-918b-d872d30ea62a" target="_blank" rel="noopener" class="tutorial-item" title="Bitika"><img src="assets/tutorials/exchange/bitika.webp" alt="Bitika" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bitrefill-8c588412-1bfc-465b-9bca-e647a647fbc1" target="_blank" rel="noopener" class="tutorial-item" title="Bitrefill"><img src="assets/tutorials/exchange/bitrefill.webp" alt="Bitrefill" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bitspenda-34cf6f5d-4464-4f26-809f-de4af3cec5fd" target="_blank" rel="noopener" class="tutorial-item" title="Bitspenda"><img src="assets/tutorials/exchange/bitspenda.webp" alt="Bitspenda" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bitstack-29fd71be-9570-42c6-8f6f-cd355d62e746" target="_blank" rel="noopener" class="tutorial-item" title="Bitstack"><img src="assets/tutorials/exchange/bitstack.webp" alt="Bitstack" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bitstamp-5a36c896-bff5-46d7-b505-ff069c3ac47c" target="_blank" rel="noopener" class="tutorial-item" title="Bitstamp"><img src="assets/tutorials/exchange/bitstamp.webp" alt="Bitstamp" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bittr-3e589974-da4c-418b-a642-fd895c414613" target="_blank" rel="noopener" class="tutorial-item" title="Bittr"><img src="assets/tutorials/exchange/bittr.webp" alt="Bittr" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/boltz-34ad778e-6dc7-41c2-8219-e11e3361a43d" target="_blank" rel="noopener" class="tutorial-item" title="Boltz"><img src="assets/tutorials/exchange/boltz.webp" alt="Boltz" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/bull-bitcoin-europe-0ccf713e-efcd-44ec-8205-211f49ac7d53" target="_blank" rel="noopener" class="tutorial-item" title="Bull Bitcoin Europe"><img src="assets/tutorials/exchange/bull-bitcoin-europe.webp" alt="Bull Bitcoin EU" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/coincards-e7a14c83-761b-4f07-8f82-f7134dff579e" target="_blank" rel="noopener" class="tutorial-item" title="CoinCards"><img src="assets/tutorials/exchange/coincards.webp" alt="CoinCards" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/debifi-f99dd1ed-c171-458c-b735-52cd9ba9968f" target="_blank" rel="noopener" class="tutorial-item" title="DeBiFi"><img src="assets/tutorials/exchange/debifi.webp" alt="DeBiFi" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/ejara-crypto-823faa99-f496-4501-b7f8-9735b3b236d4" target="_blank" rel="noopener" class="tutorial-item" title="Ejara"><img src="assets/tutorials/exchange/ejara-crypto.webp" alt="Ejara" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/flash-fd4308b0-7afd-450f-90e9-d37ad90ae770" target="_blank" rel="noopener" class="tutorial-item" title="Flash"><img src="assets/tutorials/exchange/flash.webp" alt="Flash" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/hodlhodl-d7344cd5-6b18-40f5-8e78-2574a93a3879" target="_blank" rel="noopener" class="tutorial-item" title="HodlHodl"><img src="assets/tutorials/exchange/hodlhodl.webp" alt="HodlHodl" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/kaleidoswap-995cb68c-44a5-4fad-972c-16f2fa387095" target="_blank" rel="noopener" class="tutorial-item" title="Kaleidoswap"><img src="assets/tutorials/exchange/kaleidoswap.webp" alt="Kaleidoswap" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/kraken-1ef03e25-9b42-49bd-a47d-249e1a13cfc6" target="_blank" rel="noopener" class="tutorial-item" title="Kraken"><img src="assets/tutorials/exchange/kraken.webp" alt="Kraken" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/ln-markets-3f139638-f2c4-404c-96ff-1b33b550b547" target="_blank" rel="noopener" class="tutorial-item" title="LN Markets"><img src="assets/tutorials/exchange/ln-markets.webp" alt="LN Markets" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/lnp2pbot-v2-e6bcb210-610b-487d-970c-7cce85273e3c" target="_blank" rel="noopener" class="tutorial-item" title="LNP2PBot"><img src="assets/tutorials/exchange/lnp2pbot-v2.webp" alt="LNP2PBot" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/mostro-130c6030-03ba-460b-b264-aa4ebd9824f6" target="_blank" rel="noopener" class="tutorial-item" title="Mostro"><img src="assets/tutorials/exchange/mostro.webp" alt="Mostro" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/paymium-92603f76-b985-49ce-81e5-f4fa0df776e5" target="_blank" rel="noopener" class="tutorial-item" title="Paymium"><img src="assets/tutorials/exchange/paymium.webp" alt="Paymium" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/peach-c6143241-d900-4047-9b73-1caba5e1f874" target="_blank" rel="noopener" class="tutorial-item" title="Peach"><img src="assets/tutorials/exchange/peach.webp" alt="Peach" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/relai-v2-30a9671d-e407-459d-9203-4c3eae15b30e" target="_blank" rel="noopener" class="tutorial-item" title="Relai"><img src="assets/tutorials/exchange/relai-v2.webp" alt="Relai" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-4295-9f6d-5368152e8c06" target="_blank" rel="noopener" class="tutorial-item" title="RoboSats"><img src="assets/tutorials/exchange/robosats.webp" alt="RoboSats" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/stackinsat-5af6a380-f3c6-4246-9f81-9957a16ab066" target="_blank" rel="noopener" class="tutorial-item" title="StackinSat"><img src="assets/tutorials/exchange/stackinsat.webp" alt="StackinSat" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/swap-market-d1f92971-b808-4498-b294-cf33bc5d68b5" target="_blank" rel="noopener" class="tutorial-item" title="Swap Market"><img src="assets/tutorials/exchange/swap-market.webp" alt="Swap Market" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/tando-14a3d2f3-09d2-41c9-9e00-2f616dabea5c" target="_blank" rel="noopener" class="tutorial-item" title="Tando"><img src="assets/tutorials/exchange/tando.webp" alt="Tando" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/thebitcoincompany-6b8b8db2-4e13-4aad-977d-fd2891cf1265" target="_blank" rel="noopener" class="tutorial-item" title="The Bitcoin Company"><img src="assets/tutorials/exchange/thebitcoincompany.webp" alt="TBC" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/peer-to-peer/vexl-918a35ca-6bc2-4712-b3aa-360897b6dcc7" target="_blank" rel="noopener" class="tutorial-item" title="Vexl"><img src="assets/tutorials/exchange/vexl.webp" alt="Vexl" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/exchange/centralized/zeus-swap-b6732907-b5d8-43ea-85e3-9dcd6e6abe47" target="_blank" rel="noopener" class="tutorial-item" title="Zeus Swap"><img src="assets/tutorials/exchange/zeus-swap.webp" alt="Zeus Swap" loading="lazy"></a>
+                </div>
+            </div>
+
+            <!-- NODE (28) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Node</h3>
+                    <span class="category-count">28</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/1ml-37ada2ab-7a24-4473-87fd-007cb7640e7b" target="_blank" rel="noopener" class="tutorial-item" title="1ML"><img src="assets/tutorials/node/1ml.webp" alt="1ML" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-4134-8f22-c3b6afb9882a" target="_blank" rel="noopener" class="tutorial-item" title="Alby Hub"><img src="assets/tutorials/node/alby-hub.webp" alt="Alby Hub" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/amboss-37044cad-0f85-41eb-af18-491384af1017" target="_blank" rel="noopener" class="tutorial-item" title="Amboss"><img src="assets/tutorials/node/amboss.webp" alt="Amboss" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/bitcoin-core-linux-568c13a6-8746-4d63-8e95-f4a61c5ae0ed" target="_blank" rel="noopener" class="tutorial-item" title="Bitcoin Core Linux"><img src="assets/tutorials/node/bitcoin-core-linux.webp" alt="BTC Core Linux" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/bitcoin-core-mac-windows-9684ab02-e0af-41c9-8102-86ac7c7727f3" target="_blank" rel="noopener" class="tutorial-item" title="Bitcoin Core Mac/Win"><img src="assets/tutorials/node/bitcoin-core-mac-windows.webp" alt="BTC Core" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86ef-c02269c29098" target="_blank" rel="noopener" class="tutorial-item" title="Bitcoin Knots"><img src="assets/tutorials/node/bitcoin-knots.webp" alt="Bitcoin Knots" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/dojo-aa818a21-e701-48a2-8421-63c6186ed23f" target="_blank" rel="noopener" class="tutorial-item" title="Dojo"><img src="assets/tutorials/node/dojo.webp" alt="Dojo" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/lapp-902db648-8b03-4561-966f-6ff5f88072aa" target="_blank" rel="noopener" class="tutorial-item" title="Lapp"><img src="assets/tutorials/node/lapp.webp" alt="Lapp" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/lightning-network-daemon-linux-59d777e9-72c8-4b32-8c50-e86cdae8f2f9" target="_blank" rel="noopener" class="tutorial-item" title="LND Linux"><img src="assets/tutorials/node/lightning-network-daemon-linux.webp" alt="LND" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/ln-plus-1e21f3ad-7dca-43fd-b383-befabe7fd896" target="_blank" rel="noopener" class="tutorial-item" title="LN+"><img src="assets/tutorials/node/ln-plus.webp" alt="LN+" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/mynode-a481fef3-2fd3-4df3-91c0-112cffa094eb" target="_blank" rel="noopener" class="tutorial-item" title="myNode"><img src="assets/tutorials/node/mynode.webp" alt="myNode" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/nakamochi-db96be11-100e-4257-b334-2f0bb9c4d063" target="_blank" rel="noopener" class="tutorial-item" title="Nakamochi"><img src="assets/tutorials/node/nakamochi.webp" alt="Nakamochi" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/neutrino-54158e74-801b-4ab5-bfbf-bcd9e4edb645" target="_blank" rel="noopener" class="tutorial-item" title="Neutrino"><img src="assets/tutorials/node/neutrino.webp" alt="Neutrino" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/others/nostr-f6d21a64-9b04-4f21-ba1c-02c98cc91f98" target="_blank" rel="noopener" class="tutorial-item" title="Nostr"><img src="assets/tutorials/node/nostr.webp" alt="Nostr" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/phoenixd-beb86edd-f9c0-4bec-ad36-db234c88e7b1" target="_blank" rel="noopener" class="tutorial-item" title="Phoenixd"><img src="assets/tutorials/node/phoenixd.webp" alt="Phoenixd" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/raspiblitz-d8cdba2e-a682-46cf-9fdc-d8602fbeac02" target="_blank" rel="noopener" class="tutorial-item" title="RaspiBlitz"><img src="assets/tutorials/node/raspiblitz.webp" alt="RaspiBlitz" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/others/rgb-cf4bd4df-d8ae-4a88-aaab-0335785c46f1" target="_blank" rel="noopener" class="tutorial-item" title="RGB"><img src="assets/tutorials/node/rgb.webp" alt="RGB" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/others/rgb-cli-1f8a28d4-fa99-4261-9d80-48275b496fd4" target="_blank" rel="noopener" class="tutorial-item" title="RGB CLI"><img src="assets/tutorials/node/rgb-cli.webp" alt="RGB CLI" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/ride-the-lightning-ca007688-0653-490c-8349-81d330d744b5" target="_blank" rel="noopener" class="tutorial-item" title="Ride The Lightning"><img src="assets/tutorials/node/ride-the-lightning.webp" alt="RTL" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/others/rln-ffc02528-329b-4e16-bd83-873d0299feea" target="_blank" rel="noopener" class="tutorial-item" title="RLN"><img src="assets/tutorials/node/rln.webp" alt="RLN" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/ronin-dojo-31d96647-029b-43e8-9fb5-95ec5dde72b0" target="_blank" rel="noopener" class="tutorial-item" title="RoninDojo"><img src="assets/tutorials/node/ronin-dojo.webp" alt="RoninDojo" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4e2-f66c028e0dd8" target="_blank" rel="noopener" class="tutorial-item" title="RoninDojo V2"><img src="assets/tutorials/node/ronin-dojo-v2.webp" alt="RoninDojo V2" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/start9-8c8b6827-8423-4929-bcba-89057670ed6a" target="_blank" rel="noopener" class="tutorial-item" title="Start9"><img src="assets/tutorials/node/start9.webp" alt="Start9" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/thunderhub-16909a39-2484-408e-a118-4e34e249bb9a" target="_blank" rel="noopener" class="tutorial-item" title="ThunderHub"><img src="assets/tutorials/node/thunderhub.webp" alt="ThunderHub" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/bitcoin/umbrel-8b0e3b5b-d3cf-4a1e-8bb8-1ad2db4dd848" target="_blank" rel="noopener" class="tutorial-item" title="Umbrel"><img src="assets/tutorials/node/umbrel.webp" alt="Umbrel" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/umbrel-lnd-b12e0b5b-12ff-45f1-978e-62f4b4a8ba16" target="_blank" rel="noopener" class="tutorial-item" title="Umbrel LND"><img src="assets/tutorials/node/umbrel-lnd.webp" alt="Umbrel LND" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/others/umbrel-nostr-7ae147e8-f5cd-46e1-861b-17c2ea1e08fd" target="_blank" rel="noopener" class="tutorial-item" title="Umbrel Nostr"><img src="assets/tutorials/node/umbrel-nostr.webp" alt="Umbrel Nostr" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/node/lightning-network/watch-tower-26937006-dfe5-404e-9ee4-e82e422c5cf2" target="_blank" rel="noopener" class="tutorial-item" title="Watch Tower"><img src="assets/tutorials/node/watch-tower.webp" alt="Watch Tower" loading="lazy"></a>
+                </div>
+            </div>
+
+            <!-- BUSINESS (24) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Business</h3>
+                    <span class="category-count">24</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/business/others/accounting-payments-cb4da704-8857-4301-bd8b-e776e6fde136" target="_blank" rel="noopener" class="tutorial-item" title="Accounting Payments"><img src="assets/tutorials/business/accounting-payments.webp" alt="Accounting" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/be-bop-d8c40a3b-9090-48e7-9ba7-235d0c17e5fa" target="_blank" rel="noopener" class="tutorial-item" title="Be-Bop"><img src="assets/tutorials/business/be-bop.webp" alt="Be-Bop" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/others/bitfinex-pro-c8ef7476-5f60-4205-935e-a545ced0022a" target="_blank" rel="noopener" class="tutorial-item" title="Bitfinex Pro"><img src="assets/tutorials/business/bitfinex-pro.webp" alt="Bitfinex Pro" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/breez-pos-76d6bf36-f4b5-422e-8579-edf149021525" target="_blank" rel="noopener" class="tutorial-item" title="Breez POS"><img src="assets/tutorials/business/breez-pos.webp" alt="Breez POS" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/others/btc-map-f4691fed-929e-4ffc-87db-f62658f343c6" target="_blank" rel="noopener" class="tutorial-item" title="BTC Map"><img src="assets/tutorials/business/btc-map.webp" alt="BTC Map" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/btcpay-server-928eb01e-824b-4b57-a3e8-8727633beddc" target="_blank" rel="noopener" class="tutorial-item" title="BTCPay Server"><img src="assets/tutorials/business/btcpay-server.webp" alt="BTCPay" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/btcpay-server-umbrel-68e1c535-4322-4507-a69c-9dfcbc36dfd1" target="_blank" rel="noopener" class="tutorial-item" title="BTCPay + Umbrel"><img src="assets/tutorials/business/btcpay-server-umbrel.webp" alt="BTCPay Umbrel" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/btcpay-usdt-plugin-48e81b31-89cb-4b7e-83ef-f2094af513c9" target="_blank" rel="noopener" class="tutorial-item" title="BTCPay USDT"><img src="assets/tutorials/business/btcpay-usdt-plugin.webp" alt="BTCPay USDT" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/coinos-b974680e-ec2f-4491-b4ba-85bf31553cae" target="_blank" rel="noopener" class="tutorial-item" title="Coinos"><img src="assets/tutorials/business/coinos.webp" alt="Coinos" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/others/divly-70af17c7-ab13-4b94-85b7-0e200832af36" target="_blank" rel="noopener" class="tutorial-item" title="Divly"><img src="assets/tutorials/business/divly.webp" alt="Divly" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/help-spend-btc-637d4252-cd09-4b9f-93e8-41726cf75ae8" target="_blank" rel="noopener" class="tutorial-item" title="Help Spend BTC"><img src="assets/tutorials/business/help-spend-btc.webp" alt="Help Spend" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/ibexpay-d0c2dd23-1b90-4594-87e9-a062657151b6" target="_blank" rel="noopener" class="tutorial-item" title="IBEX Pay"><img src="assets/tutorials/business/ibexpay.webp" alt="IBEX" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/others/kraken-pro-07b1c16c-d517-4bf7-9a78-b42dc0f21785" target="_blank" rel="noopener" class="tutorial-item" title="Kraken Pro"><img src="assets/tutorials/business/kraken-pro.webp" alt="Kraken Pro" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/others/lightning-smoke-machine-1a14c9e2-764f-4cbc-ab57-cf6c217a317d" target="_blank" rel="noopener" class="tutorial-item" title="LN Smoke Machine"><img src="assets/tutorials/business/lightning-smoke-machine.webp" alt="LN Smoke" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/lipa-business-2a133dc4-dbe7-4bff-8a6e-6b52cd1379c4" target="_blank" rel="noopener" class="tutorial-item" title="Lipa Business"><img src="assets/tutorials/business/lipa-business.webp" alt="Lipa Biz" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/others/lnbits-cdfe1e38-069a-4df9-a86b-ce01ef28f4c2" target="_blank" rel="noopener" class="tutorial-item" title="LNbits"><img src="assets/tutorials/business/lnbits.webp" alt="LNbits" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/others/lnbits-server-6a406046-3cef-4a64-a82b-8d8f0f82a192" target="_blank" rel="noopener" class="tutorial-item" title="LNbits Server"><img src="assets/tutorials/business/lnbits-server.webp" alt="LNbits Server" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/open-node-e69a0c1c-47f7-4932-8494-e6f26c3c9784" target="_blank" rel="noopener" class="tutorial-item" title="OpenNode"><img src="assets/tutorials/business/open-node.webp" alt="OpenNode" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/pay-with-flash-cc734560-1013-4208-b5cc-9a415a6062a2" target="_blank" rel="noopener" class="tutorial-item" title="Pay with Flash"><img src="assets/tutorials/business/pay-with-flash.webp" alt="Flash" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/speed-business-ef8625b8-61d6-4994-ae8c-b30797f76357" target="_blank" rel="noopener" class="tutorial-item" title="Speed Business"><img src="assets/tutorials/business/speed-business.webp" alt="Speed" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/swiss-bitcoin-pay-2-a78b057e-ed11-47ac-860c-71019fcb451a" target="_blank" rel="noopener" class="tutorial-item" title="Swiss Bitcoin Pay"><img src="assets/tutorials/business/swiss-bitcoin-pay-2.webp" alt="SBP" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/tiankii-1f17fb9b-0085-4d69-b0e9-f34dbe268207" target="_blank" rel="noopener" class="tutorial-item" title="Tiankii"><img src="assets/tutorials/business/tiankii.webp" alt="Tiankii" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/voltz-f3e886c5-8f07-4ac0-a960-da6ac54b5c4f" target="_blank" rel="noopener" class="tutorial-item" title="Voltz"><img src="assets/tutorials/business/voltz.webp" alt="Voltz" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/business/point-of-sale/wallet-of-satoshi-pos-efc9f266-cb21-49a8-94a8-5fe15a82eb07" target="_blank" rel="noopener" class="tutorial-item" title="WoS POS"><img src="assets/tutorials/business/wallet-of-satoshi-pos.webp" alt="WoS POS" loading="lazy"></a>
+                </div>
+            </div>
+
+            <!-- CONTRIBUTION (20) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Contribution</h3>
+                    <span class="category-count">20</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/contribution/resource/add-bet-178d9ed0-598d-45a0-aa66-7f147121e04e" target="_blank" rel="noopener" class="tutorial-item" title="Add BET"><img src="assets/tutorials/contribution/add-bet.webp" alt="Add BET" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/resource/add-book-d3bd9f9a-1859-4d81-8c55-0b720a8740c9" target="_blank" rel="noopener" class="tutorial-item" title="Add Book"><img src="assets/tutorials/contribution/add-book.webp" alt="Add Book" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/resource/add-builder-b5834c46-6dcc-4064-8d68-1ef529991d3d" target="_blank" rel="noopener" class="tutorial-item" title="Add Builder"><img src="assets/tutorials/contribution/add-builder.webp" alt="Add Builder" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/resource/add-conference-replay-3282deba-16ab-4dd9-8357-680902bfb527" target="_blank" rel="noopener" class="tutorial-item" title="Add Conference"><img src="assets/tutorials/contribution/add-conference-replay.webp" alt="Add Conf" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/resource/add-event-1d3df554-c2d8-4e93-853f-58f672c5e097" target="_blank" rel="noopener" class="tutorial-item" title="Add Event"><img src="assets/tutorials/contribution/add-event.webp" alt="Add Event" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/resource/add-podcast-7d66c440-d5f6-4a1f-b3f0-14ca4664f1c4" target="_blank" rel="noopener" class="tutorial-item" title="Add Podcast"><img src="assets/tutorials/contribution/add-podcast.webp" alt="Add Podcast" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/others/create-github-account-a75fc39d-f0d0-44dc-9cd5-cd94aee0c07c" target="_blank" rel="noopener" class="tutorial-item" title="Créer un compte GitHub"><img src="assets/tutorials/contribution/create-github-account.webp" alt="GitHub" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/others/create-teacher-profile-8ba9ba49-8fac-437a-a435-c38eebc8f8a4" target="_blank" rel="noopener" class="tutorial-item" title="Profil enseignant"><img src="assets/tutorials/contribution/create-teacher-profile.webp" alt="Teacher" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/others/github-desktop-work-environment-5862003b-9d76-47f5-a9e0-5ec74256a8ba" target="_blank" rel="noopener" class="tutorial-item" title="GitHub Desktop"><img src="assets/tutorials/contribution/github-desktop-work-environment.webp" alt="GH Desktop" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/others/local-deployment-of-pbn-platform-d60f87d2-ddc8-4283-89b3-8fe85ce57e17" target="_blank" rel="noopener" class="tutorial-item" title="Déploiement local PBN"><img src="assets/tutorials/contribution/local-deployment-of-pbn-platform.webp" alt="Local PBN" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/others/pbn-certificate-timestamping-dd16f8c0-00c1-45fd-8792-920612bed18f" target="_blank" rel="noopener" class="tutorial-item" title="PBN Certificate"><img src="assets/tutorials/contribution/pbn-certificate-timestamping.webp" alt="PBN Cert" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/others/pears-plan-b-academy-77f0ae28-28fc-4465-a9f1-1c6654711770" target="_blank" rel="noopener" class="tutorial-item" title="Pears PlanB Academy"><img src="assets/tutorials/contribution/pears-plan-b-academy.webp" alt="Pears PBA" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/proofreading-guidelines-52348db0-8cd0-4658-9de4-0e8c25bea1a0" target="_blank" rel="noopener" class="tutorial-item" title="Proofreading Guidelines"><img src="assets/tutorials/contribution/proofreading-guidelines.webp" alt="Proofread" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/proofreading-review-tutorial-28236c98-23b2-4efd-9563-953f08707017" target="_blank" rel="noopener" class="tutorial-item" title="Review Tutorial"><img src="assets/tutorials/contribution/proofreading-review-tutorial.webp" alt="Review" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/weblate-add-new-language-eef2f5c0-1aba-48a3-b8f0-a57feb761d86" target="_blank" rel="noopener" class="tutorial-item" title="Weblate New Language"><img src="assets/tutorials/contribution/weblate-add-new-language.webp" alt="Weblate Lang" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/weblate-translate-front-end-8213b931-650f-4efd-8f4e-9a8ae5ce6295" target="_blank" rel="noopener" class="tutorial-item" title="Weblate Front-End"><img src="assets/tutorials/contribution/weblate-translate-front-end.webp" alt="Weblate FE" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/write-tutorials-4d142a6a-9127-4ffb-9e0a-5aba29f169e2" target="_blank" rel="noopener" class="tutorial-item" title="Écrire des tutoriels"><img src="assets/tutorials/contribution/write-tutorials.webp" alt="Write Tutos" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/write-tutorials-git-expert-0ce1e490-c28f-4c51-b7e0-9a6ac9728410" target="_blank" rel="noopener" class="tutorial-item" title="Tutos Git Expert"><img src="assets/tutorials/contribution/write-tutorials-git-expert.webp" alt="Git Expert" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/write-tutorials-github-desktop-intermediate-4a36a052-1000-4191-890a-9a1dc65f8957" target="_blank" rel="noopener" class="tutorial-item" title="Tutos GitHub Desktop"><img src="assets/tutorials/contribution/write-tutorials-github-desktop-intermediate.webp" alt="GH Desktop" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/contribution/content/write-tutorials-github-web-beginner-e64f8fed-4c0b-4225-9ebb-7fc5f1c01a79" target="_blank" rel="noopener" class="tutorial-item" title="Tutos GitHub Web"><img src="assets/tutorials/contribution/write-tutorials-github-web-beginner.webp" alt="GH Web" loading="lazy"></a>
+                </div>
+            </div>
+
+            <!-- PRIVACY (18) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Privacy</h3>
+                    <span class="category-count">18</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/ashigaru-ricochet-e0bb1afe-becd-44a6-a940-88a463756589" target="_blank" rel="noopener" class="tutorial-item" title="Ashigaru Ricochet"><img src="assets/tutorials/privacy/ashigaru-ricochet.webp" alt="Ricochet" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/ashigaru-stonewall-033daa45-d42c-40e1-9511-cea89751c3d4" target="_blank" rel="noopener" class="tutorial-item" title="Ashigaru Stonewall"><img src="assets/tutorials/privacy/ashigaru-stonewall.webp" alt="Stonewall" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/ashigaru-stonewall-x2-05120280-f6f9-4e14-9fb8-c9e603f73e5b" target="_blank" rel="noopener" class="tutorial-item" title="Stonewall X2"><img src="assets/tutorials/privacy/ashigaru-stonewall-x2.webp" alt="Stonewall X2" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/ashigaru-stowaway-48a5c711-ee3d-44db-b812-c55913080eab" target="_blank" rel="noopener" class="tutorial-item" title="Ashigaru Stowaway"><img src="assets/tutorials/privacy/ashigaru-stowaway.webp" alt="Stowaway" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/ashigaru-terminal-9a0d46d3-33b9-4c64-84c5-bfa25b3a0add" target="_blank" rel="noopener" class="tutorial-item" title="Ashigaru Terminal"><img src="assets/tutorials/privacy/ashigaru-terminal.webp" alt="Terminal" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/ashigaru-whirlpool-e566803d-ab3f-4d98-9136-5462009262ef" target="_blank" rel="noopener" class="tutorial-item" title="Ashigaru Whirlpool"><img src="assets/tutorials/privacy/ashigaru-whirlpool.webp" alt="Whirlpool" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/explorer/bitfeed-14d99a59-71ee-4eb1-96f3-46b708adf55d" target="_blank" rel="noopener" class="tutorial-item" title="Bitfeed"><img src="assets/tutorials/privacy/bitfeed.webp" alt="Bitfeed" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/explorer/blockstream-explorer-39e8d0d8-2e58-4ef0-8c3b-f3d3fe774a6b" target="_blank" rel="noopener" class="tutorial-item" title="Blockstream Explorer"><img src="assets/tutorials/privacy/blockstream-explorer.webp" alt="Explorer" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/coin-control-83dceab4-6615-4b09-b284-05f413fad1ab" target="_blank" rel="noopener" class="tutorial-item" title="Coin Control"><img src="assets/tutorials/privacy/coin-control.webp" alt="Coin Control" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/coinjoin-coordinator-3e26b5be-d1f8-4253-9297-0e163c19b387" target="_blank" rel="noopener" class="tutorial-item" title="CoinJoin Coordinator"><img src="assets/tutorials/privacy/coinjoin-coordinator.webp" alt="CoinJoin" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/joinmarket-4581d8b0-0888-45c2-9545-d0a298b36f98" target="_blank" rel="noopener" class="tutorial-item" title="JoinMarket"><img src="assets/tutorials/privacy/joinmarket.webp" alt="JoinMarket" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/joinstr-37d85631-40d3-4203-abc3-3d95a078d7c3" target="_blank" rel="noopener" class="tutorial-item" title="Joinstr"><img src="assets/tutorials/privacy/joinstr.webp" alt="Joinstr" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/explorer/mempool-space-f3e468a1-92f1-43ce-b2e4-c3298fa0e02f" target="_blank" rel="noopener" class="tutorial-item" title="Mempool.space"><img src="assets/tutorials/privacy/mempool-space.webp" alt="Mempool" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/payjoin-848b6a23-deb2-4c5f-a27e-93e2f842140f" target="_blank" rel="noopener" class="tutorial-item" title="Payjoin"><img src="assets/tutorials/privacy/payjoin.webp" alt="Payjoin" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/paynym-bip47-a492a70b-50eb-4f95-a766-bae2c5535093" target="_blank" rel="noopener" class="tutorial-item" title="PayNym BIP47"><img src="assets/tutorials/privacy/paynym-bip47.webp" alt="PayNym" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/remix-whirlpool-2b887bd9-8a6a-4dca-8aa9-a1c33682b0aa" target="_blank" rel="noopener" class="tutorial-item" title="Remix Whirlpool"><img src="assets/tutorials/privacy/remix-whirlpool.webp" alt="Remix" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/sparrow-stonewall-6fcfd679-7038-4ee2-8bf7-de76a72f9392" target="_blank" rel="noopener" class="tutorial-item" title="Sparrow Stonewall"><img src="assets/tutorials/privacy/sparrow-stonewall.webp" alt="Sparrow SW" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/privacy/on-chain/utxo-labelling-d997f80f-8a96-45b5-8a4e-a3e1b7788c52" target="_blank" rel="noopener" class="tutorial-item" title="UTXO Labelling"><img src="assets/tutorials/privacy/utxo-labelling.webp" alt="UTXO Labels" loading="lazy"></a>
+                </div>
+            </div>
+
+            <!-- MINING (12) -->
+            <div class="tutorial-category fade-up">
+                <div class="category-header">
+                    <h3 class="category-title">Mining</h3>
+                    <span class="category-count">12</span>
+                </div>
+                <div class="tutorial-grid">
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/attakai-0d177e6b-e167-4b25-8e38-4ec74213d1fb" target="_blank" rel="noopener" class="tutorial-item" title="Attakai"><img src="assets/tutorials/mining/attakai.webp" alt="Attakai" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/bitaxe-d317e1a7-d775-401d-85df-51f4f2217566" target="_blank" rel="noopener" class="tutorial-item" title="Bitaxe"><img src="assets/tutorials/mining/bitaxe.webp" alt="Bitaxe" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/braiins-mini-miner-f5aec001-fb05-4e89-b3b2-a31abec1253c" target="_blank" rel="noopener" class="tutorial-item" title="Braiins Mini Miner"><img src="assets/tutorials/mining/braiins-mini-miner.webp" alt="Braiins" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/pool/braiins-pool-557be706-35a9-4375-a563-d55ab5c69f55" target="_blank" rel="noopener" class="tutorial-item" title="Braiins Pool"><img src="assets/tutorials/mining/braiins-pool.webp" alt="Braiins Pool" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/canaan-avalon-mini-f2185435-10a3-4d7b-b88f-f1a489babab7" target="_blank" rel="noopener" class="tutorial-item" title="Canaan Avalon Mini"><img src="assets/tutorials/mining/canaan-avalon-mini.webp" alt="Avalon Mini" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/canaan-avalon-nano-3f6ac96e-ea8a-4dee-9b9b-13875824c9a6" target="_blank" rel="noopener" class="tutorial-item" title="Canaan Avalon Nano"><img src="assets/tutorials/mining/canaan-avalon-nano.webp" alt="Avalon Nano" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/pool/f2pool-0972fbfc-1726-4026-bd0c-89a5516283bb" target="_blank" rel="noopener" class="tutorial-item" title="F2Pool"><img src="assets/tutorials/mining/f2pool.webp" alt="F2Pool" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/nerdaxe-gamma-9d0e605a-63c6-40e9-85af-30ded31bf3bc" target="_blank" rel="noopener" class="tutorial-item" title="NerdAxe Gamma"><img src="assets/tutorials/mining/nerdaxe-gamma.webp" alt="NerdAxe" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/nerdminer-c9826fd9-c2b4-4d1e-8c78-809122de1654" target="_blank" rel="noopener" class="tutorial-item" title="NerdMiner"><img src="assets/tutorials/mining/nerdminer.webp" alt="NerdMiner" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/hardware/nerdqaxe-94a3bbb9-ce98-421a-86ea-bd985ca10a42" target="_blank" rel="noopener" class="tutorial-item" title="NerdQAxe"><img src="assets/tutorials/mining/nerdqaxe.webp" alt="NerdQAxe" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/pool/ocean-pool-30c9e2c9-2364-44a1-bae0-2afbdb8b1c9c" target="_blank" rel="noopener" class="tutorial-item" title="Ocean Pool"><img src="assets/tutorials/mining/ocean-pool.webp" alt="Ocean Pool" loading="lazy"></a>
+                    <a href="https://planb.academy/fr/tutorials/mining/pool/public-pool-42b9e1b5-722d-471d-b1e3-9ca758065be1" target="_blank" rel="noopener" class="tutorial-item" title="Public Pool"><img src="assets/tutorials/mining/public-pool.webp" alt="Public Pool" loading="lazy"></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logos/logo-db.png" alt="Découvre Bitcoin" class="footer-logo">
+                <p class="footer-tagline">Éducation Bitcoin pour particuliers, entreprises et institutions depuis 2019</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="mailto:contact@decouvrebitcoin.com">contact@decouvrebitcoin.com</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Légal</h4>
+                <div class="footer-links">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="manifeste.html">Manifeste</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Réseaux</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="Twitter/X">𝕏</a>
+                    <a href="#" class="social-link" title="Nostr">N</a>
+                    <a href="#" class="social-link" title="GitHub">GH</a>
+                    <a href="#" class="social-link" title="Instagram">IG</a>
+                    <a href="#" class="social-link" title="YouTube">YT</a>
+                    <a href="#" class="social-link" title="Facebook">FB</a>
+                    <a href="#" class="social-link" title="TikTok">TT</a>
+                    <a href="#" class="social-link" title="LinkedIn">LI</a>
+                    <a href="#" class="social-link" title="Discord">DC</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Construit par Rogzy et l'équipe Découvre Bitcoin</p>
+            <p>© 2019-2026 Découvre Bitcoin. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
