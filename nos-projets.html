@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Projets — Découvre Bitcoin</title>
+    <meta name="description" content="Tous les projets de Découvre Bitcoin : PlanB Academy, PlanB Network, Node Nation, et bien plus.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        (function() {
+            var t = localStorage.getItem('theme');
+            if (t) document.documentElement.setAttribute('data-theme', t);
+            else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark');
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- ====== HEADER ====== -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="header-logo">
+                <img src="assets/logos/logo-db.png" alt="Découvre Bitcoin">
+            </a>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="cours.html" class="nav-link">Cours</a>
+                <a href="tutoriels.html" class="nav-link">Tutoriels</a>
+                <a href="notre-histoire.html" class="nav-link">Notre histoire</a>
+                <a href="nos-projets.html" class="nav-link active">Nos projets</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <a href="https://planb.academy/fr/courses/2b7dc507-81e3-4b70-88e6-41ed44239966" target="_blank" rel="noopener" class="btn btn-primary header-cta">Formation débutant</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="nav-link">Accueil</a>
+            <a href="cours.html" class="nav-link">Cours</a>
+            <a href="tutoriels.html" class="nav-link">Tutoriels</a>
+            <a href="notre-histoire.html" class="nav-link">Notre histoire</a>
+            <a href="nos-projets.html" class="nav-link active">Nos projets</a>
+            <a href="https://planb.academy/fr/courses/2b7dc507-81e3-4b70-88e6-41ed44239966" target="_blank" rel="noopener" class="btn btn-primary">Formation débutant</a>
+        </div>
+    </header>
+
+    <!-- ====== PROJETS ====== -->
+    <section class="section" style="padding-top: calc(var(--header-height) + var(--space-2xl))">
+        <div class="container">
+            <h1 class="section-title fade-up">Nos Projets</h1>
+            <p class="section-subtitle fade-up">L'ensemble des initiatives développées par Découvre Bitcoin — actives, sur demande ou archivées.</p>
+
+            <!-- PROJETS ACTIFS -->
+            <div class="accordion-section-title">Projets actifs</div>
+            <div class="accordion fade-up">
+
+                <!-- PlanB Academy -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">
+                                <img src="assets/logos/logo-planb.jpeg" alt="PlanB Academy">
+                            </div>
+                            <div>
+                                <h3>PlanB Academy</h3>
+                                <span class="accordion-subtitle">L'université Bitcoin mondiale et multilingue</span>
+                            </div>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-active">Actif</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/planb-academy-cover.png" alt="PlanB Academy — Plateforme de cours Bitcoin">
+                            </div>
+                            <p>PlanB Academy est la plateforme d'e-learning de référence dédiée à Bitcoin. Elle propose un catalogue complet de cours structurés — du parcours débutant aux formations avancées en cryptographie, développement, mining et sécurité — le tout accessible gratuitement et disponible en <strong>37 langues</strong>. Conçue pour les particuliers comme pour les institutions, la plateforme offre des parcours certifiants, des classes en direct avec des experts, et un système de progression adapté à chaque niveau. PlanB Academy collabore avec des universités, entreprises et organisations gouvernementales pour démocratiser la connaissance Bitcoin à l'échelle mondiale.</p>
+                            <div class="project-stats-grid">
+                                <div class="project-stat">
+                                    <span class="project-stat-number">50+</span>
+                                    <span class="project-stat-label">cours disponibles</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">600h</span>
+                                    <span class="project-stat-label">de contenu éducatif</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">37</span>
+                                    <span class="project-stat-label">langues disponibles</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">20</span>
+                                    <span class="project-stat-label">partenaires institutionnels</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://planb.academy/fr" target="_blank" rel="noopener" class="project-explore-link">
+                                    Visiter PlanB Academy <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PlanB Network -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">
+                                <img src="assets/logos/logo-planb.jpeg" alt="PlanB Network">
+                            </div>
+                            <div>
+                                <h3>PlanB Network</h3>
+                                <span class="accordion-subtitle">Scaling Bitcoin adoption worldwide</span>
+                            </div>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-active">Actif</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/planb-network-cover.png" alt="PlanB Network — Scaling Bitcoin adoption">
+                            </div>
+                            <p>PlanB Network est l'infrastructure communautaire open-source qui connecte les bitcoiners et les builders à travers le monde. Le projet structure un véritable réseau mondial grâce à ses <strong>Hubs</strong> — des espaces physiques dédiés à Bitcoin implantés sur plusieurs continents — et son <strong>Fund</strong> qui soutient financièrement les communautés locales, les conférences et les initiatives grassroots. L'objectif : créer un maillage global de communautés souveraines, connectées entre elles, pour accélérer l'adoption de Bitcoin partout dans le monde.</p>
+                            <div class="project-stats-grid">
+                                <div class="project-stat">
+                                    <span class="project-stat-number">150+</span>
+                                    <span class="project-stat-label">communautés dans le monde</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">14</span>
+                                    <span class="project-stat-label">hubs physiques</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">30+</span>
+                                    <span class="project-stat-label">conférences soutenues</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">Open-source</span>
+                                    <span class="project-stat-label">infrastructure communautaire</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://planb.network" target="_blank" rel="noopener" class="project-explore-link">
+                                    Visiter PlanB Network <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Node Nation -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">
+                                <img src="assets/projects/node-nation-logo.jpg" alt="Node Nation">
+                            </div>
+                            <div>
+                                <h3>Node Nation</h3>
+                                <span class="accordion-subtitle">High-school national program — El Salvador</span>
+                            </div>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-active">Actif</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/node-nation-cover.png" alt="Node Nation — Classroom in El Salvador">
+                            </div>
+                            <p>The Node Nation initiative is a high school program launched in 2023 in El Salvador. In collaboration with local educator Pupusas G, the Bitcoin Office, and DécouvreBitcoin, this program aims to set up Bitcoin nodes in schools to help students master Bitcoin knowledge in a highly engaging way. With the help of a local team of educators, this initiative has already been implemented in more than 30 high schools across the country and aims to scale to 5,000 public schools.</p>
+                            <div class="project-stats-grid">
+                                <div class="project-stat">
+                                    <span class="project-stat-number">30</span>
+                                    <span class="project-stat-label">high schools across the country</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">+1 500</span>
+                                    <span class="project-stat-label">students</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">Local team</span>
+                                    <span class="project-stat-label">of educators</span>
+                                </div>
+                                <div class="project-stat">
+                                    <span class="project-stat-number">Since 2023</span>
+                                    <span class="project-stat-label">active program</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/NodeNationSV" target="_blank" rel="noopener" class="project-explore-link">
+                                    Explorer ce projet <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programme Ambassadeurs -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">🤝</div>
+                            <h3>Programme Ambassadeurs / Communautés</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-active">Actif</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/maps-cover.png" alt="BTC Map — Communautés Bitcoin dans le monde">
+                            </div>
+                            <p>Découvre Bitcoin soutient les ambassadeurs Bitcoin qui créent des noyaux de bitcoiners partout en France et dans le monde. Le programme accompagne les communautés locales en organisant des meetups, des ateliers pratiques et en fournissant des ressources éducatives gratuites. Toutes les communautés sont référencées sur BTC Map, permettant à chacun de trouver un groupe Bitcoin près de chez soi.</p>
+                            <div class="project-links">
+                                <a href="https://btcmap.org" target="_blank" rel="noopener" class="project-explore-link">
+                                    Voir sur BTC Map <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conférences -->
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">🎤</div>
+                            <h3>Conférences</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-active">Actif</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="confernece.jpg" alt="Conférences Découvre Bitcoin">
+                            </div>
+                            <p>Nous intervenons dans des conférences à travers le monde, des séminaires et des présentations universitaires pour quiconque le demande — partenaires clés, institutions et communautés. Nous sommes ouverts à de nouvelles collaborations business.</p>
+                            <p>Si vous souhaitez que Rogzy fasse une présentation, contactez-nous : <a href="mailto:contact@decouvrebitcoin.com" style="color: var(--brand-orange); font-weight: 600;">contact@decouvrebitcoin.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SUR DEMANDE -->
+            <div class="accordion-section-title">Sur demande</div>
+            <div class="accordion fade-up">
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">💼</div>
+                            <h3>Formations B2B</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-on-demand">Sur demande</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>Plus de 30 organisations accompagnées — PME, grands groupes et institutions gouvernementales — dans leur compréhension et leur intégration de Bitcoin. Programmes de formation sur mesure.</p>
+                            <p>Contact : <a href="mailto:rogzy@decouvrebitcoin.com" style="color: var(--brand-orange); font-weight: 600;">rogzy@decouvrebitcoin.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EN PAUSE -->
+            <div class="accordion-section-title">En pause</div>
+            <div class="accordion fade-up">
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">⛏️</div>
+                            <h3>Attakai (Home Mining)</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-paused">À l'arrêt</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/homemining-cover.png" alt="Attakai — Home Mining avec Antminer S9 et NerdMiner">
+                            </div>
+                            <p>Attakai était un projet permettant de miner du Bitcoin depuis chez soi tout en chauffant son logement. Le concept : transformer un Antminer S9 en radiateur connecté, contribuant à la sécurité du réseau Bitcoin tout en produisant de la chaleur utile. Le projet proposait une formation 100% gratuite et un kit de démarrage. La communauté de "Pleb Miners" francophones s'organisait sur Discord et Telegram. Projet actuellement en pause — les tutoriels et le cours Attakai restent disponibles sur PlanB Academy.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">📺</div>
+                            <h3>Chaîne YouTube</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-paused">À l'arrêt</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="youtube.png" alt="Chaîne YouTube Découvre Bitcoin">
+                            </div>
+                            <p>Nous avons créé plus de <strong>350 vidéos</strong> — cours complets, interviews, Q&A, podcasts et bien plus — pour éduquer les gens sur Bitcoin et les technologies souveraines. La chaîne YouTube est actuellement en standby, mais toutes les vidéos restent pertinentes et accessibles via <a href="https://planb.academy/fr" target="_blank" rel="noopener" style="color: var(--brand-orange); font-weight: 600;">PlanB Academy</a> ou directement sur <a href="https://www.youtube.com/@decouvrebitcoin" target="_blank" rel="noopener" style="color: var(--brand-orange); font-weight: 600;">YouTube</a>.</p>
+                            <p>Merci à tous ceux qui nous ont soutenus. Ce fut une aventure incroyable. On se retrouve bientôt.</p>
+                            <div class="project-links">
+                                <a href="https://www.youtube.com/@decouvrebitcoin" target="_blank" rel="noopener" class="project-explore-link">
+                                    Voir la chaîne YouTube <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">🛍️</div>
+                            <h3>E-commerce / Shop</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-paused">À l'arrêt</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/shop-cover.png" alt="Boutique DécouvreBitcoin — Collection ∞/21">
+                            </div>
+                            <p>La boutique en ligne DécouvreBitcoin proposait la collection <strong>∞/21</strong> — t-shirts, pulls et casquettes arborant le symbole de la rareté absolue de Bitcoin. Le shop vendait également du matériel de sécurité, des kits de minage (NerdMiner), des livres Bitcoin en français et des posters. Actuellement en pause, les collections précédentes sont devenues des éditions limitées.</p>
+                            <div class="project-links">
+                                <a href="https://bitcoinbazar.fr/" target="_blank" rel="noopener" class="project-explore-link">
+                                    Voir la boutique <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TERMINÉS -->
+            <div class="accordion-section-title">Projets terminés — Merci à ceux qui y ont cru</div>
+            <div class="accordion fade-up">
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">🎙️</div>
+                            <h3>Podcasts</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-discontinued">Discontinued</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/podcast-cover.png" alt="Podcasts DécouvreBitcoin — Space Kek, La Ligne Orange, L'Entonnoir du Bitcoin">
+                            </div>
+                            <p>Découvre Bitcoin a produit trois émissions de podcast. <strong>La Ligne Orange</strong> proposait des interviews avec les acteurs clés de l'écosystème Bitcoin — entrepreneurs et innovateurs partageant leurs parcours et visions. <strong>L'Entonnoir du Bitcoin</strong> couvrait l'actualité et les tendances Bitcoin avec analyses d'experts. <strong>Space Kek</strong> explorait les innovations techniques du protocole, la cryptographie et les améliorations de sécurité. Les trois émissions étaient disponibles sur Spotify, Apple Podcasts, Google Podcasts et Deezer. Les épisodes restent accessibles en archives.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header" aria-expanded="false">
+                        <div class="accordion-header-left">
+                            <div class="accordion-thumb">📚</div>
+                            <h3>Publications / Éditions</h3>
+                        </div>
+                        <div class="accordion-header-right">
+                            <span class="status-tag status-discontinued">Discontinued</span>
+                            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                        </div>
+                    </button>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <div class="project-cover">
+                                <img src="assets/projects/publications-cover.png" alt="Publications DécouvreBitcoin — The TimeChain Codex et DB Yearbook">
+                            </div>
+                            <p>Découvre Bitcoin a produit plusieurs publications originales au fil des années. Parmi elles : <strong>Le Parcours Bitcoin</strong>, un livre issu des 21 posters géants (150×200 cm) créés pour Surfin' Bitcoin 2021 au Casino de Biarritz, offrant une introduction complète à Bitcoin en 21 chapitres. En 2023, le <strong>DB Yearbook</strong> a rassemblé plus de 45 pages de témoignages de la communauté francophone et retracé les moments forts de l'année. La boutique proposait également une sélection de livres Bitcoin en français. Aucun nouveau projet de publication n'est prévu pour le moment.</p>
+                            <div class="project-links">
+                                <a href="https://web.archive.org/web/20260807122756/https://decouvrebitcoin.fr/publication/" target="_blank" rel="noopener" class="project-explore-link">
+                                    Voir les publications <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logos/logo-db.png" alt="Découvre Bitcoin" class="footer-logo">
+                <p class="footer-tagline">Éducation Bitcoin pour particuliers, entreprises et institutions depuis 2019</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="mailto:contact@decouvrebitcoin.com">contact@decouvrebitcoin.com</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Légal</h4>
+                <div class="footer-links">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="manifeste.html">Manifeste</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Réseaux</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="Twitter/X">𝕏</a>
+                    <a href="#" class="social-link" title="Nostr">N</a>
+                    <a href="#" class="social-link" title="GitHub">GH</a>
+                    <a href="#" class="social-link" title="Instagram">IG</a>
+                    <a href="#" class="social-link" title="YouTube">YT</a>
+                    <a href="#" class="social-link" title="Facebook">FB</a>
+                    <a href="#" class="social-link" title="TikTok">TT</a>
+                    <a href="#" class="social-link" title="LinkedIn">LI</a>
+                    <a href="#" class="social-link" title="Discord">DC</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Construit par Rogzy et l'équipe Découvre Bitcoin</p>
+            <p>© 2019-2026 Découvre Bitcoin. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

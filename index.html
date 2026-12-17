@@ -1,58 +1,297 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Découvre Bitcoin · nouvelle vitrine bientôt</title>
-<meta name="description" content="Découvre Bitcoin prépare son nouveau site. En attendant, retrouve nos vidéos sur YouTube et nos formations sur Plan ₿ Academy.">
-<meta name="robots" content="noindex">
-<link rel="icon" href="img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="img/favicon-192.png">
-<style>
-@font-face{font-family:"Archivo";src:url(fonts/Archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+20BF,U+2122,U+2191,U+2193,U+2212}
-@font-face{font-family:"Archivo";src:url(fonts/Archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
-@font-face{font-family:"JetBrains Mono";src:url(fonts/JetBrainsMono-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{--creme:#f6efe2;--encre:#16120d;--gris:#6f655a;--trait:#d9ccb6;--orange:#f7931a;--orange-texte:#b85a00;
-  --display:"Archivo",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;--g:clamp(16px,5vw,72px)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{overflow-x:hidden}
-body{background:var(--creme);color:var(--encre);font:400 17px/1.6 var(--display);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow-x:hidden}
-::selection{background:var(--orange)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-header,main{width:100%;max-width:1100px;margin:0 auto;padding:0 var(--g)}
-header{padding-top:28px;display:flex;align-items:center;gap:12px;font:850 15px/1 var(--display);font-stretch:62%;text-transform:uppercase;letter-spacing:.02em}
-header img{width:46px;height:45px}
-main{flex:1;display:flex;overflow:hidden;flex-direction:column;justify-content:center;padding-top:48px;padding-bottom:48px;position:relative}
-.tag{display:inline-flex;align-items:center;gap:10px;font:500 12px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--orange-texte)}
-.tag::before{content:"";width:9px;height:9px;background:var(--orange);animation:clignote 1.6s steps(2) infinite}
-@keyframes clignote{50%{opacity:0}}
-h1{margin:22px 0 24px;font:850 clamp(44px,9vw,120px)/.9 var(--display);font-stretch:62%;text-transform:uppercase;letter-spacing:-.005em}
-h1 span{color:var(--orange)}
-.lead{font-size:clamp(17px,1.6vw,20px);line-height:1.5;max-width:32em}
-.liens{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.btn{display:inline-flex;align-items:center;gap:14px;padding:18px 26px;background:var(--orange);color:var(--encre);text-decoration:none;
-  font:800 15px/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;transition:transform .18s}
-.btn.ligne{background:none;box-shadow:inset 0 0 0 2px var(--encre)}
-.btn:hover{transform:translateY(-2px)}
-.cercle{position:absolute;right:0;top:50%;width:min(46vw,520px);transform:translateY(-50%);z-index:-1;opacity:.9;animation:tourne 60s linear infinite}
-@keyframes tourne{to{transform:translateY(-50%) rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media (max-width:640px){.cercle{width:80vw;right:-20vw;opacity:.45}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Découvre Bitcoin — Éducation Bitcoin depuis 2019</title>
+    <meta name="description" content="Découvre Bitcoin accompagne particuliers, entreprises et institutions depuis 2019. Formations, cours et ressources sur la sécurité, la vie privée et l'adoption de Bitcoin.">
+    <meta property="og:title" content="Découvre Bitcoin">
+    <meta property="og:description" content="Éducation Bitcoin pour particuliers, entreprises et institutions depuis 2019">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        (function() {
+            var t = localStorage.getItem('theme');
+            if (t) document.documentElement.setAttribute('data-theme', t);
+            else if (window.matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.setAttribute('data-theme', 'dark');
+        })();
+    </script>
 </head>
 <body>
-<header><img src="img/lapin.png" alt="" width="46" height="45"><span>Découvre<br>Bitcoin</span></header>
-<main>
-  <svg class="cercle" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="none" stroke="#f7931a" stroke-width="1.2" stroke-dasharray="3 9"/><circle cx="100" cy="100" r="72" fill="none" stroke="#f7931a" stroke-width=".6"/><circle cx="100" cy="100" r="40" fill="none" stroke="#f7931a" stroke-width=".4" stroke-dasharray="1 5"/></svg>
-  <p class="tag">Site en construction</p>
-  <h1>Nouvelle vitrine,<br><span>bientôt.</span></h1>
-  <p class="lead">On reconstruit Découvre Bitcoin de zéro : plus simple, plus clair, pour faire tes premiers pas dans Bitcoin. En attendant, retrouve nos vidéos sur YouTube et nos formations gratuites sur Plan ₿ Academy, ou rejoins une communauté Bitcoin près de chez toi.</p>
-  <div class="liens">
-    <a class="btn" href="https://www.youtube.com/@decouvrebitcoin" rel="noopener">Les vidéos YouTube ↗</a>
-    <a class="btn ligne" href="https://planb.academy/fr" rel="noopener">Les formations Plan ₿ Academy ↗</a>
-    <a class="btn ligne" href="https://btcmap.org/communities/map#5.10/46.66961/2.48613" rel="noopener">Rejoindre une communauté Bitcoin ↗</a>
-  </div>
-</main>
+
+    <!-- ====== HEADER ====== -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="header-logo">
+                <img src="assets/logos/logo-db.png" alt="Découvre Bitcoin">
+            </a>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link active">Accueil</a>
+                <a href="cours.html" class="nav-link">Cours</a>
+                <a href="tutoriels.html" class="nav-link">Tutoriels</a>
+                <a href="notre-histoire.html" class="nav-link">Notre histoire</a>
+                <a href="nos-projets.html" class="nav-link">Nos projets</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">
+                    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <a href="https://planb.academy/fr/courses/2b7dc507-81e3-4b70-88e6-41ed44239966" target="_blank" rel="noopener" class="btn btn-primary header-cta">Formation débutant</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="nav-link active">Accueil</a>
+            <a href="cours.html" class="nav-link">Cours</a>
+            <a href="tutoriels.html" class="nav-link">Tutoriels</a>
+            <a href="notre-histoire.html" class="nav-link">Notre histoire</a>
+            <a href="nos-projets.html" class="nav-link">Nos projets</a>
+            <a href="https://planb.academy/fr/courses/2b7dc507-81e3-4b70-88e6-41ed44239966" target="_blank" rel="noopener" class="btn btn-primary">Formation débutant</a>
+        </div>
+    </header>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero section--blue">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1 class="hero-title">La référence <span class="highlight">éducation Bitcoin</span> depuis 2019</h1>
+                <p class="hero-description">Nous accompagnons particuliers, entreprises et institutions dans leur compréhension de Bitcoin — sécurité, vie privée, adoption et souveraineté.</p>
+                <a href="https://planb.academy/fr/courses/2b7dc507-81e3-4b70-88e6-41ed44239966" target="_blank" rel="noopener" class="btn btn-white">Commencer avec Bitcoin 101 →</a>
+            </div>
+            <div class="hero-image">
+                <img src="assets/illustrations/salle-de-cours.png" alt="Salle de cours Bitcoin">
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== PARTENAIRES ====== -->
+    <section class="section">
+        <div class="container text-center">
+            <h2 class="section-title fade-up">Nos partenaires</h2>
+            <p class="section-subtitle fade-up">Ils nous font confiance et soutiennent notre mission éducative.</p>
+
+            <div class="partners-main fade-up">
+                <div class="partner-main-item">
+                    <img src="assets/partners/tether-logo.webp" alt="Tether">
+                </div>
+                <div class="partner-main-item">
+                    <img src="assets/partners/fulgur-ventures-logo.webp" alt="Fulgur Ventures">
+                </div>
+                <div class="partner-main-item">
+                    <img src="assets/partners/blockstream-logo.webp" alt="Blockstream">
+                </div>
+                <div class="partner-main-item partner-text-only">
+                    Gouv. du Salvador
+                </div>
+            </div>
+
+            <div class="partners-builders fade-up">
+                <div class="partner-builder-item">
+                    <img src="assets/partners/btcpay-serveur-logo.webp" alt="BTCPay Server">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/liana-logo.webp" alt="Liana">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/galoy-logo.webp" alt="Galoy">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/boltz-logo.webp" alt="Boltz">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/trezor-logo.webp" alt="Trezor">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/bitbox-logo.webp" alt="BitBox">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/ln-markets-logo.webp" alt="LN Markets">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/bitfinex-logo.webp" alt="Bitfinex">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/jan3-logo.webp" alt="Jan3">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/acinq-logo.webp" alt="ACINQ">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/ledger-logo.webp" alt="Ledger">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/bull-bitcoin-logo.webp" alt="Bull Bitcoin">
+                </div>
+                <div class="partner-builder-item">
+                    <img src="assets/partners/coinkite-logo.webp" alt="Coinkite">
+                </div>
+            </div>
+
+            <div class="partners-community fade-up">
+                <!-- TODO: Ajouter ~40 logos partenaires communautaires -->
+                <!-- Format: <span class="partner-community-item">Nom</span> -->
+                <!-- Ou avec logo: <div class="partner-community-item"><img src="assets/partners/xxx-logo.webp" alt="Nom"></div> -->
+                <span class="partner-community-item">Partenaire 1</span>
+                <span class="partner-community-item">Partenaire 2</span>
+                <span class="partner-community-item">Partenaire 3</span>
+                <span class="partner-community-item">Partenaire 4</span>
+                <span class="partner-community-item">Partenaire 5</span>
+                <span class="partner-community-item">Partenaire 6</span>
+                <span class="partner-community-item">Partenaire 7</span>
+                <span class="partner-community-item">Partenaire 8</span>
+                <span class="partner-community-item">Partenaire 9</span>
+                <span class="partner-community-item">Partenaire 10</span>
+                <span class="partner-community-item">Partenaire 11</span>
+                <span class="partner-community-item">Partenaire 12</span>
+                <span class="partner-community-item">Partenaire 13</span>
+                <span class="partner-community-item">Partenaire 14</span>
+                <span class="partner-community-item">Partenaire 15</span>
+                <span class="partner-community-item">Partenaire 16</span>
+                <span class="partner-community-item">Partenaire 17</span>
+                <span class="partner-community-item">Partenaire 18</span>
+                <span class="partner-community-item">Partenaire 19</span>
+                <span class="partner-community-item">Partenaire 20</span>
+                <span class="partner-community-item">Partenaire 21</span>
+                <span class="partner-community-item">Partenaire 22</span>
+                <span class="partner-community-item">Partenaire 23</span>
+                <span class="partner-community-item">Partenaire 24</span>
+                <span class="partner-community-item">Partenaire 25</span>
+                <span class="partner-community-item">Partenaire 26</span>
+                <span class="partner-community-item">Partenaire 27</span>
+                <span class="partner-community-item">Partenaire 28</span>
+                <span class="partner-community-item">Partenaire 29</span>
+                <span class="partner-community-item">Partenaire 30</span>
+                <span class="partner-community-item">Partenaire 31</span>
+                <span class="partner-community-item">Partenaire 32</span>
+                <span class="partner-community-item">Partenaire 33</span>
+                <span class="partner-community-item">Partenaire 34</span>
+                <span class="partner-community-item">Partenaire 35</span>
+                <span class="partner-community-item">Partenaire 36</span>
+                <span class="partner-community-item">Partenaire 37</span>
+                <span class="partner-community-item">Partenaire 38</span>
+                <span class="partner-community-item">Partenaire 39</span>
+                <span class="partner-community-item">Partenaire 40</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== NOS SOLUTIONS ====== -->
+    <section class="section section--alt section--compact">
+        <div class="container">
+            <h2 class="section-title fade-up">Nos solutions déjà sur le marché</h2>
+            <p class="section-subtitle fade-up">Depuis 2019, nous avons accompagné de nombreux partenaires dans le déploiement, la mise en place et l'exécution de stratégies Bitcoin à l'échelle mondiale.</p>
+            <div class="solutions-grid fade-up">
+                <span class="solution-pill">🌐 Plateforme e-learning Bitcoin mondiale</span>
+                <span class="solution-pill">🏛️ Programmes éducatifs pour institutions</span>
+                <span class="solution-pill">🎤 Conférences et séminaires B2B</span>
+                <span class="solution-pill">💻 Développement de solutions software</span>
+                <span class="solution-pill">📚 Production de contenu éducatif</span>
+                <a href="mailto:contact@decouvrebitcoin.com" class="solution-pill solution-pill--cta">✦ Une solution sur mesure ? Contactez-nous</a>
+            </div>
+            <div class="solutions-footer fade-up">
+                <a href="nos-projets.html" class="project-explore-link">Voir nos projets passés <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== STATS ====== -->
+    <section class="section section--blue section--compact">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-up">
+                    <div class="stat-number">45 000+</div>
+                    <div class="stat-label">Étudiants formés</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <div class="stat-number">250+</div>
+                    <div class="stat-label">Cours & tutoriels</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Partenaires</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <div class="stat-number">160+</div>
+                    <div class="stat-label">Contributeurs</div>
+                </div>
+                <div class="stat-item fade-up">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">Langues disponibles</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== VISION ====== -->
+    <section class="section section--blue-dark">
+        <div class="container">
+            <h2 class="section-title fade-up">Deux projets phares</h2>
+            <p class="section-subtitle fade-up">L'expertise de Découvre Bitcoin se concentre aujourd'hui sur deux initiatives structurantes pour l'éducation Bitcoin à l'échelle mondiale.</p>
+            <div class="vision-grid fade-up">
+                <div class="vision-card">
+                    <div class="vision-card-logo">🎓</div>
+                    <h3>PlanB Academy</h3>
+                    <p>Une université mondiale multilingue proposant plus de 200 cours sur Bitcoin. La plateforme de e-learning de référence pour se former.</p>
+                    <a href="https://planb.academy/fr" target="_blank" rel="noopener" class="btn btn-ghost">Découvrir PlanB Academy →</a>
+                </div>
+                <div class="vision-card">
+                    <div class="vision-card-logo">🌐</div>
+                    <h3>PlanB Network</h3>
+                    <p>Le réseau open-source qui connecte les communautés Bitcoin à travers le monde. Infrastructure éducative libre et collaborative.</p>
+                    <a href="https://planb.network" target="_blank" rel="noopener" class="btn btn-ghost">Découvrir PlanB Network →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/logos/logo-db.png" alt="Découvre Bitcoin" class="footer-logo">
+                <p class="footer-tagline">Éducation Bitcoin pour particuliers, entreprises et institutions depuis 2019</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="footer-links">
+                    <a href="mailto:contact@decouvrebitcoin.com">contact@decouvrebitcoin.com</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Légal</h4>
+                <div class="footer-links">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="manifeste.html">Manifeste</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Réseaux</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="Twitter/X">𝕏</a>
+                    <a href="#" class="social-link" title="Nostr">N</a>
+                    <a href="#" class="social-link" title="GitHub">GH</a>
+                    <a href="#" class="social-link" title="Instagram">IG</a>
+                    <a href="#" class="social-link" title="YouTube">YT</a>
+                    <a href="#" class="social-link" title="Facebook">FB</a>
+                    <a href="#" class="social-link" title="TikTok">TT</a>
+                    <a href="#" class="social-link" title="LinkedIn">LI</a>
+                    <a href="#" class="social-link" title="Discord">DC</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Construit par Rogzy et l'équipe Découvre Bitcoin</p>
+            <p>© 2019-2026 Découvre Bitcoin. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
