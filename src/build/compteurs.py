@@ -44,9 +44,24 @@ def ressources():
     return sum(sum(1 for d in (CONTENU / 'resources' / r).iterdir() if d.is_dir()) for r in RESSOURCES)
 
 
+def catalogue():
+    """Les cours et tutos que le site sait lister : donnees/cours/catalogue-fr.json et tutos-fr.json (titres, niveaux, thèmes)."""
+    cours = {x['slug'] for x in json.loads((DONNEES / 'cours' / 'catalogue-fr.json').read_text())['cours']}
+    tutos = {x[2] for l in json.loads((DONNEES / 'cours' / 'tutos-fr.json').read_text()).values() for x in l}
+    return cours, tutos
+
+
 def _mesure():
-    cours = len(cours_fr())
-    tutos = len(tutos_fr())
+    # On compte ce que le site affiche (20/12) : un cours en français du dépôt qui manque au catalogue n'a pas de fiche,
+    # il n'est ni listé ni compté, et le build le signale (le chiffre de l'accueil et celui de /cours/ restent égaux).
+    cat_cours, cat_tutos = catalogue()
+    fr_cours, fr_tutos = set(cours_fr()), set(tutos_fr())
+    for nom, hors in (('cours', fr_cours - cat_cours), ('tutos', fr_tutos - cat_tutos)):
+        if hors:
+            print(f"  ! compteurs : {len(hors)} {nom} en français absents du catalogue, ni listés ni comptés : "
+                  f"{', '.join(sorted(hors)[:10])}{' …' if len(hors) > 10 else ''}", file=sys.stderr)
+    cours = len(fr_cours & cat_cours)
+    tutos = len(fr_tutos & cat_tutos)
     return {'cours': cours, 'tutos': tutos, 'ressources': ressources(), 'commit': commit_contenu()}
 
 
