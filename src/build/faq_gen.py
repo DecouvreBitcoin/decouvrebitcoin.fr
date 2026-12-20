@@ -89,7 +89,7 @@ frag = f'''<!--meta {json.dumps(meta, ensure_ascii=False)} -->
       <p class="fq-compte gris" aria-live="polite"></p>
     </div>
 {chr(10).join(blocs)}
-    <p class="fq-vide gris" hidden>Aucune question ne correspond. Pose-la nous : elle rejoindra la liste.</p>
+    <p class="fq-vide gris" hidden>Aucune question ne correspond. Pose-la-nous : elle rejoindra la liste.</p>
   </div>
 </section>
 <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>

@@ -94,6 +94,9 @@ et `@ILLUS:nom@` la pose dans une page.
   `make build` et regarder ce qui change. `DB_CONTENU=<clone>` fait lire un dépôt complet sans extraire.
 - **Liens Plan ₿ Academy** : `donnees/liens-pba-fr.yml` est une copie filtrée (codes, titres, niveaux, URL) de la table tenue
   depuis l'API publique de planb.academy : `python3 outils/sync-liens-pba.py <table source>`.
+- **Catalogue des cours** : `donnees/cours/catalogue-fr.json` (titre, objectif, thème, niveau, heures de chaque cours) se refait
+  depuis le dépôt de contenu : `python3 outils/catalogue-cours.py <clone du dépôt>`. Le tutoiement des objectifs se fait au rendu
+  (`TUTOIEMENT` dans `src/build/cours_gen.py`), un cours pas encore en ligne sur planb.academy va dans `PAS_EN_LIGNE` (`compteurs.py`).
 - **Nombres** : le build recompte cours, tutos et ressources à chaque fois ; `make compteurs` enregistre la mesure et son
   historique dans `donnees/cours/compteurs.json`.
 - **Meetups** : `python3 src/build/communautes_gen.py --maj` relève BTC Map dans `donnees/communautes/btcmap-fr.json`.

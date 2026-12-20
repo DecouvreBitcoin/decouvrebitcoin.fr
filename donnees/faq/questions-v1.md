@@ -43,7 +43,7 @@ Source des vidéos : 406 vidéos relevées sur la chaîne le 12/10, dont environ
 26. Garder ou dépenser ses bitcoins ? ▶ « Dépenser ses BTC ou HODL ? » Q&A 43 (cHgOsbqWWHM)
 27. Comment payer en bitcoin au quotidien ? ▶ FAQ « Comment dépenser mes bitcoins ? » (KrSME2acuf0)
 28. Lightning, c'est quoi, et comment s'y mettre ? ▶ FAQ 50 (qTHtPzuo_Ek)
-29. Pourquoi les frais sont-ils parfois si chers ? ▶ (mj7FCccx2-M) · ▶ « Frais à 30 € ? » Vrai ou faux 1 (Be5vZKy5DiM)
+29. Pourquoi les frais sont-ils parfois si élevés ? ▶ (mj7FCccx2-M) · ▶ « Frais à 30 € ? » Vrai ou faux 1 (Be5vZKy5DiM)
 30. Je peux réutiliser une adresse ? ▶ Q&A 12 (kSxyU22MY8k)
 31. Mon commerce peut-il accepter Bitcoin ? ▶ BTC 101 ch. 4.2 (sHkadVRUQF8)
 

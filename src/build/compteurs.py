@@ -26,7 +26,8 @@ def est_francais(fichier):
 
 # cours présents dans le dépôt mais pas en ligne sur planb.academy (leur lien retombe sur « Tous les cours ») :
 # retirés du site en attendant qu'on les fasse (Rogzy 22/11, tâche Horizon n° 461). À vider quand ils sortent.
-PAS_EN_LIGNE = {'ene101', 'btc208', 'eco208'}
+# 20/12 : lnp404, phi303, sid402, sid406, nouveaux sur dev, absents de l'API publique de planb.academy (content.getCourses).
+PAS_EN_LIGNE = {'ene101', 'btc208', 'eco208', 'lnp404', 'phi303', 'sid402', 'sid406'}
 
 def cours_fr():
     return sorted(d.name for d in (CONTENU / 'courses').iterdir()

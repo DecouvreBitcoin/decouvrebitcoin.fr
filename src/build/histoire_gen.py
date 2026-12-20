@@ -25,7 +25,7 @@ PROJETS = [
     {'slug': 'podcasts', 'nom': 'Les podcasts', 'etat': 'inconnu', 'statut': None,
      'chapo': "La Ligne Orange et L'Entonnoir du Bitcoin.",
      'recit': "La Ligne Orange, avec Rogzy et Loïc : des interviews d'« experts de notre industrie » et des lectures d'articles, "
-              "14 épisodes sur YouTube. L'Entonnoir du Bitcoin : l'hebdo du dimanche, 36 épisodes.",
+              "14 épisodes sur YouTube. L'Entonnoir du Bitcoin : l'hebdo du dimanche, plus de 70 épisodes, dont 36 sur YouTube.",
      'reperes': [('2023', "L'Entonnoir du Bitcoin, épisode 62 (février)")],
      'liens': [('La Ligne Orange sur Fountain', 'https://fountain.fm/show/igUS9EHCOv0I1pGgDuWC')],
      'archives': ('Les épisodes en archive', 'archives/podcasts/')},
@@ -46,7 +46,7 @@ PROJETS = [
      'chapo': 'Des livres, un magazine et des affiches.',
      'recit': "On a adoré créer des livres. Le magazine Découvre Bitcoin, The Timechain Codex, et une librairie de textes fondateurs : "
               "le White Paper, des manifestes. The Timechain Codex se trouve aujourd'hui chez Bitcoin Bazar.",
-     'photos': [{'afournir': 'Le magazine Découvre Bitcoin'}, {'src': 'img/projets/timechain-codex.webp', 'alt': 'La couverture de The Timechain Codex', 'w': 300, 'h': 440, 'fit': 'contain'}],
+     'photos': [{'src': 'img/projets/timechain-codex.webp', 'alt': 'La couverture de The Timechain Codex', 'w': 300, 'h': 440, 'fit': 'contain'}],
      'reperes': [], 'liens': [('The Timechain Codex chez Bitcoin Bazar', 'https://bitcoinbazar.fr/products/bitcoin-une-solution-contre-intuitive-au-changement-climatique-copy')],
      'archives': ('La librairie en archive', 'archives/librairie/')},
     {'slug': 'ambassadeurs', 'nom': 'Les ambassadeurs', 'etat': 'actif', 'statut': 'Actif',

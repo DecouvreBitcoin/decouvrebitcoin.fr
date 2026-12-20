@@ -28,6 +28,25 @@ DEPOT_LIGNE = (f'<p class="ct-depot">{GITHUB}<span>Tout vient d’un dépôt ouv
 # tutos qu'on ne met pas en avant (voir le tri par likes plus bas)
 PAS_EN_AVANT = {'wallet/coldcard-q'}
 
+# Le site tutoie, Plan ₿ Academy vouvoie : l'objectif (goal) de ces cours est réécrit ici, au rendu, pour que la correction
+# survive à la régénération du contenu (chaque lundi) et du catalogue (relecture du 20/12, point 4).
+# cours : (texte de Plan ₿ Academy, texte du site). Si le texte d'origine change, le build le signale et garde l'original.
+TUTOIEMENT = {
+    'btc101': ('Découvrez les principes fondamentaux de Bitcoin, notamment sa valeur monétaire, les mineurs, les transactions et les portefeuilles.',
+               'Découvre les principes fondamentaux de Bitcoin, notamment sa valeur monétaire, les mineurs, les transactions et les portefeuilles.'),
+    'btc102': ('Découvrez comment acheter, sécuriser et gérer vos premiers bitcoins en toute autonomie.',
+               'Découvre comment acheter, sécuriser et gérer tes premiers bitcoins en toute autonomie.'),
+}
+
+def but(cid, texte):
+    """L'objectif d'un cours tel que le site l'affiche (TUTOIEMENT)."""
+    if cid not in TUTOIEMENT: return texte
+    avant, apres = TUTOIEMENT[cid]
+    if texte.strip() == avant: return apres
+    if texte.strip() != apres:
+        print(f'  ! {cid} : l’objectif a changé chez Plan ₿ Academy, à retutoyer dans TUTOIEMENT (cours_gen.py) : {texte!r}', file=sys.stderr)
+    return texte
+
 def image_reduite(src, dest, largeur):
     """Réduit une image vers `dest` (webp, dans dist/) ; la réduction est gardée dans .cache/ (même chemin) et n'est refaite
     que si la source est plus récente. Rend (largeur, hauteur)."""
@@ -99,7 +118,7 @@ def lire_cours(cid):
             'q': str(t['question']).strip(), 'a': str(t['answer']).strip(),
             'f': [str(x).strip() for x in t.get('wrong_answers') or []], 'x': str(t.get('explanation') or '').strip()})
     titre_intro = re.search(r'^# (.+)$', intro, re.M)
-    return {'id': cid, 'code': f'{cid[:3].upper()} {cid[3:]}', 'nom': tete['name'], 'but': tete['goal'],
+    return {'id': cid, 'code': f'{cid[:3].upper()} {cid[3:]}', 'nom': tete['name'], 'but': but(cid, tete['goal']),
             'objectifs': tete.get('objectives') or [], 'intro_titre': titre_intro.group(1).strip() if titre_intro else '',
             'intro': re.sub(r'^# .+$', '', intro, count=1, flags=re.M).strip(),
             'niveau': NIVEAUX.get(conf.get('level'), conf.get('level', '')), 'heures': conf.get('hours'),
@@ -187,7 +206,7 @@ def carte_cours_pba(cid, lien, auteur=None):
   <div class="ct-fcarte-corps">
     <p class="ct-code">{e(code)} <span class="ct-tag-pba">Plan ₿ Academy</span></p>
     <h3 class="titre"><a href="{lien}" rel="noopener">{e(tete['name'])}</a></h3>
-    <p class="ct-fcarte-but">{e(tete['goal'])}.</p>
+    <p class="ct-fcarte-but">{e(but(cid, tete['goal']))}.</p>
     <p class="ct-meta">{par}{conf['hours']} h · gratuit</p>
     <a class="btn btn-s" href="{lien}" rel="noopener"><span>Suivre le cours</span>{FLECHE}</a>
   </div>
@@ -382,7 +401,7 @@ def page_ressources():
     # Rogzy 20/11 : son texte, sans carrés ni pastilles. Le nombre est compté dans le dépôt (il disait « des dizaines de milliers »)
     total = sum(comptes.values()); nb_res = f'{total // 100 * 100:,}'.replace(',', '\u202f')
     corps = f'''{tete_contenus('t-res', 'Contenus · Les @NB_RES@ ressources', ['Les', 'ressources.'],
-        'L’industrie du Bitcoin est en constante croissance. Avec 15 ans de développement et d’entrepreneuriat derrière elle, '
+        'L’industrie du Bitcoin est en constante croissance. Avec plus de 15 ans de développement et d’entrepreneuriat derrière elle, '
         'de nombreuses ressources existent : sociétés, livres, chaînes YouTube, conférences, podcasts… C’est un monde à part entière. '
         f'Nous en avons recensé plus de {nb_res} dans la base de Plan ₿ Academy. '
         'Bonne découverte du sujet qui t’intéressera le plus.', [], carres=False)}
@@ -621,7 +640,7 @@ def pages(COURS, TUTOS):
     fr = set(compteurs.cours_fr())
     retires = [x['slug'] for x in cat['cours'] if x['slug'] not in fr]
     if retires: print(f'  ! catalogue : cours sans texte français retirés : {", ".join(retires)}', file=sys.stderr)
-    cat['cours'] = [x for x in cat['cours'] if x['slug'] in fr]
+    cat['cours'] = [{**x, 'but': but(x['slug'], x['but'])} for x in cat['cours'] if x['slug'] in fr]
     tfr = set(compteurs.tutos_fr())
     for k in tutos:
         avant = len(tutos[k]); tutos[k] = [x for x in tutos[k] if x[2] in tfr]

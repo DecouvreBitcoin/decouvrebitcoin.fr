@@ -1,5 +1,5 @@
 {
- "source": "bitcoin-educational-content, 9bfad6b000",
+ "source": "bitcoin-educational-content, 5351582ece",
  "cours": [
   {
    "code": "BIZ 101",
@@ -17,15 +17,15 @@
   {
    "code": "BIZ 205",
    "slug": "biz205",
-   "titre": "Biz School Previous Editions",
-   "but": "learn the basics of Bitcoin, with a particular focus on its economic rationale, historical context, and social, financial, and business implications.",
+   "titre": "Biz School Édition précédente",
+   "but": "apprendre les bases de Bitcoin, en mettant particulièrement l'accent sur sa logique économique, son contexte historique et ses implications sociales, financières et commerciales.",
    "theme": "business",
    "sous": "business",
    "type": "theory",
    "niveau": "intermediate",
    "heures": 102,
    "parties": 11,
-   "chapitres": 20
+   "chapitres": 22
   },
   {
    "code": "BTC 101",
@@ -115,8 +115,8 @@
    "type": "practice",
    "niveau": "advanced",
    "heures": 7,
-   "parties": 9,
-   "chapitres": 48
+   "parties": 11,
+   "chapitres": 49
   },
   {
    "code": "CSV 402",
@@ -129,20 +129,20 @@
    "niveau": "expert",
    "heures": 14,
    "parties": 5,
-   "chapitres": 15
+   "chapitres": 16
   },
   {
    "code": "CSV 404",
    "slug": "csv404",
    "titre": "Tapping into Taproot Assets",
-   "but": "Master the Taproot Assets Protocol for multi-asset Bitcoin and Lightning",
+   "but": "Maîtriser le protocole Taproot Assets pour le multi-actifs sur Bitcoin et Lightning",
    "theme": "protocol",
    "sous": "client side validation",
    "type": "practice",
    "niveau": "expert",
    "heures": 14,
    "parties": 6,
-   "chapitres": 19
+   "chapitres": 22
   },
   {
    "code": "CYP 201",
@@ -167,7 +167,7 @@
    "type": "theory",
    "niveau": "advanced",
    "heures": 9,
-   "parties": 9,
+   "parties": 10,
    "chapitres": 35
   },
   {
@@ -180,8 +180,21 @@
    "type": "practice",
    "niveau": "beginner",
    "heures": 8,
-   "parties": 5,
-   "chapitres": 31
+   "parties": 7,
+   "chapitres": 33
+  },
+  {
+   "code": "DEV 301",
+   "slug": "dev301",
+   "titre": "System Programming Fundamentals",
+   "but": "Build a solid mental model of how computers work at the differents levels to reason about crashes, performance issues, and system behavior.",
+   "theme": "protocol",
+   "sous": "development",
+   "type": "theory",
+   "niveau": "advanced",
+   "heures": 10,
+   "parties": 6,
+   "chapitres": 24
   },
   {
    "code": "DEV 303",
@@ -194,7 +207,7 @@
    "niveau": "advanced",
    "heures": 9,
    "parties": 5,
-   "chapitres": 16
+   "chapitres": 17
   },
   {
    "code": "ECO 104",
@@ -207,7 +220,7 @@
    "niveau": "beginner",
    "heures": 8,
    "parties": 6,
-   "chapitres": 23
+   "chapitres": 24
   },
   {
    "code": "ECO 201",
@@ -259,7 +272,7 @@
    "niveau": "intermediate",
    "heures": 9,
    "parties": 8,
-   "chapitres": 25
+   "chapitres": 26
   },
   {
    "code": "ECO 208",
@@ -323,7 +336,7 @@
    "type": "theory",
    "niveau": "intermediate",
    "heures": 5,
-   "parties": 6,
+   "parties": 7,
    "chapitres": 26
   },
   {
@@ -336,8 +349,8 @@
    "type": "theory",
    "niveau": "intermediate",
    "heures": 8,
-   "parties": 9,
-   "chapitres": 46
+   "parties": 11,
+   "chapitres": 47
   },
   {
    "code": "LNP 201",
@@ -375,8 +388,21 @@
    "type": "practice",
    "niveau": "intermediate",
    "heures": 4,
-   "parties": 3,
-   "chapitres": 10
+   "parties": 4,
+   "chapitres": 12
+  },
+  {
+   "code": "LNP 404",
+   "slug": "lnp404",
+   "titre": "Naviguer dans votre noeud avec Terminal",
+   "but": "Plongez au cœur de votre noeud lightning avec Terminal",
+   "theme": "protocol",
+   "sous": "lightning",
+   "type": null,
+   "niveau": "intermediate",
+   "heures": 16,
+   "parties": 5,
+   "chapitres": 15
   },
   {
    "code": "MIN 101",
@@ -394,8 +420,8 @@
   {
    "code": "MIN 303",
    "slug": "min303",
-   "titre": "The World of Bitcoin Mining",
-   "but": "Take a deep dive into the mining industry",
+   "titre": "Le monde du minage de Bitcoin",
+   "but": "Plongez au cœur de l'industrie du minage",
    "theme": "mining",
    "sous": "mining",
    "type": "theory",
@@ -427,8 +453,8 @@
    "type": "practice",
    "niveau": "advanced",
    "heures": 8,
-   "parties": 8,
-   "chapitres": 21
+   "parties": 7,
+   "chapitres": 22
   },
   {
    "code": "NET 302",
@@ -466,8 +492,21 @@
    "type": "theory",
    "niveau": "beginner",
    "heures": 5,
-   "parties": 7,
+   "parties": 8,
    "chapitres": 35
+  },
+  {
+   "code": "PHI 303",
+   "slug": "phi303",
+   "titre": "Démocratie et liberté",
+   "but": "Comprendre pourquoi démocratie et liberté ne sont pas la même chose, comment toutes les sociétés sont réellement gouvernées, et à quoi ressemblerait une véritable démocratie conçue comme liberté.",
+   "theme": "social studies",
+   "sous": "philosophy",
+   "type": "theory",
+   "niveau": "advanced",
+   "heures": 6,
+   "parties": 7,
+   "chapitres": 20
   },
   {
    "code": "PHI 305",
@@ -493,7 +532,7 @@
    "niveau": "advanced",
    "heures": 8,
    "parties": 6,
-   "chapitres": 21
+   "chapitres": 22
   },
   {
    "code": "PRO 101",
@@ -505,8 +544,8 @@
    "type": "practice",
    "niveau": "beginner",
    "heures": 20,
-   "parties": 5,
-   "chapitres": 22
+   "parties": 6,
+   "chapitres": 25
   },
   {
    "code": "PRO 202",
@@ -571,7 +610,7 @@
    "niveau": "intermediate",
    "heures": 10,
    "parties": 5,
-   "chapitres": 14
+   "chapitres": 15
   },
   {
    "code": "SID 302",
@@ -584,7 +623,33 @@
    "niveau": "advanced",
    "heures": 8,
    "parties": 4,
-   "chapitres": 12
+   "chapitres": 11
+  },
+  {
+   "code": "SID 402",
+   "slug": "sid402",
+   "titre": "Maîtriser l'ingénierie Liquid",
+   "but": "Maîtriser le Liquid network et Elements, de l'exploitation d'un noeud aux transactions confidentielles et à l'émission d'actifs.",
+   "theme": "protocol",
+   "sous": "sidechain",
+   "type": "practice",
+   "niveau": "expert",
+   "heures": 8,
+   "parties": 8,
+   "chapitres": 20
+  },
+  {
+   "code": "SID 406",
+   "slug": "sid406",
+   "titre": "Maîtriser le développement sur Liquid",
+   "but": "Créer des applications sur Liquid à l'aide des outils pour développeurs, de Liquid Script et du langage de contrats intelligents Simplicity",
+   "theme": "protocol",
+   "sous": "sidechain",
+   "type": "practice",
+   "niveau": "expert",
+   "heures": 8,
+   "parties": 10,
+   "chapitres": 20
   },
   {
    "code": "SOC 104",

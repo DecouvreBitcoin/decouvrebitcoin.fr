@@ -14,12 +14,12 @@
 - [ ] **Crédits des cours d'avant mai 2023** et la clé des identifiants anonymes (`rabbit-hole`, `zero-shock`…).
 - [ ] **Le dépôt de la refonte** `DecouvreBitcoin/db_website` (`team.ts`, `partners.ts`) : plus de clone sur disque.
 - [ ] **Ambassadeurs 2023 et invités de La Ligne Orange.**
-- [ ] **Photos à fournir** (page Notre histoire) : le magazine DB (L'édition). Node Nation est complet (photo, logos, GitHub, X, 27/11).
+- [ ] **Photos à fournir** (page Notre histoire) : le magazine DB (L'édition) ; le cadre « Photo à fournir » est retiré (20/12), à remettre avec la photo. Node Nation est complet (photo, logos, GitHub, X, 27/11).
 - [ ] **Liens d'affiliation** du guide Démarrer (Bitstack, StackinSat, Paymium, Relai) : aujourd'hui des liens simples.
 - [ ] **Image de partage 1200 × 630** : `og:image` est le lapin en 256 px, faute de visuel.
-- [ ] **L'éditeur des mentions légales** : remis le 20/12 (Découvre Bitcoin SAS, SIREN 904 364 445, siège à Lezennes). Reste le
-      directeur de la publication, marqué « [à renseigner avant la mise en ligne] » : `outils/mise-en-ligne.sh` refuse tant qu'il est là.
-- [ ] **Téléphone de l'hébergeur** (mentions légales, GitHub Inc.) : pas de source officielle trouvée ; facultatif.
+- [x] **L'éditeur des mentions légales** : remis le 20/12 (Découvre Bitcoin SAS, SIREN 904 364 445, siège à Lezennes, capital
+      de 1 000 €). Directeur de la publication : « le représentant légal de Découvre Bitcoin SAS » (William, 20/12).
+- [x] **Téléphone** (mentions légales) : laissé vide, pas de ligne (William, 20/12) ; le contact reste l'e-mail.
 
 ## À trancher
 
