@@ -1,12 +1,10 @@
 /* Base : remise à zéro, html et body, accessibilité (évitement, focus), le conteneur .w, le rythme des sections. */
 *{box-sizing:border-box;margin:0;padding:0}
-/* L'échelle bureau (Rogzy 21/11 : tout était trop gros, il lit à 80 %) : à partir de 1000px, 1rem = 12.8px et l'unité
-   fluide suit (--vw). Comme tout est en rem, la page entière est rendue à 80 %, sans zoom. Les vh/svh ne bougent pas. */
+/* L'échelle : 1rem = 16px partout. Jusqu'au 20/12, la page était rendue à 80 % à partir de 1000px (Rogzy 21/11, « tout
+   était trop gros ») : corps à 13,6px, étiquettes à 9,6px. La revue du 30/11 demande le texte courant à 16px au moins ;
+   si la page paraît trop grande, réduire les titres, pas le texte. Pour revenir à 80 % : html{font-size:80%} et
+   :root{--vw:.8vw} dans un @media (min-width:1000px). */
 html{font-size:100%}
-@media (min-width:1000px){
-  html{font-size:80%}
-  :root{--vw:.8vw}
-}
 html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:var(--nav)}
 body{background:var(--creme);color:var(--encre);font:400 1.0625rem/1.6 var(--texte);font-stretch:100%;overflow-x:clip}
 ::selection{background:var(--orange);color:var(--encre)}

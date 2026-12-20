@@ -65,7 +65,7 @@
 a.acc-carte:hover{border-color:var(--orange);transform:translateY(-.1875rem)}
 .acc-carte b{font-size:clamp(1.5rem,2.2*var(--vw),2rem)}
 .acc-carte p{margin:0;font-size:.9375rem;color:var(--gris-clair)}
-.acc-lien{font:800 .8125rem/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;color:var(--orange);text-decoration:none}
+.acc-lien{font:800 .8125rem/1 var(--display);font-stretch:85%;text-transform:uppercase;letter-spacing:.06em;color:var(--orange);text-decoration:none;display:inline-block;padding:.75rem 0;margin:-.75rem 0}
 .acc-logos{margin-top:clamp(2.5rem,5*var(--vw),3.5rem)}
 .acc-logos h3{margin:0 0 1.25rem;font-size:.6875rem}
 .acc-logos ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}

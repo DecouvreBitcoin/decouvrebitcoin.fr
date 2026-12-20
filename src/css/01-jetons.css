@@ -4,7 +4,7 @@
   --creme:#f6efe2; --creme-2:#ede3d0; --papier:#fffaf1;
   --encre:#16120d; --encre-2:#241e17; --encre-3:#3a3127; --gris:#6f655a; --gris-clair:#b8ab97; --trait:#d9ccb6;
   /* orange Bitcoin ; --orange-texte = l'orange lisible en petit sur fond clair */
-  --orange:#f7931a; --orange-chaud:#ff7a00; --orange-pale:#fde6c8; --orange-texte:#b85a00;
+  --orange:#f7931a; --orange-chaud:#ff7a00; --orange-pale:#fde6c8; --orange-texte:#a34f00;
   --etat-succes:#2f7a3b;
   /* polices */
   --display:"Archivo",system-ui,sans-serif; --texte:"Archivo",system-ui,sans-serif;
@@ -13,7 +13,7 @@
   --ease:cubic-bezier(.2,.8,.2,1); --vite:180ms; --moyen:420ms;
   /* mesures : la marge latérale, la hauteur de l'en-tête (4rem sous 900px, voir 02-base) */
   --gutter:clamp(1.25rem,5*var(--vw),4.5rem); --nav:4.5rem;
-  /* l'unité fluide : 1vw, ramenée à .8vw quand l'échelle bureau s'applique (voir 02-base). Toujours var(--vw), jamais vw
+  /* l'unité fluide : 1vw (l'échelle bureau à 80 %, qui la ramenait à .8vw, est retirée : voir 02-base). Toujours var(--vw), jamais vw
      nu, sauf dans une règle réservée aux petits écrans (media max-width de 900px ou moins). */
   --vw:1vw;
 }

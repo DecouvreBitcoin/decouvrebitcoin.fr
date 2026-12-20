@@ -183,7 +183,7 @@ def carte_cours_pba(cid, lien, auteur=None):
     code = re.sub(r'([a-z]+)(\d+)', lambda m: m.group(1).upper() + ' ' + m.group(2), cid)
     par = f'Par {e(auteur)} · ' if auteur else ''
     return f'''<article class="ct-fcarte ct-fcarte-pba">
-  <a href="{lien}" class="ct-fcarte-img" rel="noopener"><img src="@P@img/contenus/{cid}.webp" alt="" width="{lv}" height="{hv}" loading="lazy"></a>
+  <a href="{lien}" class="ct-fcarte-img" rel="noopener" tabindex="-1" aria-hidden="true"><img src="@P@img/contenus/{cid}.webp" alt="" width="{lv}" height="{hv}" loading="lazy"></a>
   <div class="ct-fcarte-corps">
     <p class="ct-code">{e(code)} <span class="ct-tag-pba">Plan ₿ Academy</span></p>
     <h3 class="titre"><a href="{lien}" rel="noopener">{e(tete['name'])}</a></h3>
@@ -197,7 +197,7 @@ def cartes_fondamentaux(fonds):
     cartes = []
     for c in fonds:
         cartes.append(f'''      <li class="ct-fcarte">
-        <a href="@P@cours/{c['id']}/" class="ct-fcarte-img"><img src="@P@img/contenus/{c['id']}.webp" alt="" width="{c['vign'][0]}" height="{c['vign'][1]}" loading="lazy"></a>
+        <a href="@P@cours/{c['id']}/" class="ct-fcarte-img" tabindex="-1" aria-hidden="true"><img src="@P@img/contenus/{c['id']}.webp" alt="" width="{c['vign'][0]}" height="{c['vign'][1]}" loading="lazy"></a>
         <div class="ct-fcarte-corps">
           <p class="ct-code">{e(c['code'])} <span class="ct-tag-ici">Ici</span></p>
           <h3 class="titre"><a href="@P@cours/{c['id']}/">{e(c['nom'])}</a></h3>

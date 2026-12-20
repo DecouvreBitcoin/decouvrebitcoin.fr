@@ -7,6 +7,7 @@
 .cm-carte{width:100%;height:auto;display:block}
 .cm-pays{fill:#ece4d4;stroke:#d8cbb2;stroke-width:1.5}
 .cm-carte circle{fill:var(--orange);stroke:#fff;stroke-width:2;transition:r .15s}
+.cm-zone{fill:transparent}
 .cm-carte a:hover circle,.cm-carte a:focus circle{r:10;fill:#111}
 .cm-villes{list-style:none;padding:0;margin:0;columns:4;column-gap:1.125rem}
 .cm-villes li{break-inside:avoid;padding:.3125rem 0;border-bottom:.0625rem solid rgba(0,0,0,.08)}
