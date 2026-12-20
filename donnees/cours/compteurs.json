@@ -25,10 +25,17 @@
    "ressources": 1903,
    "commit": "9bfad6b000",
    "date": "2026-11-22"
+  },
+  {
+   "cours": 48,
+   "tutos": 317,
+   "ressources": 1922,
+   "commit": "11c0e7e",
+   "date": "2026-12-20"
   }
  ],
- "cours": 39,
+ "cours": 48,
  "tutos": 317,
- "commit": "9bfad6b000",
- "ressources": 1903
+ "commit": "11c0e7e",
+ "ressources": 1922
 }

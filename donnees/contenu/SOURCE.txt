@@ -1,6 +1,6 @@
 Extrait de https://github.com/PlanB-Network/bitcoin-educational-content (CC BY-SA 4.0) : les seuls fichiers lus par le build.
 Ne pas éditer : relancer outils/extraire-contenu.py <dépôt de contenu>.
-commit: 069d8683f85a04e57c00716c5d53fc7509a190c9
-branche: workshop
-extrait le: 2026-11-24
-fichiers: 1948 (31.6 Mo), dossiers seulement comptés: 1395
+commit: 11c0e7e69d67131009d73a2fb62d0d86c8eea691
+branche: dev
+extrait le: 2026-12-20
+fichiers: 1996 (23.7 Mo), dossiers seulement comptés: 1859

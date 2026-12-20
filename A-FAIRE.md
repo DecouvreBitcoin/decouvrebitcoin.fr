@@ -35,8 +35,8 @@
 ## À vérifier (relecture avant publication)
 
 - [ ] Les textes finaux, page par page (orthographe, ton, chiffres).
-- [ ] Le contenu des cours vient de la branche `workshop` du dépôt de contenu, pas de `dev` : `donnees/contenu/SOURCE.txt`.
-      Régénérer depuis la bonne branche avec `make contenu` si besoin.
+- [x] Le contenu des cours vient maintenant de la branche `dev` du dépôt de contenu (20/12, commit 11c0e7e ; `workshop` n'existe
+      plus sur le dépôt). Régénéré chaque semaine par `.github/workflows/contenu.yml` (lundi matin, voir le README).
 - [ ] Avertissements du build à regarder : un identifiant YouTube invalide dans btc101 (`GdeLB39QdUQv`, bloc d'attente) ;
       deux tutos portefeuille sans texte français, retirés du catalogue.
 
