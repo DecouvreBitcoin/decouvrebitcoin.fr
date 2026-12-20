@@ -106,3 +106,9 @@ et `@ILLUS:nom@` la pose dans une page.
 - **Le mobile n'est pas un portage.** Menu, densité et navigation sont pensés pour le téléphone (`90-mobile.css`), pas rétrécis.
 - On tutoie, calme et factuel. Le contenu se lit sans JavaScript ; les animations respectent `prefers-reduced-motion`.
 - La sortie se regénère : on n'édite jamais `dist/` ni `style.css`.
+
+## Licence
+
+Le code et les textes de ce dépôt sont sous licence [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
+(texte complet dans `LICENSE`), sauf mention contraire. Le contenu des cours (`donnees/contenu/`) vient du dépôt
+`PlanB-Network/bitcoin-educational-content`, sous la même licence. Les logos et marques de tiers restent à leurs propriétaires.
