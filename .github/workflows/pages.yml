@@ -1,0 +1,40 @@
+# Publier le site : à chaque push sur refonte-2026 (ou à la main), construire dist/ et le publier sur GitHub Pages.
+# Le build tourne toujours (il sert de contrôle). La publication ne part que si la variable du dépôt PUBLIER_REFONTE vaut
+# « oui » : c'est outils/mise-en-ligne.sh qui la pose, avec la source Pages « GitHub Actions » et le droit de la branche
+# sur l'environnement github-pages. Retour arrière : outils/mise-en-ligne.sh --retour (la page d'attente de main revient).
+name: Publier le site (GitHub Pages)
+on:
+  push:
+    branches: [refonte-2026]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pyyaml>=6' 'pillow>=10'
+      - run: make build
+      - run: test -f dist/CNAME && grep -qx decouvrebitcoin.fr dist/CNAME
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    if: vars.PUBLIER_REFONTE == 'oui' && github.ref == 'refs/heads/refonte-2026'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

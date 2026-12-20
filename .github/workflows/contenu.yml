@@ -1,0 +1,62 @@
+# Régénérer le contenu des cours chaque semaine depuis la branche dev du dépôt de contenu Plan ₿ Network.
+# Lundi 05:17 UTC (6 h 17 l'hiver, 7 h 17 l'été à Paris), ou à la main (onglet Actions, « Run workflow »).
+# GitHub ne lance un cron que sur la branche par défaut : outils/mise-en-ligne.sh fait de refonte-2026 la branche par défaut.
+# Seuls les fichiers que le build lit sont téléchargés (motifs : outils/contenu-motifs.txt), pas les ~23 Go du dépôt.
+# Si le contenu a changé et que le build passe : un commit sur refonte-2026, puis la publication est relancée
+# (un push fait avec le jeton du workflow ne déclenche pas pages.yml tout seul). Si le build casse : rien n'est commité,
+# le run est rouge et GitHub prévient par courriel. Retour arrière : git revert du commit « Contenu des cours ».
+name: Contenu des cours (chaque semaine)
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: contenu
+  cancel-in-progress: false
+jobs:
+  contenu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refonte-2026
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pyyaml>=6' 'pillow>=10'
+      - name: Dépôt de contenu, branche dev, seulement ce que le build lit
+        run: |
+          git clone --quiet --filter=blob:none --no-checkout --depth 1 --branch dev \
+            https://github.com/PlanB-Network/bitcoin-educational-content.git "$RUNNER_TEMP/contenu"
+          git -C "$RUNNER_TEMP/contenu" sparse-checkout set --no-cone --stdin < outils/contenu-motifs.txt
+          git -C "$RUNNER_TEMP/contenu" checkout --quiet dev
+      - run: make contenu SOURCE="$RUNNER_TEMP/contenu"
+      - name: Rien de neuf ?
+        id: diff
+        run: |
+          # SOURCE.txt change à chaque extraction (date, commit) : seul le reste compte.
+          if [ -z "$(git status --porcelain -- donnees/contenu ':!donnees/contenu/SOURCE.txt')" ]; then
+            echo "Contenu inchangé depuis le dernier extrait." >> "$GITHUB_STEP_SUMMARY"
+            echo "change=non" >> "$GITHUB_OUTPUT"
+          else
+            echo "change=oui" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.diff.outputs.change == 'oui'
+        run: make compteurs
+      - if: steps.diff.outputs.change == 'oui'
+        run: make build
+      - if: steps.diff.outputs.change == 'oui'
+        name: Commit et publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          commit=$(git -C "$RUNNER_TEMP/contenu" rev-parse --short HEAD)
+          git add -A donnees/contenu donnees/cours/compteurs.json
+          { echo "### Contenu régénéré depuis dev ($commit)"; echo '```'; git diff --cached --stat | tail -15; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          git -c user.name='github-actions[bot]' -c user.email='41898583+github-actions[bot]@users.noreply.github.com' \
+            commit --quiet -m "Contenu des cours : régénéré depuis la branche dev ($commit)" -m "Run $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID (contenu.yml, chaque lundi)."
+          git push origin HEAD:refonte-2026
+          gh workflow run pages.yml --ref refonte-2026

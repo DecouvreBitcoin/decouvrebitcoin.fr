@@ -98,6 +98,17 @@ et `@ILLUS:nom@` la pose dans une page.
   historique dans `donnees/cours/compteurs.json`.
 - **Meetups** : `python3 src/build/communautes_gen.py --maj` relève BTC Map dans `donnees/communautes/btcmap-fr.json`.
 
+## Publier et mettre à jour
+
+- **Publication** : `.github/workflows/pages.yml` construit `dist/` à chaque push sur `refonte-2026` et le publie sur GitHub Pages
+  (decouvrebitcoin.fr) quand la variable du dépôt `PUBLIER_REFONTE` vaut `oui`. La bascule depuis la page d'attente de `main`
+  se fait une fois, avec `bash outils/mise-en-ligne.sh`, qui fait aussi de `refonte-2026` la branche par défaut (GitHub ne lance
+  les crons que là). Retour arrière : `bash outils/mise-en-ligne.sh --retour`.
+- **Contenu des cours, chaque semaine** : `.github/workflows/contenu.yml` (lundi 05:17 UTC, ou à la main depuis l'onglet
+  Actions) relit la branche `dev` du dépôt de contenu (seulement les fichiers de `outils/contenu-motifs.txt`), refait
+  `donnees/contenu/` et les compteurs, construit, et si quelque chose a changé commite sur `refonte-2026` puis relance la
+  publication. Un build cassé ne commite rien.
+
 ## Les règles
 
 - **Pas de faux texte.** Un texte qui manque n'est pas inventé : il est marqué, et le build refuse de sortir tant qu'il reste.
