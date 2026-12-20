@@ -17,8 +17,8 @@
 - [ ] **Photos à fournir** (page Notre histoire) : le magazine DB (L'édition). Node Nation est complet (photo, logos, GitHub, X, 27/11).
 - [ ] **Liens d'affiliation** du guide Démarrer (Bitstack, StackinSat, Paymium, Relai) : aujourd'hui des liens simples.
 - [ ] **Image de partage 1200 × 630** : `og:image` est le lapin en 256 px, faute de visuel.
-- [ ] **L'éditeur des mentions légales** : bloc retiré le 27/11 (Rogzy) avant de pousser dans le dépôt public ; à remettre avant la
-      mise en ligne (la loi demande l'identité de l'éditeur sur le site).
+- [ ] **L'éditeur des mentions légales** : remis le 20/12 (Découvre Bitcoin SAS, SIREN 904 364 445, siège à Lezennes). Reste le
+      directeur de la publication, marqué « [à renseigner avant la mise en ligne] » : `outils/mise-en-ligne.sh` refuse tant qu'il est là.
 - [ ] **Téléphone de l'hébergeur** (mentions légales, GitHub Inc.) : pas de source officielle trouvée ; facultatif.
 
 ## À trancher
