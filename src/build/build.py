@@ -245,10 +245,87 @@ REDIRECTIONS = {
     'heritage/academie/': 'notre-histoire/planb-academy/',
 }
 
+# ---------- l'ancien site WordPress (redirections.md) : les URL qui n'ont ni page ni archive dans la refonte ----------
+# Le plan des 105 URL : 52 archives gardent leur adresse (archives_gen.py), l'accueil reste /, et voici les autres.
+# Cible interne : chemin relatif à la racine ; cible externe : URL complète (Plan ₿ Academy en français, comme lien_fr).
+# Restent en 404 (le plan dit 410, que GitHub Pages ne sait pas servir) : /thematique/journal-du-coin/, /thematique/ecologie/,
+# /thematique/artiste/, /thematique/juridique/, et /la-librairie/bitcoiners/univers-bitcoin/ (retirée, Rogzy 27/11).
+# Ajustés au site réel (20/12) : /obtenir/#utiliser n'existe pas (devient #acheter), « les portefeuilles » va vers
+# /securiser/#portefeuille, et blog.planb.network ne répond plus (devient planb.network/fr/blog).
+PBA_TUTO_ATTAKAI = 'https://planb.academy/fr/tutorials/mining/hardware/attakai-0d177e6b-e167-4b25-8e38-4ec74213d1fb'
+REDIRECTIONS_ANCIEN_SITE = {
+    # déjà redirigées par l'ancien site, à garder
+    'blixt/': 'https://planb.academy/fr/tutorials/wallet',
+    'tutoriel/mixage/samourai-whirlpool/': 'https://planb.academy/fr/tutorials/wallet',
+    'thematique/el-salvador/': 'https://x.com/NodeNationSV',
+    'thematique/attakai/': PBA_TUTO_ATTAKAI,
+    'attakai/': PBA_TUTO_ATTAKAI,  # la boutique est fermée : le tuto, plus le shop
+    'blog/': 'https://planb.network/fr/blog',
+    'commercants/': 'https://planb.academy/fr/tutorials/merchant',
+    'podcast-de-db/': 'https://planb.academy/fr/resources/podcasts',
+    'projet/': 'https://planb.network/about',
+    # vers un cours Plan ₿ Academy (URL de donnees/liens-pba-fr.yml)
+    'thematique/lightning-network/': '@PBA:lnp201@',
+    'le-parcours-bitcoin/chapitre-5-introduction-au-lightning-network/': '@PBA:lnp201@',
+    'le-parcours-bitcoin/chapitre-3-bitcoin-technique/': '@PBA:btc101@',
+    'accepter-bitcoin-dans-son-commerce/': '@PBA:biz101@',
+    # pages légales
+    'conditions-generales-dutilisation/': 'mentions-legales/',
+    'information_legales/': 'mentions-legales/',
+    'politique-de-confidentialite-2/': 'confidentialite/',
+    'privacy-policy/': 'confidentialite/',
+    # vers un pilier
+    'thematique/noeud/': 'utiliser/',
+    'thematique/securite/': 'securiser/',
+    'thematique/acheter-du-bitcoin/': 'obtenir/#acheter',
+    'le-parcours-bitcoin/': 'obtenir/',
+    'le-parcours-bitcoin/chapitre-4-obtenir-des-bitcoins/': 'obtenir/#acheter',
+    'le-parcours-bitcoin/chapitre-2-les-portefeuilles/': 'securiser/#portefeuille',
+    'le-parcours-bitcoin/chapitre-1-la-monnaie/': 'comprendre/#monnaie',
+    # vers l'accueil
+    'thematique/': '',
+    'accueil-decouvre-bitcoin/': '',
+    # vers Notre manifeste (le site pro n'existe pas encore, Rogzy 19/10)
+    'dossier-de-presse/': 'manifeste/',
+    'contact/': 'manifeste/',
+    'manifesto/': 'manifeste/',
+    'a-propos/': 'manifeste/',
+    'expertise-de-projet/': 'manifeste/',
+    '1-1-call/': 'manifeste/',
+    'solutions-b2b/': 'manifeste/',
+    # vers Notre histoire
+    'nos-projets/': 'notre-histoire/',
+    'interviews/': 'notre-histoire/podcasts/',
+    'podcasts/': 'notre-histoire/podcasts/',
+    'medias/': 'notre-histoire/podcasts/',
+    'conferences/': 'notre-histoire/conferences/',
+    'evenementiel/': 'notre-histoire/conferences/',
+    'les-ambassadeurs/': 'notre-histoire/ambassadeurs/',
+    'ambassadeurs/': 'notre-histoire/ambassadeurs/',
+    'projet-nerdminer/': 'notre-histoire/attakai/',
+    'projet-attakai/': 'notre-histoire/attakai/',
+    'miner-a-la-maison/': 'notre-histoire/attakai/',
+    'planb-network/': 'notre-histoire/planb-network/',
+    'projet-node-nation/': 'notre-histoire/node-nation/',
+    'publication/': 'notre-histoire/edition/',
+}
+
 def redirection(depuis, vers):
-    prof = depuis.strip('/').count('/') + 1
-    cible = '../' * prof + vers
+    """Une page de renvoi : `vers` est un chemin du site (relatif à la racine), une URL complète, ou @PBA:<code>@."""
+    m = re.fullmatch(r'@PBA:(\w+)@', vers)
+    if m:
+        if m.group(1) not in COURS: sys.exit(f'redirection {depuis} : cours {m.group(1)} absent de {YML.name}')
+        vers = COURS[m.group(1)][1]
+    if vers.startswith('https://'):
+        cible = canonique = vers
+    else:
+        if vers.split('#')[0] and not (RACINE / vers.split('#')[0] / 'index.html').exists():
+            sys.exit(f'redirection {depuis} : la cible /{vers} n\'existe pas dans dist/')
+        prof = depuis.strip('/').count('/') + 1
+        cible = '../' * prof + vers
+        canonique = f'{SITE}{vers}'
     sortie = RACINE / depuis / 'index.html'
+    if sortie.exists(): sys.exit(f'redirection {depuis} : une vraie page existe déjà à cette adresse')
     sortie.parent.mkdir(parents=True, exist_ok=True)
     sortie.write_text(f'''<!doctype html>
 <html lang="fr">
@@ -256,12 +333,12 @@ def redirection(depuis, vers):
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <title>Cette page a déménagé · Découvre Bitcoin</title>
-<link rel="canonical" href="{SITE}{vers}">
-<meta http-equiv="refresh" content="0; url={cible}">
-<script>location.replace({json.dumps(cible)} + location.hash)</script>
+<link rel="canonical" href="{html.escape(canonique)}">
+<meta http-equiv="refresh" content="0; url={html.escape(cible)}">
+<script>location.replace({json.dumps(cible)} + (location.hash && {json.dumps('#' not in cible)} ? location.hash : ''))</script>
 </head>
 <body>
-<p>Cette page a déménagé : <a href="{cible}">{SITE}{vers}</a></p>
+<p>Cette page a déménagé : <a href="{html.escape(cible)}">{html.escape(canonique)}</a></p>
 </body>
 </html>
 ''')
@@ -434,6 +511,7 @@ if __name__ == '__main__':
     faits += [rend(m, corps) for m, corps in communautes_gen.pages()]
     faits += [rend(m, corps) for m, corps in archives_gen.pages()]
     faits += [redirection(a, b) for a, b in REDIRECTIONS.items()]
+    faits += [redirection(a, b) for a, b in REDIRECTIONS_ANCIEN_SITE.items()]
     fichiers_racine()
     garde_fou()
     print('\n'.join(str(x) for x in faits))
