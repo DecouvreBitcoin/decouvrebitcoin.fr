@@ -146,5 +146,28 @@
   .her-choix .her-liste a{min-height:2.75rem;padding:0 .875rem;font-size:.875rem}
   .her-h2{margin-bottom:1.25rem}
 }
+/* Lisibilité téléphone (William, 20/12 : « l'écriture est un peu petite ») :
+   aucun texte sous 14 px, toute phrase à 16 px ou plus. Posé en dernier : ces tailles l'emportent sur celles écrites plus haut. */
+@media (max-width:900px){
+  /* le menu ouvert devait être à 18 px : la règle (max-width:1180px) de 11-nav.css, écrite après, le ramenait à 14 px */
+  .menu{font-size:1.125rem}
+  .sous-menu,.menu-bouton+.sous-menu{font-size:1rem}
+}
+@media (max-width:640px){
+  /* 1. étiquettes en JetBrains Mono : 9 à 12 px -> 14 px, interlettrage réduit pour garder la largeur */
+  .tag,.num,.ct-meta,.ct-fcarte .ct-meta,.ct-code,.ct-tag-ici,.ct-tag-pba,.ct-voir,.ct-depot,.her-label,
+  .sc-loin>span,.sc-niv-pour,.pil-carte small,.acc-etape em,.fq-n,.fq-cours,.pied-bas,
+  .puces-barre a,.fq-filtres button,.ar-filtres button,.ch-bas a,.cm-monde .btn,.hpi2-meta,
+  .reseau small,.reseau em,.acc-jamais .num,.her-statut,.her-suite a,.her-suite span,.cp-tag,.cp-pba,.cp-info dt,.cp-suivi,.cp-pn,.cp-num,
+  .cp-mention p,.pil-n,.sc-niv-txt small,.sc-niv-pc,.ct-theme-t small,.ct-h,.ct-plus{font-size:.875rem;letter-spacing:.04em}
+  /* 2. phrases secondaires : 13 à 13,5 px -> 16 px */
+  .ct-txt small,.ct-fcarte-but,.acc-etape p,.acc-val p,.ar-porte>p,.hpi2-cours p:not(.hpi2-meta),
+  .pied-baseline,.fq-vid,.fq-renvoi,.her-phase li,.acc-lien{font-size:1rem;line-height:1.45}
+  /* 3. listes de noms et de liens : 12 à 13,5 px -> 15 px */
+  .her-petit,.her-reperes span,.ch-prog li a,.cm-villes a,.sous-menu a{font-size:.9375rem}
+  .cm-villes{columns:3}
+  /* 4. boutons : 13 px -> 15 px */
+  .btn-s,.btn{font-size:.9375rem}
+}
 /* hors téléphone, rien de ce qui précède n'existe */
 @media (min-width:641px){.puces-barre,.ct-plus,.ch-bas{display:none}}
