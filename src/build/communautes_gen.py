@@ -72,7 +72,13 @@ def carte(rel):
     L = 560; s = L / (x1 - x0); H = round((y1 - y0) * s)
     P = lambda lon, lat: (round((xy(lon, lat)[0] - x0) * s, 1), round((xy(lon, lat)[1] - y0) * s, 1))
     chemins = ''.join('M' + 'L'.join(f'{a},{b}' for a, b in (P(*p) for p in r)) + 'Z' for r in rel['contour'])
-    points = ''.join(f'<a href="https://btcmap.org/community/{e(m["alias"])}" rel="noopener"><circle cx="{P(m["lon"], m["lat"])[0]}" cy="{P(m["lon"], m["lat"])[1]}" r="7"><title>{e(m["nom"])}</title></circle></a>' for m in rel['meetups'])
+    # chaque point : la zone touchable (rect arrondi transparent de 40 unités, au moins 22px à 360px) puis le point visible
+    def point(m):
+        x, y = P(m["lon"], m["lat"])
+        return (f'<a href="https://btcmap.org/community/{e(m["alias"])}" rel="noopener">'
+                f'<rect class="cm-zone" x="{x - 20:.1f}" y="{y - 20:.1f}" width="40" height="40" rx="20"/>'
+                f'<circle cx="{x}" cy="{y}" r="7"><title>{e(m["nom"])}</title></circle></a>')
+    points = ''.join(point(m) for m in rel['meetups'])
     return f'<svg class="cm-carte" viewBox="-12 -12 {L + 24} {H + 24}" role="img" aria-label="Carte des meetups Bitcoin en France"><path class="cm-pays" d="{chemins}"/>{points}</svg>'
 
 TERRES = DONNEES / 'communautes' / 'monde-terres.txt'
